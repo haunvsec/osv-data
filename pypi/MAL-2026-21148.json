@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21148","published":"2026-12-04T20:30:38Z","modified":"2026-12-04T21:15:04.332377609Z","summary":"Malicious code in mailreader (PyPI)","affected":[{"package":{"name":"mailreader","ecosystem":"PyPI","purl":"pkg:pypi/mailreader"},"versions":["2.7.1","2.7.2"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20725","published":"2026-11-27T19:35:47Z","modified":"2026-12-03T20:45:08.964912851Z","summary":"Malicious code in minecho (PyPI)","affected":[{"package":{"name":"minecho","ecosystem":"PyPI","purl":"pkg:pypi/minecho"},"versions":["0.2.1","0.2.2","0.3.0"]}]}

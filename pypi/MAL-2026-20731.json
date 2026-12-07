@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20731","published":"2026-11-27T19:39:05Z","modified":"2026-11-27T20:15:07.028577987Z","summary":"Malicious code in waveferry (PyPI)","affected":[{"package":{"name":"waveferry","ecosystem":"PyPI","purl":"pkg:pypi/waveferry"},"versions":["0.2.1","0.2.2"]}]}

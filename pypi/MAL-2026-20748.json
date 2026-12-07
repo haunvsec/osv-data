@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20748","published":"2026-11-29T16:53:45Z","modified":"2026-12-03T00:45:02.869957287Z","summary":"Malicious code in alogrithms (PyPI)","affected":[{"package":{"name":"alogrithms","ecosystem":"PyPI","purl":"pkg:pypi/alogrithms"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20730","published":"2026-11-27T19:39:04Z","modified":"2026-11-27T20:15:07.039098951Z","summary":"Malicious code in toneharbor (PyPI)","affected":[{"package":{"name":"toneharbor","ecosystem":"PyPI","purl":"pkg:pypi/toneharbor"},"versions":["0.2.1","0.2.2"]}]}

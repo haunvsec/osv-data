@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20719","published":"2026-11-27T17:36:47Z","modified":"2026-11-27T18:30:03.155666427Z","summary":"Malicious code in speechenvoy (PyPI)","affected":[{"package":{"name":"speechenvoy","ecosystem":"PyPI","purl":"pkg:pypi/speechenvoy"},"versions":["0.1.0","0.2.0","0.2.1"]}]}

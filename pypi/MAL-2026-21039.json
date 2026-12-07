@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21039","published":"2026-12-03T10:15:02Z","modified":"2026-12-03T10:45:03.188735788Z","summary":"Malicious code in update-packages (PyPI)","affected":[{"package":{"name":"update-packages","ecosystem":"PyPI","purl":"pkg:pypi/update-packages"},"versions":["1.0.1"]}]}

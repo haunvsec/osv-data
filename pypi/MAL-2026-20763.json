@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20763","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:10.897609799Z","summary":"Malicious code in zwhrce (PyPI)","affected":[{"package":{"name":"zwhrce","ecosystem":"PyPI","purl":"pkg:pypi/zwhrce"},"versions":["0.0.1"]}]}

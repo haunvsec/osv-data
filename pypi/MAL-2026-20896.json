@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20896","published":"2026-11-25T04:15:00Z","modified":"2026-12-01T22:15:04.214956240Z","summary":"Malicious code in frint (PyPI)","affected":[{"package":{"name":"frint","ecosystem":"PyPI","purl":"pkg:pypi/frint"},"ranges":[{"type":"ECOSYSTEM","events":[{"introduced":"0"}]}]}]}

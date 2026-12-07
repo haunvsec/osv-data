@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20759","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:10.908489109Z","summary":"Malicious code in shellapp (PyPI)","affected":[{"package":{"name":"shellapp","ecosystem":"PyPI","purl":"pkg:pypi/shellapp"},"versions":["0.1.0"]}]}

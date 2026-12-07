@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20716","published":"2026-11-27T17:55:23Z","modified":"2026-11-27T18:30:03.151836180Z","summary":"Malicious code in audiowharf (PyPI)","affected":[{"package":{"name":"audiowharf","ecosystem":"PyPI","purl":"pkg:pypi/audiowharf"},"versions":["0.1.0","0.2.0","0.2.1"]}]}

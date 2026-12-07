@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20758","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:11.930736414Z","summary":"Malicious code in sadsacxz (PyPI)","affected":[{"package":{"name":"sadsacxz","ecosystem":"PyPI","purl":"pkg:pypi/sadsacxz"},"versions":["0.1.0"]}]}

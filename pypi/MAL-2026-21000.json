@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21000","published":"2026-12-02T23:46:17Z","modified":"2026-12-03T00:45:02.924969468Z","summary":"Malicious code in calculates (PyPI)","affected":[{"package":{"name":"calculates","ecosystem":"PyPI","purl":"pkg:pypi/calculates"},"versions":["1.0.1","1.0.2"]}]}

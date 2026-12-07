@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20944","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T01:15:03.348526723Z","summary":"Malicious code in shenghuo2-getshell (PyPI)","affected":[{"package":{"name":"shenghuo2-getshell","ecosystem":"PyPI","purl":"pkg:pypi/shenghuo2-getshell"},"versions":["0.0.1"]}]}

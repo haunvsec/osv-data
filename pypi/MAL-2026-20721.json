@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20721","published":"2026-11-27T18:00:25Z","modified":"2026-11-27T18:30:03.153564443Z","summary":"Malicious code in voxlane (PyPI)","affected":[{"package":{"name":"voxlane","ecosystem":"PyPI","purl":"pkg:pypi/voxlane"},"versions":["0.1.0","0.2.0","0.2.1"]}]}

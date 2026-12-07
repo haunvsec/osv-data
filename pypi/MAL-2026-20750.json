@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20750","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:10.846553292Z","summary":"Malicious code in boogipoper (PyPI)","affected":[{"package":{"name":"boogipoper","ecosystem":"PyPI","purl":"pkg:pypi/boogipoper"},"versions":["0.1.0"]}]}

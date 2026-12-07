@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20762","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:11.929593304Z","summary":"Malicious code in xxxxssss (PyPI)","affected":[{"package":{"name":"xxxxssss","ecosystem":"PyPI","purl":"pkg:pypi/xxxxssss"},"versions":["0.1.0"]}]}

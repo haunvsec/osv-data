@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21144","published":"2026-12-04T17:02:04Z","modified":"2026-12-04T17:15:03.308800378Z","summary":"Malicious code in git-apple-llvm (PyPI)","affected":[{"package":{"name":"git-apple-llvm","ecosystem":"PyPI","purl":"pkg:pypi/git-apple-llvm"},"versions":["0.0.0","0.1.0"]}]}

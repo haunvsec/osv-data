@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20718","published":"2026-11-27T17:37:29Z","modified":"2026-11-27T18:30:03.154676291Z","summary":"Malicious code in sonicspool (PyPI)","affected":[{"package":{"name":"sonicspool","ecosystem":"PyPI","purl":"pkg:pypi/sonicspool"},"versions":["0.1.0","0.2.0","0.2.1"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21147","published":"2026-12-04T20:36:06Z","modified":"2026-12-04T21:15:04.319707217Z","summary":"Malicious code in confext (PyPI)","affected":[{"package":{"name":"confext","ecosystem":"PyPI","purl":"pkg:pypi/confext"},"versions":["0.7.2"]}]}

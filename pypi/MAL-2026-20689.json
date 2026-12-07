@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20689","published":"2026-11-27T10:57:39Z","modified":"2026-11-27T11:15:06.222991452Z","summary":"Malicious code in vk-mlp-agent (PyPI)","affected":[{"package":{"name":"vk-mlp-agent","ecosystem":"PyPI","purl":"pkg:pypi/vk-mlp-agent"},"versions":["9999.0"]}]}

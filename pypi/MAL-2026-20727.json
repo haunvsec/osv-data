@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20727","published":"2026-11-27T19:38:55Z","modified":"2026-11-27T20:15:07.040055232Z","summary":"Malicious code in qwen-tts-runtime (PyPI)","affected":[{"package":{"name":"qwen-tts-runtime","ecosystem":"PyPI","purl":"pkg:pypi/qwen-tts-runtime"},"versions":["0.3.0"]}]}

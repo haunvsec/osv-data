@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21156","published":"2026-12-05T00:09:55Z","modified":"2026-12-05T01:00:37.447232303Z","summary":"Malicious code in apimpact-sync (PyPI)","affected":[{"package":{"name":"apimpact-sync","ecosystem":"PyPI","purl":"pkg:pypi/apimpact-sync"},"versions":["1.0.0","1.0.1","1.0.2"]}]}

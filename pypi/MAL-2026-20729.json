@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20729","published":"2026-11-27T19:38:56Z","modified":"2026-11-27T20:15:07.039228065Z","summary":"Malicious code in qwenvox-tts-3 (PyPI)","affected":[{"package":{"name":"qwenvox-tts-3","ecosystem":"PyPI","purl":"pkg:pypi/qwenvox-tts-3"},"versions":["0.3.0"]}]}

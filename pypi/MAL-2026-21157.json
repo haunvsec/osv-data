@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21157","published":"2026-12-05T10:55:42Z","modified":"2026-12-05T11:45:03.598321618Z","summary":"Malicious code in py-parsedecode (PyPI)","affected":[{"package":{"name":"py-parsedecode","ecosystem":"PyPI","purl":"pkg:pypi/py-parsedecode"},"versions":["3.3.4"]}]}

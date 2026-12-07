@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20724","published":"2026-11-27T19:39:02Z","modified":"2026-11-27T20:15:07.037322051Z","summary":"Malicious code in audiorig (PyPI)","affected":[{"package":{"name":"audiorig","ecosystem":"PyPI","purl":"pkg:pypi/audiorig"},"versions":["0.2.1","0.2.2"]}]}

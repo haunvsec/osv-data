@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21051","published":"2026-12-03T17:34:40Z","modified":"2026-12-03T21:30:05.339800377Z","summary":"Malicious code in modern-csv (PyPI)","affected":[{"package":{"name":"modern-csv","ecosystem":"PyPI","purl":"pkg:pypi/modern-csv"},"versions":["0.1.0","0.5.0"]}]}

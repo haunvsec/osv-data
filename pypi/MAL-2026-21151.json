@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21151","published":"2026-11-24T23:01:34Z","modified":"2026-12-04T22:15:04.616638740Z","summary":"Malicious code in tesec (PyPI)","affected":[{"package":{"name":"tesec","ecosystem":"PyPI","purl":"pkg:pypi/tesec"},"versions":["2.7.0"]}]}

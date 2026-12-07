@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21038","published":"2026-12-03T09:09:57Z","modified":"2026-12-03T10:00:30.308980361Z","summary":"Malicious code in ghraphy (PyPI)","affected":[{"package":{"name":"ghraphy","ecosystem":"PyPI","purl":"pkg:pypi/ghraphy"},"versions":["1.0.1","1.0.2","1.0.3","1.0.5"]}]}

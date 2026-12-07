@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20955","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T04:00:07.770159860Z","summary":"Malicious code in reuquests (PyPI)","affected":[{"package":{"name":"reuquests","ecosystem":"PyPI","purl":"pkg:pypi/reuquests"},"versions":["2.28.2"]}]}

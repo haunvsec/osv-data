@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20755","published":"2026-11-17T17:00:00Z","modified":"2026-11-30T01:00:11.881672630Z","summary":"Malicious code in myshellcode2 (PyPI)","affected":[{"package":{"name":"myshellcode2","ecosystem":"PyPI","purl":"pkg:pypi/myshellcode2"},"versions":["0.1.0"]}]}

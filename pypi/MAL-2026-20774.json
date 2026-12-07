@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20774","published":"2026-11-30T11:13:06Z","modified":"2026-11-30T11:45:05.304455710Z","summary":"Malicious code in spaproject (PyPI)","affected":[{"package":{"name":"spaproject","ecosystem":"PyPI","purl":"pkg:pypi/spaproject"},"versions":["0.3.4"]}]}

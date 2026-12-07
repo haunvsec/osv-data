@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20775","published":"2026-11-30T13:57:58Z","modified":"2026-11-30T19:15:03.336909631Z","summary":"Malicious code in d42-core-app-saas (PyPI)","affected":[{"package":{"name":"d42-core-app-saas","ecosystem":"PyPI","purl":"pkg:pypi/d42-core-app-saas"},"versions":["99.0.0","9999.0.0"]}]}

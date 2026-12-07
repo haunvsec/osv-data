@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20897","published":"2026-11-25T04:15:00Z","modified":"2026-12-01T22:15:04.227726787Z","summary":"Malicious code in skytext (PyPI)","affected":[{"package":{"name":"skytext","ecosystem":"PyPI","purl":"pkg:pypi/skytext"},"ranges":[{"type":"ECOSYSTEM","events":[{"introduced":"0"}]}]}]}

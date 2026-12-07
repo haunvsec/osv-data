@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21001","published":"2026-12-02T23:34:30Z","modified":"2026-12-03T00:45:02.941741321Z","summary":"Malicious code in pylithium (PyPI)","affected":[{"package":{"name":"pylithium","ecosystem":"PyPI","purl":"pkg:pypi/pylithium"},"versions":["0.0.1","0.0.2","0.1.0","1.0.1"]}]}

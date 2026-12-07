@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21086","published":"2026-12-03T20:36:02Z","modified":"2026-12-03T20:45:08.876099854Z","summary":"Malicious code in saql4l (PyPI)","affected":[{"package":{"name":"saql4l","ecosystem":"PyPI","purl":"pkg:pypi/saql4l"},"versions":["1.1.0","1.0.5","1.1.1","1.1.3"]}]}

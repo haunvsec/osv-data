@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21150","published":"2026-12-04T21:16:02Z","modified":"2026-12-04T22:15:04.533862447Z","summary":"Malicious code in colook (PyPI)","affected":[{"package":{"name":"colook","ecosystem":"PyPI","purl":"pkg:pypi/colook"},"versions":["1.1.3"]}]}
