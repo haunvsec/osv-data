@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20989","published":"2026-12-02T15:45:06Z","modified":"2026-12-02T16:30:04.842446911Z","aliases":["GHSA-xgg6-8p25-qf63"],"summary":"Malicious code in nzjdb-cfzol-util (npm)","affected":[{"package":{"name":"nzjdb-cfzol-util","ecosystem":"npm","purl":"pkg:npm/nzjdb-cfzol-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

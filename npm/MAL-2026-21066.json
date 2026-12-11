@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21066","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:13.455550026Z","aliases":["GHSA-v8pq-frr7-fqv9"],"summary":"Malicious code in health-payload-16 (npm)","affected":[{"package":{"name":"health-payload-16","ecosystem":"npm","purl":"pkg:npm/health-payload-16"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

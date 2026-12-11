@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21067","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:12.388006956Z","aliases":["GHSA-h3pr-w965-7mgw"],"summary":"Malicious code in http-errors-cli (npm)","affected":[{"package":{"name":"http-errors-cli","ecosystem":"npm","purl":"pkg:npm/http-errors-cli"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

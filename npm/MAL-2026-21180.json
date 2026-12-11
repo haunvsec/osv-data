@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21180","published":"2026-12-04T05:26:46Z","modified":"2026-12-07T19:15:04.519197965Z","summary":"Malicious code in @xzips/baileys (npm)","affected":[{"package":{"name":"@xzips/baileys","ecosystem":"npm","purl":"pkg:npm/%40xzips/baileys"},"versions":["1.0.0"]}]}

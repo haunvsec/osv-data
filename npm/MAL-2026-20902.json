@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20902","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:13.016237009Z","aliases":["GHSA-2p5r-cxq2-45wv"],"summary":"Malicious code in 2suoxz (npm)","affected":[{"package":{"name":"2suoxz","ecosystem":"npm","purl":"pkg:npm/2suoxz"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20815","published":"2026-11-27T00:00:00Z","modified":"2026-12-01T09:30:04.358470761Z","summary":"Malicious code in reycode-baileys (npm)","affected":[{"package":{"name":"reycode-baileys","ecosystem":"npm","purl":"pkg:npm/reycode-baileys"},"versions":["2.0.1","2.0.2","2.0.3"]}]}

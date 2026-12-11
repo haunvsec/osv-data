@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21176","published":"2026-12-02T08:46:21Z","modified":"2026-12-07T08:30:07.535262414Z","summary":"Malicious code in @raletea/baileys (npm)","affected":[{"package":{"name":"@raletea/baileys","ecosystem":"npm","purl":"pkg:npm/%40raletea/baileys"},"versions":["2.1.0","2.2.0"]}]}

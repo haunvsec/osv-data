@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20708","published":"2026-11-27T14:56:46Z","modified":"2026-11-27T15:30:21.971918516Z","aliases":["GHSA-gf45-qjv4-hwgp"],"summary":"Malicious code in huyji-poli (npm)","affected":[{"package":{"name":"huyji-poli","ecosystem":"npm","purl":"pkg:npm/huyji-poli"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

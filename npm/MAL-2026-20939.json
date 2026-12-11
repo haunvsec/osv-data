@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20939","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:15.917039832Z","aliases":["GHSA-hvg4-4j3m-99h5"],"summary":"Malicious code in wgt37j (npm)","affected":[{"package":{"name":"wgt37j","ecosystem":"npm","purl":"pkg:npm/wgt37j"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

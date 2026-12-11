@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21095","published":"2026-12-03T21:44:42Z","modified":"2026-12-03T22:30:04.724191458Z","aliases":["GHSA-j2gg-hgj6-q2m8"],"summary":"Malicious code in chalk-ts-logger (npm)","affected":[{"package":{"name":"chalk-ts-logger","ecosystem":"npm","purl":"pkg:npm/chalk-ts-logger"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

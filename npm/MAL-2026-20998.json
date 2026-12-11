@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20998","published":"2026-12-02T17:05:47Z","modified":"2026-12-02T17:27:51.345422759Z","aliases":["GHSA-wg9f-v3x7-qf48"],"summary":"Malicious code in aegis-x402 (npm)","affected":[{"package":{"name":"aegis-x402","ecosystem":"npm","purl":"pkg:npm/aegis-x402"},"versions":["1.1.0"]}]}

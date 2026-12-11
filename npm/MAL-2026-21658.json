@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21658","published":"2026-12-08T20:53:29Z","modified":"2026-12-08T22:30:20.880141829Z","aliases":["GHSA-556x-c6qj-h666"],"summary":"Malicious code in @comai/common (npm)","affected":[{"package":{"name":"@comai/common","ecosystem":"npm","purl":"pkg:npm/%40comai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

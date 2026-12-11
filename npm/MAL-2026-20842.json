@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20842","published":"2026-12-01T14:05:49Z","modified":"2026-12-01T14:30:09.723451311Z","aliases":["GHSA-4xfj-x2g3-6m9p"],"summary":"Malicious code in @autoheal/core (npm)","affected":[{"package":{"name":"@autoheal/core","ecosystem":"npm","purl":"pkg:npm/%40autoheal/core"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

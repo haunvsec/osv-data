@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21495","published":"2026-12-07T18:34:06Z","modified":"2026-12-07T20:30:13.272838695Z","aliases":["GHSA-pm73-5pj2-9ch7"],"summary":"Malicious code in mkz59_ipn (npm)","affected":[{"package":{"name":"mkz59_ipn","ecosystem":"npm","purl":"pkg:npm/mkz59_ipn"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

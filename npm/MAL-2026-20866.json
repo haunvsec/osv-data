@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20866","published":"2026-12-01T15:15:57Z","modified":"2026-12-01T15:30:05.688832488Z","aliases":["GHSA-r2hm-8h2c-9m2h"],"summary":"Malicious code in niieani (npm)","affected":[{"package":{"name":"niieani","ecosystem":"npm","purl":"pkg:npm/niieani"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

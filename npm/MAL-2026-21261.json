@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21261","published":"2026-12-07T17:37:49Z","modified":"2026-12-07T18:45:28.698335432Z","aliases":["GHSA-c9xr-q28r-8p9v"],"summary":"Malicious code in 8tdgvp_xl1 (npm)","affected":[{"package":{"name":"8tdgvp_xl1","ecosystem":"npm","purl":"pkg:npm/8tdgvp_xl1"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

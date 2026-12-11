@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21115","published":"2026-12-04T00:17:27Z","modified":"2026-12-04T01:15:04.919351819Z","aliases":["GHSA-qhr2-8w8f-qwf4"],"summary":"Malicious code in base-eth-checksum (npm)","affected":[{"package":{"name":"base-eth-checksum","ecosystem":"npm","purl":"pkg:npm/base-eth-checksum"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

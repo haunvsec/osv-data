@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20900","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:11.797071089Z","aliases":["GHSA-9c76-fh8w-crgw"],"summary":"Malicious code in 1xb7dh (npm)","affected":[{"package":{"name":"1xb7dh","ecosystem":"npm","purl":"pkg:npm/1xb7dh"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

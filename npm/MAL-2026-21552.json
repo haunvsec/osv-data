@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21552","published":"2026-12-07T18:34:06Z","modified":"2026-12-07T20:30:10.924020648Z","aliases":["GHSA-9rhx-4c8c-c2px"],"summary":"Malicious code in vrg7zhg_jogpj (npm)","affected":[{"package":{"name":"vrg7zhg_jogpj","ecosystem":"npm","purl":"pkg:npm/vrg7zhg_jogpj"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

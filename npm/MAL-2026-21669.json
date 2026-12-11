@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21669","published":"2026-12-08T20:53:31Z","modified":"2026-12-08T22:30:23.929650341Z","aliases":["GHSA-qgvv-v3wc-62gq"],"summary":"Malicious code in @knowde/common (npm)","affected":[{"package":{"name":"@knowde/common","ecosystem":"npm","purl":"pkg:npm/%40knowde/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

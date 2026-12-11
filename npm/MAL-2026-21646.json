@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21646","published":"2026-12-08T20:53:27Z","modified":"2026-12-08T22:30:23.934569720Z","aliases":["GHSA-q659-v4vp-w4w9"],"summary":"Malicious code in @babyai/common (npm)","affected":[{"package":{"name":"@babyai/common","ecosystem":"npm","purl":"pkg:npm/%40babyai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

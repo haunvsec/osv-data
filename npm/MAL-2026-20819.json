@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20819","published":"2026-11-27T18:00:00Z","modified":"2026-12-01T09:45:15.569898152Z","summary":"Malicious code in cantarelas (npm)","affected":[{"package":{"name":"cantarelas","ecosystem":"npm","purl":"pkg:npm/cantarelas"},"versions":["1.2.1"]}]}

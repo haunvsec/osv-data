@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21080","published":"2026-12-03T20:39:39Z","modified":"2026-12-08T00:45:13.622436036Z","aliases":["GHSA-gc85-w6v6-fw26"],"summary":"Malicious code in lilys-builder (npm)","affected":[{"package":{"name":"lilys-builder","ecosystem":"npm","purl":"pkg:npm/lilys-builder"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

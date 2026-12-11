@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21599","published":"2026-12-08T12:09:50Z","modified":"2026-12-08T13:00:05.920807879Z","summary":"Malicious code in personals (PyPI)","affected":[{"package":{"name":"personals","ecosystem":"PyPI","purl":"pkg:pypi/personals"},"versions":["1.1.1"]}]}

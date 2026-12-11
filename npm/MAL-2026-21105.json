@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21105","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:18.973125632Z","aliases":["GHSA-x268-vf72-22xx"],"summary":"Malicious code in king-app-ui (npm)","affected":[{"package":{"name":"king-app-ui","ecosystem":"npm","purl":"pkg:npm/king-app-ui"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

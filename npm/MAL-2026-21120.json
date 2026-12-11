@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21120","published":"2026-12-04T00:09:57Z","modified":"2026-12-04T01:15:04.914892956Z","aliases":["GHSA-73vc-4wrv-jmfm"],"summary":"Malicious code in logs-dump (npm)","affected":[{"package":{"name":"logs-dump","ecosystem":"npm","purl":"pkg:npm/logs-dump"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

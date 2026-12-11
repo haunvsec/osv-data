@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21257","published":"2026-12-07T16:48:55Z","modified":"2026-12-07T17:31:27.148956273Z","aliases":["GHSA-jq3g-38wg-mrhp"],"summary":"Malicious code in x5ivcop_9ucw (npm)","affected":[{"package":{"name":"x5ivcop_9ucw","ecosystem":"npm","purl":"pkg:npm/x5ivcop_9ucw"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

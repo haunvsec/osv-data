@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21169","published":"2026-12-06T20:35:46Z","modified":"2026-12-08T06:45:10.476278322Z","summary":"Malicious code in boevtracker-backend (npm)","affected":[{"package":{"name":"boevtracker-backend","ecosystem":"npm","purl":"pkg:npm/boevtracker-backend"},"versions":["99.0.0"]}]}

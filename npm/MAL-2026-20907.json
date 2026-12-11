@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20907","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:12.909980199Z","aliases":["GHSA-7h3j-8xwg-9q7c"],"summary":"Malicious code in 9w0l5w (npm)","affected":[{"package":{"name":"9w0l5w","ecosystem":"npm","purl":"pkg:npm/9w0l5w"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

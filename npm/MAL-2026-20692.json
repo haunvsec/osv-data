@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20692","published":"2026-11-27T12:49:57Z","modified":"2026-11-27T13:30:04.232013983Z","aliases":["GHSA-43cg-hx85-45wq"],"summary":"Malicious code in coingeco (npm)","affected":[{"package":{"name":"coingeco","ecosystem":"npm","purl":"pkg:npm/coingeco"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20786","published":"2026-11-30T17:42:39Z","modified":"2026-11-30T18:30:04.145448516Z","aliases":["GHSA-vm46-q2rv-6f75"],"summary":"Malicious code in khyz-baileys (npm)","affected":[{"package":{"name":"khyz-baileys","ecosystem":"npm","purl":"pkg:npm/khyz-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

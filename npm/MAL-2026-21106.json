@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21106","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:19.025004868Z","aliases":["GHSA-9c5f-f2c6-2fjg"],"summary":"Malicious code in mpeg-video-player (npm)","affected":[{"package":{"name":"mpeg-video-player","ecosystem":"npm","purl":"pkg:npm/mpeg-video-player"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

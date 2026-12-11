@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20878","published":"2026-12-01T15:09:54Z","modified":"2026-12-01T15:30:06.041676751Z","aliases":["GHSA-j8pf-7255-4jx3"],"summary":"Malicious code in walletet (npm)","affected":[{"package":{"name":"walletet","ecosystem":"npm","purl":"pkg:npm/walletet"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

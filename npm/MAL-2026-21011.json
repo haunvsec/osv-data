@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21011","published":"2026-12-02T16:10:21Z","modified":"2026-12-03T08:15:05.512849129Z","summary":"Malicious code in @coinme-security/risk-sdk-js (npm)","affected":[{"package":{"name":"@coinme-security/risk-sdk-js","ecosystem":"npm","purl":"pkg:npm/%40coinme-security/risk-sdk-js"},"versions":["99.0.0"]}]}

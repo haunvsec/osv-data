@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21077","published":"2026-12-03T20:20:35Z","modified":"2026-12-08T19:45:06.056251357Z","aliases":["GHSA-m68f-vqv3-fxmx"],"summary":"Malicious code in kiki-agent-lite (npm)","affected":[{"package":{"name":"kiki-agent-lite","ecosystem":"npm","purl":"pkg:npm/kiki-agent-lite"},"versions":["0.6.2","0.7.0"]}]}

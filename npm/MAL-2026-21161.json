@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21161","published":"2026-12-06T14:10:17Z","modified":"2026-12-06T14:30:05.965986993Z","aliases":["GHSA-rjfx-69rp-h33x"],"summary":"Malicious code in @triflarefox/rc-miner (npm)","affected":[{"package":{"name":"@triflarefox/rc-miner","ecosystem":"npm","purl":"pkg:npm/%40triflarefox/rc-miner"},"versions":["1.0.0"]}]}

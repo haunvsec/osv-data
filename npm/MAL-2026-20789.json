@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20789","published":"2026-11-30T17:54:27Z","modified":"2026-11-30T18:30:04.147125599Z","aliases":["GHSA-7ww5-842h-rj37"],"summary":"Malicious code in rest-hh-style (npm)","affected":[{"package":{"name":"rest-hh-style","ecosystem":"npm","purl":"pkg:npm/rest-hh-style"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

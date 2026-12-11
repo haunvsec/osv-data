@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20863","published":"2026-12-01T14:39:21Z","modified":"2026-12-01T15:30:04.691658679Z","aliases":["GHSA-83qh-pjq6-8ww7"],"summary":"Malicious code in ig-chat-api (npm)","affected":[{"package":{"name":"ig-chat-api","ecosystem":"npm","purl":"pkg:npm/ig-chat-api"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

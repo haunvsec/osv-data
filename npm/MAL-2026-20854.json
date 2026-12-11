@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20854","published":"2026-12-01T14:12:13Z","modified":"2026-12-01T14:30:11.238137005Z","aliases":["GHSA-9xcc-9pq9-r55j"],"summary":"Malicious code in oh-skillhub (npm)","affected":[{"package":{"name":"oh-skillhub","ecosystem":"npm","purl":"pkg:npm/oh-skillhub"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

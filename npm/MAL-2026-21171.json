@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21171","published":"2026-12-03T00:00:00Z","modified":"2026-12-07T08:15:07.209136565Z","summary":"Malicious code in ncsistmailtw (npm)","affected":[{"package":{"name":"ncsistmailtw","ecosystem":"npm","purl":"pkg:npm/ncsistmailtw"},"versions":["1.0.0"]}]}

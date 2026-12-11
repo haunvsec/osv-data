@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21172","published":"2026-12-03T00:00:00Z","modified":"2026-12-07T08:15:07.413600142Z","summary":"Malicious code in pmintl2026 (npm)","affected":[{"package":{"name":"pmintl2026","ecosystem":"npm","purl":"pkg:npm/pmintl2026"},"versions":["1.0.0"]}]}

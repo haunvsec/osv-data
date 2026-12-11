@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20983","published":"2026-12-02T15:28:53Z","modified":"2026-12-02T16:30:04.220210410Z","aliases":["GHSA-m7qp-rxg6-238h"],"summary":"Malicious code in calcme-js (npm)","affected":[{"package":{"name":"calcme-js","ecosystem":"npm","purl":"pkg:npm/calcme-js"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

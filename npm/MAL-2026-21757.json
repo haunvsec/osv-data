@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21757","published":"2026-12-10T19:45:30Z","modified":"2026-12-10T20:30:05.936465094Z","summary":"Malicious code in @rootenterprise/rootrename (npm)","affected":[{"package":{"name":"@rootenterprise/rootrename","ecosystem":"npm","purl":"pkg:npm/%40rootenterprise/rootrename"},"versions":["1.0.9","1.0.4"]}]}

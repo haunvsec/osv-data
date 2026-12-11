@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21638","published":"2026-12-08T20:53:26Z","modified":"2026-12-08T22:30:19.865720704Z","aliases":["GHSA-vvpq-vj2c-w37w"],"summary":"Malicious code in @ataraxis/common (npm)","affected":[{"package":{"name":"@ataraxis/common","ecosystem":"npm","purl":"pkg:npm/%40ataraxis/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

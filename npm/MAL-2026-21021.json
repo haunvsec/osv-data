@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21021","published":"2026-12-02T13:22:40Z","modified":"2026-12-03T08:15:05.514654450Z","summary":"Malicious code in coinme-kyc-mitek (npm)","affected":[{"package":{"name":"coinme-kyc-mitek","ecosystem":"npm","purl":"pkg:npm/coinme-kyc-mitek"},"versions":["99.0.0"]}]}

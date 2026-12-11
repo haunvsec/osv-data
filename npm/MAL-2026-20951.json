@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20951","published":"2026-10-13T15:33:53Z","modified":"2026-12-03T19:45:06.159130528Z","summary":"Malicious code in @dcloude/baileys (npm)","affected":[{"package":{"name":"@dcloude/baileys","ecosystem":"npm","purl":"pkg:npm/%40dcloude/baileys"},"versions":["0.0.8","0.0.9","0.1.1","0.1.2","0.1.3","0.1.4"]}]}

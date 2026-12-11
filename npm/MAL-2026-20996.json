@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20996","published":"2026-12-02T17:05:44Z","modified":"2026-12-02T17:26:47.973245798Z","aliases":["GHSA-24v9-jw29-p9qg"],"summary":"Malicious code in @vsxid/baileys (npm)","affected":[{"package":{"name":"@vsxid/baileys","ecosystem":"npm","purl":"pkg:npm/%40vsxid/baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21129","published":"2026-12-03T01:42:00Z","modified":"2026-12-08T22:00:15.353390347Z","summary":"Malicious code in farplotzy (npm)","affected":[{"package":{"name":"farplotzy","ecosystem":"npm","purl":"pkg:npm/farplotzy"},"versions":["0.1.0","1.0.0","1.0.1","1.0.2"]}]}

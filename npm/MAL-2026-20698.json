@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20698","published":"2026-11-27T14:12:52Z","modified":"2026-11-27T14:30:05.176226232Z","aliases":["GHSA-5h6f-8w4g-h62p"],"summary":"Malicious code in bun-types-loader (npm)","affected":[{"package":{"name":"bun-types-loader","ecosystem":"npm","purl":"pkg:npm/bun-types-loader"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

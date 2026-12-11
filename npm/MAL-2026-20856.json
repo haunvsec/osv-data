@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20856","published":"2026-12-01T13:30:32Z","modified":"2026-12-01T14:30:10.483691415Z","aliases":["GHSA-wppx-mm9j-c5x3"],"summary":"Malicious code in ui-make-style (npm)","affected":[{"package":{"name":"ui-make-style","ecosystem":"npm","purl":"pkg:npm/ui-make-style"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

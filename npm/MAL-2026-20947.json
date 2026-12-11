@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20947","published":"2026-12-01T05:24:41Z","modified":"2026-12-03T19:45:06.357688307Z","summary":"Malicious code in @kazehayadev1/raidenx-baileys (npm)","affected":[{"package":{"name":"@kazehayadev1/raidenx-baileys","ecosystem":"npm","purl":"pkg:npm/%40kazehayadev1/raidenx-baileys"},"versions":["1.0.0"]}]}

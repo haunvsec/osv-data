@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21022","published":"2026-12-02T13:22:38Z","modified":"2026-12-03T08:15:06.820447481Z","summary":"Malicious code in coinme-kyc-prove (npm)","affected":[{"package":{"name":"coinme-kyc-prove","ecosystem":"npm","purl":"pkg:npm/coinme-kyc-prove"},"versions":["99.0.0"]}]}

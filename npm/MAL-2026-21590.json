@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21590","published":"2026-12-08T00:15:00Z","modified":"2026-12-08T00:45:11.130330617Z","aliases":["GHSA-5frh-jqcv-2853"],"summary":"Malicious code in r-security (npm)","affected":[{"package":{"name":"r-security","ecosystem":"npm","purl":"pkg:npm/r-security"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

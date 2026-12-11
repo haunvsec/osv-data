@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20943","published":"2026-12-01T23:31:13Z","modified":"2026-12-02T01:00:07.075111021Z","aliases":["GHSA-8gcm-7x3j-vrx2"],"summary":"Malicious code in @go-gost/mcp-linux-arm64 (npm)","affected":[{"package":{"name":"@go-gost/mcp-linux-arm64","ecosystem":"npm","purl":"pkg:npm/%40go-gost/mcp-linux-arm64"},"versions":["0.1.0"]}]}

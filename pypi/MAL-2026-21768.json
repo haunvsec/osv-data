@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21768","published":"2026-12-10T20:27:26Z","modified":"2026-12-10T20:45:03.843013325Z","summary":"Malicious code in vilok-pilak (PyPI)","affected":[{"package":{"name":"vilok-pilak","ecosystem":"PyPI","purl":"pkg:pypi/vilok-pilak"},"versions":["1.0.0"]}]}

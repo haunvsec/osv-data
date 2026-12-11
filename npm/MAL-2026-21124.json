@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21124","published":"2026-12-04T00:13:51Z","modified":"2026-12-04T01:15:04.782843020Z","aliases":["GHSA-grvg-f372-fhcj"],"summary":"Malicious code in rjs-biginteger (npm)","affected":[{"package":{"name":"rjs-biginteger","ecosystem":"npm","purl":"pkg:npm/rjs-biginteger"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

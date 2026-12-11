@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20880","published":"2026-12-01T15:28:14Z","modified":"2026-12-01T16:31:21.643330108Z","aliases":["GHSA-qgjg-mp5q-w8f2"],"summary":"Malicious code in defantzyy (npm)","affected":[{"package":{"name":"defantzyy","ecosystem":"npm","purl":"pkg:npm/defantzyy"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21005","published":"2026-12-03T05:16:06Z","modified":"2026-12-10T00:45:05.501331291Z","summary":"Malicious code in @maxwell-integrations/web (npm)","affected":[{"package":{"name":"@maxwell-integrations/web","ecosystem":"npm","purl":"pkg:npm/%40maxwell-integrations/web"},"versions":["0.1.15","0.1.100","0.1.99"]}]}

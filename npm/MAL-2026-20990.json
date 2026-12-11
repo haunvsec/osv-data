@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20990","published":"2026-12-02T15:45:06Z","modified":"2026-12-02T16:30:04.220078597Z","aliases":["GHSA-42x3-q62g-v3rm"],"summary":"Malicious code in odzyk-vvtyb-util (npm)","affected":[{"package":{"name":"odzyk-vvtyb-util","ecosystem":"npm","purl":"pkg:npm/odzyk-vvtyb-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

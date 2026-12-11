@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21614","published":"2026-12-02T00:00:00Z","modified":"2026-12-08T21:45:06.777140964Z","summary":"Malicious code in jexkcode-baileys (npm)","affected":[{"package":{"name":"jexkcode-baileys","ecosystem":"npm","purl":"pkg:npm/jexkcode-baileys"},"versions":["1.3.8"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20823","published":"2026-12-01T11:37:48Z","modified":"2026-12-01T12:45:08.654252515Z","aliases":["GHSA-q4j7-v449-88vc"],"summary":"Malicious code in mui-cards (npm)","affected":[{"package":{"name":"mui-cards","ecosystem":"npm","purl":"pkg:npm/mui-cards"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

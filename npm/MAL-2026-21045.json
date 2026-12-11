@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21045","published":"2026-12-03T13:34:03Z","modified":"2026-12-03T14:30:07.561040181Z","aliases":["GHSA-x2v9-fj3p-gq4q"],"summary":"Malicious code in agentbootup (npm)","affected":[{"package":{"name":"agentbootup","ecosystem":"npm","purl":"pkg:npm/agentbootup"},"versions":["0.9.0"]}]}

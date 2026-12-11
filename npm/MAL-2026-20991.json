@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20991","published":"2026-12-02T15:45:07Z","modified":"2026-12-02T16:30:05.091085195Z","aliases":["GHSA-47r7-6qfx-g583"],"summary":"Malicious code in qayra-rqvnd-util (npm)","affected":[{"package":{"name":"qayra-rqvnd-util","ecosystem":"npm","purl":"pkg:npm/qayra-rqvnd-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

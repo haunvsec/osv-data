@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20779","published":"2026-11-30T17:03:15Z","modified":"2026-11-30T17:30:38.514433473Z","aliases":["GHSA-4wp7-5x59-rw7h"],"summary":"Malicious code in kaileys (npm)","affected":[{"package":{"name":"kaileys","ecosystem":"npm","purl":"pkg:npm/kaileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

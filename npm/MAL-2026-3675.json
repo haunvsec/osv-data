@@ -1,1 +1,1 @@
-{"schema_version":"1.7.5","id":"MAL-2026-3675","published":"2026-05-12T07:44:43Z","modified":"2026-05-13T20:23:28.314058Z","summary":"Malicious code in 6cc (npm)","affected":[{"package":{"name":"6cc","ecosystem":"npm","purl":"pkg:npm/6cc"},"versions":["0.2.8"]}]}
+{"schema_version":"1.9.2","id":"MAL-2026-3675","published":"2026-05-12T07:44:43Z","modified":"2026-12-01T09:45:15.580503408Z","summary":"Malicious code in 6cc (npm)","affected":[{"package":{"name":"6cc","ecosystem":"npm","purl":"pkg:npm/6cc"},"versions":["0.2.8","0.2.7","0.3.9"]}]}

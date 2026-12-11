@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21101","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:56.510574766Z","aliases":["GHSA-gpp8-rmr4-m98v"],"summary":"Malicious code in flv-video-player (npm)","affected":[{"package":{"name":"flv-video-player","ecosystem":"npm","purl":"pkg:npm/flv-video-player"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

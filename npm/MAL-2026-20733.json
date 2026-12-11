@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20733","published":"2026-11-27T21:11:10Z","modified":"2026-11-27T21:30:04.140332485Z","aliases":["GHSA-qj7v-5hrv-x78g"],"summary":"Malicious code in https-box (npm)","affected":[{"package":{"name":"https-box","ecosystem":"npm","purl":"pkg:npm/https-box"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

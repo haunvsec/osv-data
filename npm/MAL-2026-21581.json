@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21581","published":"2026-12-08T00:11:19Z","modified":"2026-12-08T00:45:09.828328738Z","aliases":["GHSA-ghqv-fp59-8jrg"],"summary":"Malicious code in fixo-baileys (npm)","affected":[{"package":{"name":"fixo-baileys","ecosystem":"npm","purl":"pkg:npm/fixo-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

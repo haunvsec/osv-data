@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20922","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:14.731434788Z","aliases":["GHSA-j7rj-j77v-5j3p"],"summary":"Malicious code in munnvc (npm)","affected":[{"package":{"name":"munnvc","ecosystem":"npm","purl":"pkg:npm/munnvc"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

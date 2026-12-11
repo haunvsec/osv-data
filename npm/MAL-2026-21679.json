@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21679","published":"2026-12-08T20:53:33Z","modified":"2026-12-08T22:30:21.925298473Z","aliases":["GHSA-6mm4-44hj-mw9h"],"summary":"Malicious code in @mamaai/common (npm)","affected":[{"package":{"name":"@mamaai/common","ecosystem":"npm","purl":"pkg:npm/%40mamaai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21098","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:41.586260901Z","aliases":["GHSA-wv8v-gfpq-rqxm"],"summary":"Malicious code in common-player (npm)","affected":[{"package":{"name":"common-player","ecosystem":"npm","purl":"pkg:npm/common-player"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

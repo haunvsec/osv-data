@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20838","published":"2026-12-01T13:25:11Z","modified":"2026-12-01T13:30:15.042512364Z","aliases":["GHSA-f9vg-42cm-6f5w"],"summary":"Malicious code in react-copy-lite (npm)","affected":[{"package":{"name":"react-copy-lite","ecosystem":"npm","purl":"pkg:npm/react-copy-lite"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

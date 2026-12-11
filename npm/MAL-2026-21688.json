@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21688","published":"2026-12-08T20:53:34Z","modified":"2026-12-08T22:30:30.649134404Z","aliases":["GHSA-83w9-g7x5-hw4w"],"summary":"Malicious code in @newlimit/common (npm)","affected":[{"package":{"name":"@newlimit/common","ecosystem":"npm","purl":"pkg:npm/%40newlimit/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

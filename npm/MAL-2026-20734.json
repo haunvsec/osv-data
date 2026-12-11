@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20734","published":"2026-11-27T21:47:53Z","modified":"2026-11-27T22:30:04.669078958Z","aliases":["GHSA-ghxr-rx67-45jh"],"summary":"Malicious code in itsa-jsext (npm)","affected":[{"package":{"name":"itsa-jsext","ecosystem":"npm","purl":"pkg:npm/itsa-jsext"},"versions":["2.0.3"]}]}

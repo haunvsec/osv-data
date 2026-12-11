@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20945","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T01:45:21.655280920Z","summary":"Malicious code in awetztest (npm)","affected":[{"package":{"name":"awetztest","ecosystem":"npm","purl":"pkg:npm/awetztest"},"versions":["99.9.9","99.9.10","99.9.11","99.9.12","99.9.13"]}]}

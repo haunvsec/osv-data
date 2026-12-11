@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20958","published":"2026-12-01T14:33:52Z","modified":"2026-12-03T14:30:08.402480101Z","aliases":["GHSA-px7c-42qv-r2q4"],"summary":"Malicious code in iter-9-smee (npm)","affected":[{"package":{"name":"iter-9-smee","ecosystem":"npm","purl":"pkg:npm/iter-9-smee"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

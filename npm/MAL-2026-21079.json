@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21079","published":"2026-12-03T20:39:57Z","modified":"2026-12-08T22:00:15.300347108Z","summary":"Malicious code in grammy-tools (npm)","affected":[{"package":{"name":"grammy-tools","ecosystem":"npm","purl":"pkg:npm/grammy-tools"},"versions":["1.36.2","1.36.3"]}]}

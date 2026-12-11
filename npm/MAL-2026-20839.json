@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20839","published":"2026-12-01T12:58:47Z","modified":"2026-12-01T13:30:09.179756192Z","aliases":["GHSA-f2fv-27j9-m746"],"summary":"Malicious code in stylex-custom-lib (npm)","affected":[{"package":{"name":"stylex-custom-lib","ecosystem":"npm","purl":"pkg:npm/stylex-custom-lib"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

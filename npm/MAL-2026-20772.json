@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20772","published":"2026-11-27T04:02:56Z","modified":"2026-12-03T06:30:05.217124027Z","summary":"Malicious code in @ngp-ui/context-providers (npm)","affected":[{"package":{"name":"@ngp-ui/context-providers","ecosystem":"npm","purl":"pkg:npm/%40ngp-ui/context-providers"},"versions":["99.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20807","published":"2026-11-06T00:00:00Z","modified":"2026-12-01T09:15:04.613829784Z","summary":"Malicious code in @koezoet21/baileys (npm)","affected":[{"package":{"name":"@koezoet21/baileys","ecosystem":"npm","purl":"pkg:npm/%40koezoet21/baileys"},"versions":["8.0.8"]}]}

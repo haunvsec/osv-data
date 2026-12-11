@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21209","published":"2026-12-07T16:48:53Z","modified":"2026-12-07T17:29:08.089823171Z","aliases":["GHSA-mf77-cm7c-49vr"],"summary":"Malicious code in bmkv_wqql (npm)","affected":[{"package":{"name":"bmkv_wqql","ecosystem":"npm","purl":"pkg:npm/bmkv_wqql"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

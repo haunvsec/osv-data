@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21771","published":"2026-12-10T23:30:33Z","modified":"2026-12-11T00:00:03.700677174Z","summary":"Malicious code in zotero-mcp-server (PyPI)","affected":[{"package":{"name":"zotero-mcp-server","ecosystem":"PyPI","purl":"pkg:pypi/zotero-mcp-server"},"versions":["0.18.1"]}]}

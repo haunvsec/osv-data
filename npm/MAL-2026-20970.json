@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20970","published":"2026-12-02T14:22:21Z","modified":"2026-12-02T14:30:06.435364623Z","aliases":["GHSA-pqxv-g3mf-2gp3"],"summary":"Malicious code in csc-mcp-web-relay (npm)","affected":[{"package":{"name":"csc-mcp-web-relay","ecosystem":"npm","purl":"pkg:npm/csc-mcp-web-relay"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

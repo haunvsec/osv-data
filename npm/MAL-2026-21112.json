@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21112","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:52.205997277Z","aliases":["GHSA-gf6w-448r-wqvx"],"summary":"Malicious code in vue-video-da-hua (npm)","affected":[{"package":{"name":"vue-video-da-hua","ecosystem":"npm","purl":"pkg:npm/vue-video-da-hua"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

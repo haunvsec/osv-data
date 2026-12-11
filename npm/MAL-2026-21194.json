@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21194","published":"2026-12-07T14:36:21Z","modified":"2026-12-07T19:15:06.228611553Z","aliases":["GHSA-7g53-q338-97pj"],"summary":"Malicious code in dudovemek (npm)","affected":[{"package":{"name":"dudovemek","ecosystem":"npm","purl":"pkg:npm/dudovemek"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

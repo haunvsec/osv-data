@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21110","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:52.208785897Z","aliases":["GHSA-3wcv-765v-837q"],"summary":"Malicious code in vue-easy-player (npm)","affected":[{"package":{"name":"vue-easy-player","ecosystem":"npm","purl":"pkg:npm/vue-easy-player"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21023","published":"2026-12-02T13:23:26Z","modified":"2026-12-03T08:15:05.628016715Z","summary":"Malicious code in coinme-payment-methods (npm)","affected":[{"package":{"name":"coinme-payment-methods","ecosystem":"npm","purl":"pkg:npm/coinme-payment-methods"},"versions":["99.0.0"]}]}

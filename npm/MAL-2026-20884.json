@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20884","published":"2026-12-01T16:04:24Z","modified":"2026-12-01T16:30:38.909611086Z","aliases":["GHSA-vg85-m6ww-vwvq"],"summary":"Malicious code in tunnel-zx (npm)","affected":[{"package":{"name":"tunnel-zx","ecosystem":"npm","purl":"pkg:npm/tunnel-zx"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21199","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:07.560558742Z","aliases":["GHSA-67gq-m676-mqpx"],"summary":"Malicious code in tanutodun (npm)","affected":[{"package":{"name":"tanutodun","ecosystem":"npm","purl":"pkg:npm/tanutodun"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21642","published":"2026-12-08T20:53:26Z","modified":"2026-12-08T22:30:25.232775198Z","aliases":["GHSA-v9cf-5mmw-8p6q"],"summary":"Malicious code in @atomesus/common (npm)","affected":[{"package":{"name":"@atomesus/common","ecosystem":"npm","purl":"pkg:npm/%40atomesus/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

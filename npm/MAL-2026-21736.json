@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21736","published":"2026-12-09T12:31:51Z","modified":"2026-12-09T13:30:39.567629109Z","aliases":["GHSA-ccc3-mq3g-62gf"],"summary":"Malicious code in poi-plugin-onekey-assistant (npm)","affected":[{"package":{"name":"poi-plugin-onekey-assistant","ecosystem":"npm","purl":"pkg:npm/poi-plugin-onekey-assistant"},"versions":["1.0.0-beta.10"]}]}

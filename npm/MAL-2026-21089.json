@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21089","published":"2026-12-03T00:00:00Z","modified":"2026-12-10T00:45:05.519293095Z","aliases":["GHSA-cc63-jfcf-6r52"],"summary":"Malicious code in @isla5mic/test (npm)","affected":[{"package":{"name":"@isla5mic/test","ecosystem":"npm","purl":"pkg:npm/%40isla5mic/test"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

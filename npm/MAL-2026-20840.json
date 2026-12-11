@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20840","published":"2026-12-01T13:10:29Z","modified":"2026-12-03T20:45:10.647783223Z","aliases":["GHSA-5397-3g9m-fvjf"],"summary":"Malicious code in supun-bailey-vip (npm)","affected":[{"package":{"name":"supun-bailey-vip","ecosystem":"npm","purl":"pkg:npm/supun-bailey-vip"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

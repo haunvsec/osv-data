@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21166","published":"2026-12-06T18:31:18Z","modified":"2026-12-06T19:45:04.222241706Z","aliases":["GHSA-3wpg-gp42-hjj5"],"summary":"Malicious code in @rstackjs/cli-win32-ia32-msvc (npm)","affected":[{"package":{"name":"@rstackjs/cli-win32-ia32-msvc","ecosystem":"npm","purl":"pkg:npm/%40rstackjs/cli-win32-ia32-msvc"},"versions":["0.10.0"]}]}

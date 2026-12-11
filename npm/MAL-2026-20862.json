@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20862","published":"2026-12-01T15:08:10Z","modified":"2026-12-01T15:30:05.439324648Z","aliases":["GHSA-3fw7-3278-vgv5"],"summary":"Malicious code in hostkeycss-bridge (npm)","affected":[{"package":{"name":"hostkeycss-bridge","ecosystem":"npm","purl":"pkg:npm/hostkeycss-bridge"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20931","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:13.817355362Z","aliases":["GHSA-8hqg-2cf8-vx9x"],"summary":"Malicious code in sjc28u (npm)","affected":[{"package":{"name":"sjc28u","ecosystem":"npm","purl":"pkg:npm/sjc28u"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

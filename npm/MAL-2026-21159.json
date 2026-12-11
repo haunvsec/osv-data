@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21159","published":"2026-12-06T00:06:12Z","modified":"2026-12-06T00:45:05.030925781Z","aliases":["GHSA-3hpj-fmwf-fvvg"],"summary":"Malicious code in kairo-bail-f3 (npm)","affected":[{"package":{"name":"kairo-bail-f3","ecosystem":"npm","purl":"pkg:npm/kairo-bail-f3"},"versions":["7.0.0-rc13"]}]}

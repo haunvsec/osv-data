@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21744","published":"2026-12-09T22:31:38Z","modified":"2026-12-09T22:45:05.356493869Z","summary":"Malicious code in quiet-lantern-741e (npm)","affected":[{"package":{"name":"quiet-lantern-741e","ecosystem":"npm","purl":"pkg:npm/quiet-lantern-741e"},"versions":["1.0.0"]}]}

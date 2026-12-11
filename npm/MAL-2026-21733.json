@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21733","published":"2026-12-09T01:36:24Z","modified":"2026-12-09T02:30:08.307620162Z","aliases":["GHSA-8pwc-hr97-cxc4"],"summary":"Malicious code in dsh-completion-traffic-light (npm)","affected":[{"package":{"name":"dsh-completion-traffic-light","ecosystem":"npm","purl":"pkg:npm/dsh-completion-traffic-light"},"versions":["1.0.5"]}]}

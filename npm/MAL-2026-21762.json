@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21762","published":"2026-12-10T19:37:19Z","modified":"2026-12-10T20:30:05.942572116Z","summary":"Malicious code in research-service-setup (npm)","affected":[{"package":{"name":"research-service-setup","ecosystem":"npm","purl":"pkg:npm/research-service-setup"},"versions":["1.0.1"]}]}

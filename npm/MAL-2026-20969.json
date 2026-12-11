@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20969","published":"2026-12-02T14:22:21Z","modified":"2026-12-02T14:30:07.525174588Z","aliases":["GHSA-5783-4jfp-f9gq"],"summary":"Malicious code in csc-l402-mcp (npm)","affected":[{"package":{"name":"csc-l402-mcp","ecosystem":"npm","purl":"pkg:npm/csc-l402-mcp"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

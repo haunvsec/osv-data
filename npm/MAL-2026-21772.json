@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21772","published":"2026-12-11T00:02:49Z","modified":"2026-12-11T01:00:03.852583650Z","aliases":["GHSA-2xc7-2gwg-3vc8"],"summary":"Malicious code in skillguard-scan (npm)","affected":[{"package":{"name":"skillguard-scan","ecosystem":"npm","purl":"pkg:npm/skillguard-scan"},"versions":["0.1.1","0.1.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20702","published":"2026-11-27T14:56:46Z","modified":"2026-11-27T15:30:20.373761122Z","aliases":["GHSA-pmxh-gmq3-3qj2"],"summary":"Malicious code in ath-gziphugefile (npm)","affected":[{"package":{"name":"ath-gziphugefile","ecosystem":"npm","purl":"pkg:npm/ath-gziphugefile"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20714","published":"2026-11-27T16:12:24Z","modified":"2026-11-27T16:32:13.580143327Z","aliases":["GHSA-hppc-2rc4-mqpj"],"summary":"Malicious code in biatec-avm-gas-station (npm)","affected":[{"package":{"name":"biatec-avm-gas-station","ecosystem":"npm","purl":"pkg:npm/biatec-avm-gas-station"},"versions":["1.1.2","1.1.1"]}]}

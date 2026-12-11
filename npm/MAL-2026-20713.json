@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20713","published":"2026-11-27T16:18:20Z","modified":"2026-11-27T16:32:13.536631984Z","aliases":["GHSA-cjhw-w6p8-f9x8"],"summary":"Malicious code in @selorax/app-sdk (npm)","affected":[{"package":{"name":"@selorax/app-sdk","ecosystem":"npm","purl":"pkg:npm/%40selorax/app-sdk"},"versions":["2.1.0"]}]}

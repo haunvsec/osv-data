@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20988","published":"2026-12-02T15:45:06Z","modified":"2026-12-02T16:30:04.841749949Z","aliases":["GHSA-gg9p-2c8p-fg9v"],"summary":"Malicious code in mftdm-cvmza-util (npm)","affected":[{"package":{"name":"mftdm-cvmza-util","ecosystem":"npm","purl":"pkg:npm/mftdm-cvmza-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

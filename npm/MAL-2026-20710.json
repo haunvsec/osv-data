@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20710","published":"2026-11-27T14:26:12Z","modified":"2026-11-27T15:30:21.971733933Z","aliases":["GHSA-jv9x-mr42-3p7w"],"summary":"Malicious code in react-schedule-it (npm)","affected":[{"package":{"name":"react-schedule-it","ecosystem":"npm","purl":"pkg:npm/react-schedule-it"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

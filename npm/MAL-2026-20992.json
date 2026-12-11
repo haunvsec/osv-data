@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20992","published":"2026-12-02T15:45:07Z","modified":"2026-12-02T16:30:05.092246622Z","aliases":["GHSA-wq9v-fxpw-p9w2"],"summary":"Malicious code in rkikw-lnwoa-util (npm)","affected":[{"package":{"name":"rkikw-lnwoa-util","ecosystem":"npm","purl":"pkg:npm/rkikw-lnwoa-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

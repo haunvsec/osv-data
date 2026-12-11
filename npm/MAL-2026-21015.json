@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21015","published":"2026-12-03T06:00:20Z","modified":"2026-12-03T06:30:06.918320891Z","summary":"Malicious code in @ngp-ui/script-test-cleanup (npm)","affected":[{"package":{"name":"@ngp-ui/script-test-cleanup","ecosystem":"npm","purl":"pkg:npm/%40ngp-ui/script-test-cleanup"},"versions":["99.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21191","published":"2026-12-07T14:36:21Z","modified":"2026-12-07T15:30:07.556422784Z","aliases":["GHSA-jrcw-r2xw-523c"],"summary":"Malicious code in basosir (npm)","affected":[{"package":{"name":"basosir","ecosystem":"npm","purl":"pkg:npm/basosir"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20740","published":"2026-11-27T22:40:19Z","modified":"2026-11-27T23:30:07.231544809Z","aliases":["GHSA-7ggj-67wg-5j9h"],"summary":"Malicious code in ve.zz.vic (npm)","affected":[{"package":{"name":"ve.zz.vic","ecosystem":"npm","purl":"pkg:npm/ve.zz.vic"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20776","published":"2026-11-30T17:03:15Z","modified":"2026-11-30T17:25:43.794653589Z","aliases":["GHSA-83c9-fr5v-mw37"],"summary":"Malicious code in @kaels/casileys (npm)","affected":[{"package":{"name":"@kaels/casileys","ecosystem":"npm","purl":"pkg:npm/%40kaels/casileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

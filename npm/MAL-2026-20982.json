@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20982","published":"2026-12-02T15:39:03Z","modified":"2026-12-02T16:30:06.145188239Z","aliases":["GHSA-wppj-g25h-cf9q"],"summary":"Malicious code in @tjmlgd/svg (npm)","affected":[{"package":{"name":"@tjmlgd/svg","ecosystem":"npm","purl":"pkg:npm/%40tjmlgd/svg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

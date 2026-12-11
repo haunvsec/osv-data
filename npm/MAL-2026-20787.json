@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20787","published":"2026-11-30T17:46:10Z","modified":"2026-11-30T18:30:04.145479441Z","aliases":["GHSA-5569-c6mx-3x47"],"summary":"Malicious code in kingsam1-baileys (npm)","affected":[{"package":{"name":"kingsam1-baileys","ecosystem":"npm","purl":"pkg:npm/kingsam1-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21565","published":"2026-12-07T22:30:19Z","modified":"2026-12-07T22:45:04.884205348Z","summary":"Malicious code in lynxwp (npm)","affected":[{"package":{"name":"lynxwp","ecosystem":"npm","purl":"pkg:npm/lynxwp"},"versions":["1.0.3"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21429","published":"2026-12-07T18:34:06Z","modified":"2026-12-07T20:30:08.798156141Z","aliases":["GHSA-47p4-wcq8-f63q"],"summary":"Malicious code in 4odmo_d0 (npm)","affected":[{"package":{"name":"4odmo_d0","ecosystem":"npm","purl":"pkg:npm/4odmo_d0"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20739","published":"2026-11-27T22:40:19Z","modified":"2026-11-27T23:30:07.151518259Z","aliases":["GHSA-jp87-5gv4-8vx4"],"summary":"Malicious code in npms-search (npm)","affected":[{"package":{"name":"npms-search","ecosystem":"npm","purl":"pkg:npm/npms-search"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20954","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T04:00:07.841875782Z","summary":"Malicious code in winscanupdate (npm)","affected":[{"package":{"name":"winscanupdate","ecosystem":"npm","purl":"pkg:npm/winscanupdate"},"versions":["1.0.0"]}]}

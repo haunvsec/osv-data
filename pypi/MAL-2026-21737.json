@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21737","published":"2026-12-09T21:27:42Z","modified":"2026-12-09T21:45:03.762777866Z","summary":"Malicious code in opsbase-utils (PyPI)","affected":[{"package":{"name":"opsbase-utils","ecosystem":"PyPI","purl":"pkg:pypi/opsbase-utils"},"versions":["0.1.0","0.2.0"]}]}

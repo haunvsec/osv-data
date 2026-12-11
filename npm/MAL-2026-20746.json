@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20746","published":"2026-11-28T20:18:33Z","modified":"2026-11-28T21:30:04.405393438Z","aliases":["GHSA-7mj6-995p-927j"],"summary":"Malicious code in lilith-skill (npm)","affected":[{"package":{"name":"lilith-skill","ecosystem":"npm","purl":"pkg:npm/lilith-skill"},"versions":["0.1.3"]}]}

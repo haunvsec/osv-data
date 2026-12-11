@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21195","published":"2026-12-07T14:31:38Z","modified":"2026-12-07T15:30:08.450200037Z","aliases":["GHSA-vwhv-84h8-mwhf"],"summary":"Malicious code in ep_nxs25843 (npm)","affected":[{"package":{"name":"ep_nxs25843","ecosystem":"npm","purl":"pkg:npm/ep_nxs25843"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

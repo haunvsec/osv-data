@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20968","published":"2026-12-02T14:22:21Z","modified":"2026-12-02T14:30:06.469067355Z","aliases":["GHSA-jvwr-qvqm-cqj6"],"summary":"Malicious code in csc-edge-vault-s3 (npm)","affected":[{"package":{"name":"csc-edge-vault-s3","ecosystem":"npm","purl":"pkg:npm/csc-edge-vault-s3"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

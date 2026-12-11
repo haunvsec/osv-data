@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21742","published":"2026-12-09T22:34:11Z","modified":"2026-12-09T22:45:05.372977472Z","summary":"Malicious code in lane-m2-probe-late (npm)","affected":[{"package":{"name":"lane-m2-probe-late","ecosystem":"npm","purl":"pkg:npm/lane-m2-probe-late"},"versions":["1.0.0"]}]}

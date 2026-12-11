@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21424","published":"2026-12-07T18:26:32Z","modified":"2026-12-07T20:30:09.661485650Z","aliases":["GHSA-p6hr-62mv-r5h6"],"summary":"Malicious code in 2r9e_3v9 (npm)","affected":[{"package":{"name":"2r9e_3v9","ecosystem":"npm","purl":"pkg:npm/2r9e_3v9"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

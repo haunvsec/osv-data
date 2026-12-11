@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20868","published":"2026-12-01T15:17:37Z","modified":"2026-12-01T15:30:05.284757033Z","aliases":["GHSA-3mw8-6wmm-xvmw"],"summary":"Malicious code in polyfill-es-shims (npm)","affected":[{"package":{"name":"polyfill-es-shims","ecosystem":"npm","purl":"pkg:npm/polyfill-es-shims"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

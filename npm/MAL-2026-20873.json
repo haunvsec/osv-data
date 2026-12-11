@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20873","published":"2026-12-01T14:39:21Z","modified":"2026-12-01T15:30:05.294986428Z","aliases":["GHSA-674c-hqq4-wg68"],"summary":"Malicious code in shadowx-ytdl (npm)","affected":[{"package":{"name":"shadowx-ytdl","ecosystem":"npm","purl":"pkg:npm/shadowx-ytdl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

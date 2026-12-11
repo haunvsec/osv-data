@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20732","published":"2026-11-27T19:17:49Z","modified":"2026-11-27T20:30:04.705429985Z","aliases":["GHSA-x9w8-mh3x-qgxx"],"summary":"Malicious code in electric-bails (npm)","affected":[{"package":{"name":"electric-bails","ecosystem":"npm","purl":"pkg:npm/electric-bails"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21747","published":"2026-12-09T22:57:58Z","modified":"2026-12-09T23:15:04.867115741Z","summary":"Malicious code in @marwan58/oly-cli (npm)","affected":[{"package":{"name":"@marwan58/oly-cli","ecosystem":"npm","purl":"pkg:npm/%40marwan58/oly-cli"},"versions":["0.1.0"]}]}

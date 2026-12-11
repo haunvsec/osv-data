@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20694","published":"2026-11-27T13:02:34Z","modified":"2026-11-27T13:30:04.293386080Z","aliases":["GHSA-mj7v-vvf6-x2mw"],"summary":"Malicious code in cputil-node (npm)","affected":[{"package":{"name":"cputil-node","ecosystem":"npm","purl":"pkg:npm/cputil-node"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

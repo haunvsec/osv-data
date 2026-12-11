@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21624","published":"2026-12-08T21:10:46Z","modified":"2026-12-08T22:15:09.388653610Z","summary":"Malicious code in gadgethumans-mcp (npm)","affected":[{"package":{"name":"gadgethumans-mcp","ecosystem":"npm","purl":"pkg:npm/gadgethumans-mcp"},"versions":["1.0.11","1.0.15"]}]}

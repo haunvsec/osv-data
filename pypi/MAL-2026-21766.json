@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21766","published":"2026-12-10T20:27:00Z","modified":"2026-12-10T20:45:03.786844366Z","summary":"Malicious code in azio-perti (PyPI)","affected":[{"package":{"name":"azio-perti","ecosystem":"PyPI","purl":"pkg:pypi/azio-perti"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20831","published":"2026-12-01T13:01:12Z","modified":"2026-12-01T13:30:12.181340645Z","aliases":["GHSA-vpx4-pr6f-3qxm"],"summary":"Malicious code in build-ui-utils (npm)","affected":[{"package":{"name":"build-ui-utils","ecosystem":"npm","purl":"pkg:npm/build-ui-utils"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

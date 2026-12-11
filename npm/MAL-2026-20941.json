@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20941","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:14.118386027Z","aliases":["GHSA-2r5w-vprm-x5vc"],"summary":"Malicious code in xbii14 (npm)","affected":[{"package":{"name":"xbii14","ecosystem":"npm","purl":"pkg:npm/xbii14"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

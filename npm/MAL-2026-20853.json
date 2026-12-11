@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20853","published":"2026-12-01T14:12:13Z","modified":"2026-12-01T14:30:10.633057857Z","aliases":["GHSA-369c-3c9c-qc28"],"summary":"Malicious code in oh-aireport (npm)","affected":[{"package":{"name":"oh-aireport","ecosystem":"npm","purl":"pkg:npm/oh-aireport"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

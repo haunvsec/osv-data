@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20912","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:13.412909946Z","aliases":["GHSA-vhpm-gv2h-4f8p"],"summary":"Malicious code in e9ogvb (npm)","affected":[{"package":{"name":"e9ogvb","ecosystem":"npm","purl":"pkg:npm/e9ogvb"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

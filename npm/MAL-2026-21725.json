@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21725","published":"2026-12-08T20:53:40Z","modified":"2026-12-08T22:30:29.045787393Z","aliases":["GHSA-78rg-wq29-2chq"],"summary":"Malicious code in @vivodyne/common (npm)","affected":[{"package":{"name":"@vivodyne/common","ecosystem":"npm","purl":"pkg:npm/%40vivodyne/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

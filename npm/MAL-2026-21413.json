@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21413","published":"2026-12-04T18:00:00Z","modified":"2026-12-08T06:00:05.258884478Z","summary":"Malicious code in com.cysharp.zstring (npm)","affected":[{"package":{"name":"com.cysharp.zstring","ecosystem":"npm","purl":"pkg:npm/com.cysharp.zstring"},"versions":["2.5.1"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21024","published":"2026-12-02T13:21:57Z","modified":"2026-12-03T08:15:06.360712814Z","summary":"Malicious code in coinme-transaction-history (npm)","affected":[{"package":{"name":"coinme-transaction-history","ecosystem":"npm","purl":"pkg:npm/coinme-transaction-history"},"versions":["99.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20780","published":"2026-11-30T17:03:15Z","modified":"2026-11-30T17:30:38.514447803Z","aliases":["GHSA-j2fh-4hc9-mh8g"],"summary":"Malicious code in kitsune-engine (npm)","affected":[{"package":{"name":"kitsune-engine","ecosystem":"npm","purl":"pkg:npm/kitsune-engine"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21074","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:12.394203366Z","aliases":["GHSA-9r83-xxvh-9j8q"],"summary":"Malicious code in web-http-errors (npm)","affected":[{"package":{"name":"web-http-errors","ecosystem":"npm","purl":"pkg:npm/web-http-errors"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

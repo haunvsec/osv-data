@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20802","published":"2026-12-01T00:22:33Z","modified":"2026-12-01T01:00:04.661877581Z","aliases":["GHSA-xf27-jwrq-f4x7"],"summary":"Malicious code in eicar (npm)","affected":[{"package":{"name":"eicar","ecosystem":"npm","purl":"pkg:npm/eicar"},"versions":["1.0.0"]}]}

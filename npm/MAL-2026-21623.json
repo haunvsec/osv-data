@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21623","published":"2026-12-08T21:29:37Z","modified":"2026-12-08T22:15:09.302701243Z","summary":"Malicious code in connect-express-redis (npm)","affected":[{"package":{"name":"connect-express-redis","ecosystem":"npm","purl":"pkg:npm/connect-express-redis"},"versions":["1.0.1"]}]}

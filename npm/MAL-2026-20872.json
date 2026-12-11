@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20872","published":"2026-12-01T14:39:20Z","modified":"2026-12-01T15:30:06.044668293Z","aliases":["GHSA-pw3m-j2rr-mx3r"],"summary":"Malicious code in shadowx-tiksr (npm)","affected":[{"package":{"name":"shadowx-tiksr","ecosystem":"npm","purl":"pkg:npm/shadowx-tiksr"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20956","published":"2026-12-01T14:30:13Z","modified":"2026-12-03T14:30:08.137061171Z","aliases":["GHSA-9238-xw4m-7xxc"],"summary":"Malicious code in confusion-pkg (npm)","affected":[{"package":{"name":"confusion-pkg","ecosystem":"npm","purl":"pkg:npm/confusion-pkg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

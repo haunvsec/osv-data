@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20927","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:15.020337242Z","aliases":["GHSA-p23p-pcgr-442g"],"summary":"Malicious code in pvh49t (npm)","affected":[{"package":{"name":"pvh49t","ecosystem":"npm","purl":"pkg:npm/pvh49t"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

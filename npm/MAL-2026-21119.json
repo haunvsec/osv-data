@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21119","published":"2026-12-04T00:09:57Z","modified":"2026-12-04T01:15:04.779175124Z","aliases":["GHSA-pcr8-wh9x-wg6q"],"summary":"Malicious code in logs-bin (npm)","affected":[{"package":{"name":"logs-bin","ecosystem":"npm","purl":"pkg:npm/logs-bin"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

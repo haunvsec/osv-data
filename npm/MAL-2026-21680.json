@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21680","published":"2026-12-08T20:53:33Z","modified":"2026-12-08T22:30:30.659936619Z","aliases":["GHSA-48hj-h8qm-xr7c"],"summary":"Malicious code in @mercor/common (npm)","affected":[{"package":{"name":"@mercor/common","ecosystem":"npm","purl":"pkg:npm/%40mercor/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

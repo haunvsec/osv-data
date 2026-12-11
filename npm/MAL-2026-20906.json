@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20906","published":"2026-12-01T22:25:54Z","modified":"2026-12-01T23:30:12.810773824Z","aliases":["GHSA-rrjp-6pxv-rjqx"],"summary":"Malicious code in 9s08wx (npm)","affected":[{"package":{"name":"9s08wx","ecosystem":"npm","purl":"pkg:npm/9s08wx"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

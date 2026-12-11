@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21084","published":"2026-12-03T20:37:44Z","modified":"2026-12-03T20:45:10.405229218Z","summary":"Malicious code in provenix-suspect (npm)","affected":[{"package":{"name":"provenix-suspect","ecosystem":"npm","purl":"pkg:npm/provenix-suspect"},"versions":["1.0.2"]}]}

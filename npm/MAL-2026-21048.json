@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21048","published":"2026-12-03T15:10:41Z","modified":"2026-12-03T15:30:05.115908100Z","aliases":["GHSA-r6fg-rgrc-mg5f"],"summary":"Malicious code in zwplayer-vue2x (npm)","affected":[{"package":{"name":"zwplayer-vue2x","ecosystem":"npm","purl":"pkg:npm/zwplayer-vue2x"},"versions":["1.0.36","1.0.35"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20723","published":"2026-11-27T19:15:21Z","modified":"2026-11-27T19:45:17.260307990Z","aliases":["GHSA-3vvx-6qr4-p6hp"],"summary":"Malicious code in eth-expl (npm)","affected":[{"package":{"name":"eth-expl","ecosystem":"npm","purl":"pkg:npm/eth-expl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

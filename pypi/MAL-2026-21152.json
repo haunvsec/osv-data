@@ -1,1 +1,1 @@
-{"schema_version":"1.9.2","id":"MAL-2026-21152","published":"2026-12-04T22:23:41Z","modified":"2026-12-04T23:15:03.495235889Z","summary":"Malicious code in ramap (PyPI)","affected":[{"package":{"name":"ramap","ecosystem":"PyPI","purl":"pkg:pypi/ramap"},"versions":["1.0.0"]}]}
+{"schema_version":"1.9.2","id":"MAL-2026-21152","published":"2026-12-04T22:23:41Z","modified":"2026-12-07T15:45:03.349211024Z","summary":"Malicious code in ramap (PyPI)","affected":[{"package":{"name":"ramap","ecosystem":"PyPI","purl":"pkg:pypi/ramap"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21723","published":"2026-12-08T20:53:40Z","modified":"2026-12-08T22:30:29.391518391Z","aliases":["GHSA-fmpm-2hx5-mmc9"],"summary":"Malicious code in @stats_ig/common (npm)","affected":[{"package":{"name":"@stats_ig/common","ecosystem":"npm","purl":"pkg:npm/%40stats_ig/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

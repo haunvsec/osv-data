@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21179","published":"2026-12-06T04:27:52Z","modified":"2026-12-08T12:30:12.075565786Z","aliases":["GHSA-m9xq-q986-p5rr"],"summary":"Malicious code in kivra_client (npm)","affected":[{"package":{"name":"kivra_client","ecosystem":"npm","purl":"pkg:npm/kivra_client"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

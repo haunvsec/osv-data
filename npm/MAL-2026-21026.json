@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21026","published":"2026-12-02T14:18:19Z","modified":"2026-12-03T08:30:05.577143755Z","summary":"Malicious code in mycore-ledger-sdk (npm)","affected":[{"package":{"name":"mycore-ledger-sdk","ecosystem":"npm","purl":"pkg:npm/mycore-ledger-sdk"},"versions":["99.0.0"]}]}

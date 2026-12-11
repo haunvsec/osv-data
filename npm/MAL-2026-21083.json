@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21083","published":"2026-12-03T20:38:05Z","modified":"2026-12-03T20:45:08.811139965Z","summary":"Malicious code in oceanx-diagnostics-tool (npm)","affected":[{"package":{"name":"oceanx-diagnostics-tool","ecosystem":"npm","purl":"pkg:npm/oceanx-diagnostics-tool"},"versions":["0.0.1","0.0.2"]}]}

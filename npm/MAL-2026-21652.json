@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21652","published":"2026-12-08T20:53:29Z","modified":"2026-12-08T22:30:19.521971140Z","aliases":["GHSA-9vjc-237q-x7vr"],"summary":"Malicious code in @cents/common (npm)","affected":[{"package":{"name":"@cents/common","ecosystem":"npm","purl":"pkg:npm/%40cents/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

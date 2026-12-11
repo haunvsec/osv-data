@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20738","published":"2026-11-27T23:12:15Z","modified":"2026-11-27T23:30:07.141658391Z","aliases":["GHSA-9xqg-xw49-r74r"],"summary":"Malicious code in lint-entry (npm)","affected":[{"package":{"name":"lint-entry","ecosystem":"npm","purl":"pkg:npm/lint-entry"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

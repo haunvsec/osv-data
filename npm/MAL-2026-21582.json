@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21582","published":"2026-12-08T00:21:45Z","modified":"2026-12-08T00:45:10.479760270Z","aliases":["GHSA-2q39-vpcc-72h9"],"summary":"Malicious code in libasignal (npm)","affected":[{"package":{"name":"libasignal","ecosystem":"npm","purl":"pkg:npm/libasignal"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

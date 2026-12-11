@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21260","published":"2026-12-07T17:40:56Z","modified":"2026-12-07T18:45:20.454289754Z","aliases":["GHSA-mcq4-v6wx-4hv3"],"summary":"Malicious code in 525ub_mw (npm)","affected":[{"package":{"name":"525ub_mw","ecosystem":"npm","purl":"pkg:npm/525ub_mw"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

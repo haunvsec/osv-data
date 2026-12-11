@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21430","published":"2026-12-07T18:34:04Z","modified":"2026-12-07T20:30:06.789716425Z","aliases":["GHSA-2f89-w5xm-g4xr"],"summary":"Malicious code in 4otw6_m3pz (npm)","affected":[{"package":{"name":"4otw6_m3pz","ecosystem":"npm","purl":"pkg:npm/4otw6_m3pz"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

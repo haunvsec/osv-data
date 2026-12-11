@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21201","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:07.558928108Z","aliases":["GHSA-88rw-2fjx-cm2g"],"summary":"Malicious code in zovowodun (npm)","affected":[{"package":{"name":"zovowodun","ecosystem":"npm","purl":"pkg:npm/zovowodun"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

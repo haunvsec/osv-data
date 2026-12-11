@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20803","published":"2026-11-06T00:00:00Z","modified":"2026-12-01T09:15:05.155718521Z","summary":"Malicious code in @alluffyofficial/baileys (npm)","affected":[{"package":{"name":"@alluffyofficial/baileys","ecosystem":"npm","purl":"pkg:npm/%40alluffyofficial/baileys"},"versions":["8.0.8"]}]}

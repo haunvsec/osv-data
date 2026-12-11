@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20926","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:15.024295710Z","aliases":["GHSA-qcxv-mj9x-7f82"],"summary":"Malicious code in pathso (npm)","affected":[{"package":{"name":"pathso","ecosystem":"npm","purl":"pkg:npm/pathso"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

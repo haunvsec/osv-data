@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21499","published":"2026-12-07T18:25:02Z","modified":"2026-12-07T20:30:14.979566417Z","aliases":["GHSA-8pf8-cgc6-hmq7"],"summary":"Malicious code in npm-mamanssule (npm)","affected":[{"package":{"name":"npm-mamanssule","ecosystem":"npm","purl":"pkg:npm/npm-mamanssule"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

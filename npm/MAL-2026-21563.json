@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21563","published":"2026-12-07T18:32:11Z","modified":"2026-12-07T20:30:19.828711304Z","aliases":["GHSA-5qc2-x42m-q7m3"],"summary":"Malicious code in zeqqv_5n (npm)","affected":[{"package":{"name":"zeqqv_5n","ecosystem":"npm","purl":"pkg:npm/zeqqv_5n"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

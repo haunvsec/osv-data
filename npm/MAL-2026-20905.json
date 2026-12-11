@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20905","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:13.712352266Z","aliases":["GHSA-g3gm-4hmm-jqcc"],"summary":"Malicious code in 9it3iv (npm)","affected":[{"package":{"name":"9it3iv","ecosystem":"npm","purl":"pkg:npm/9it3iv"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

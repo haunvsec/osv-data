@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21050","published":"2026-12-03T17:02:15Z","modified":"2026-12-03T17:45:19.231857293Z","aliases":["GHSA-399j-27x3-5m99"],"summary":"Malicious code in shade-toggle (npm)","affected":[{"package":{"name":"shade-toggle","ecosystem":"npm","purl":"pkg:npm/shade-toggle"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

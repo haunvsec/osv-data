@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21187","published":"2026-12-07T14:14:07Z","modified":"2026-12-07T14:30:08.717625182Z","aliases":["GHSA-jvjq-qx3v-29cm"],"summary":"Malicious code in fable-csp-poc-v2 (npm)","affected":[{"package":{"name":"fable-csp-poc-v2","ecosystem":"npm","purl":"pkg:npm/fable-csp-poc-v2"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21190","published":"2026-12-07T14:43:50Z","modified":"2026-12-07T15:30:07.543489242Z","aliases":["GHSA-pjg7-2p22-wvgc"],"summary":"Malicious code in badbunny (npm)","affected":[{"package":{"name":"badbunny","ecosystem":"npm","purl":"pkg:npm/badbunny"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

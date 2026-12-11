@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21202","published":"2026-12-07T16:34:46Z","modified":"2026-12-07T17:26:17.877091Z","aliases":["GHSA-6h42-j8xw-m72c"],"summary":"Malicious code in 63i0zmp_mx (npm)","affected":[{"package":{"name":"63i0zmp_mx","ecosystem":"npm","purl":"pkg:npm/63i0zmp_mx"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

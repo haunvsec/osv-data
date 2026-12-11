@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21121","published":"2026-12-04T00:17:27Z","modified":"2026-12-04T01:15:04.778820829Z","aliases":["GHSA-jh59-5pvg-rqgw"],"summary":"Malicious code in nano-semver-bump (npm)","affected":[{"package":{"name":"nano-semver-bump","ecosystem":"npm","purl":"pkg:npm/nano-semver-bump"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

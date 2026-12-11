@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21006","published":"2026-12-02T12:40:11Z","modified":"2026-12-03T06:30:07.731612422Z","related":["MAL-2026-20952"],"summary":"Malicious code in mycore-sdk (npm)","affected":[{"package":{"name":"mycore-sdk","ecosystem":"npm","purl":"pkg:npm/mycore-sdk"},"versions":["99.0.0","99.0.1"]}]}

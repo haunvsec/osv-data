@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21566","published":"2026-12-07T22:36:39Z","modified":"2026-12-07T23:15:04.321901784Z","summary":"Malicious code in insomnia-plugin-api-lint-utils (npm)","affected":[{"package":{"name":"insomnia-plugin-api-lint-utils","ecosystem":"npm","purl":"pkg:npm/insomnia-plugin-api-lint-utils"},"versions":["1.0.0"]}]}

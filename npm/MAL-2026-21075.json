@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21075","published":"2026-12-03T18:33:21Z","modified":"2026-12-03T19:30:05.053117698Z","aliases":["GHSA-3gwr-hhqv-9m85"],"summary":"Malicious code in encodec (npm)","affected":[{"package":{"name":"encodec","ecosystem":"npm","purl":"pkg:npm/encodec"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

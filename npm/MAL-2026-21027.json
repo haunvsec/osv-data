@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21027","published":"2026-12-02T14:14:34Z","modified":"2026-12-03T08:30:05.679176959Z","summary":"Malicious code in mycore-processor-sdk (npm)","affected":[{"package":{"name":"mycore-processor-sdk","ecosystem":"npm","purl":"pkg:npm/mycore-processor-sdk"},"versions":["99.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20865","published":"2026-12-01T15:20:28Z","modified":"2026-12-01T15:30:04.773256968Z","aliases":["GHSA-hrvf-rr3x-r74g"],"summary":"Malicious code in monnero (npm)","affected":[{"package":{"name":"monnero","ecosystem":"npm","purl":"pkg:npm/monnero"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

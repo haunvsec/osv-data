@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20801","published":"2026-11-30T21:55:53Z","modified":"2026-11-30T22:30:05.651640125Z","aliases":["GHSA-6898-r99r-rhfw"],"summary":"Malicious code in vr-helper-lib (npm)","affected":[{"package":{"name":"vr-helper-lib","ecosystem":"npm","purl":"pkg:npm/vr-helper-lib"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

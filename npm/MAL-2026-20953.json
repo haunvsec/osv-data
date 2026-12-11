@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20953","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T04:00:07.822519317Z","summary":"Malicious code in @onyxim/math (npm)","affected":[{"package":{"name":"@onyxim/math","ecosystem":"npm","purl":"pkg:npm/%40onyxim/math"},"versions":["1.0.2"]}]}

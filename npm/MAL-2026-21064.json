@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21064","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:15.395689560Z","aliases":["GHSA-86g7-wm77-mf37"],"summary":"Malicious code in classnames-25 (npm)","affected":[{"package":{"name":"classnames-25","ecosystem":"npm","purl":"pkg:npm/classnames-25"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

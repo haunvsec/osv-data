@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21127","published":"2026-12-03T04:39:30Z","modified":"2026-12-04T04:45:04.366958757Z","summary":"Malicious code in @krispedia/baileys (npm)","affected":[{"package":{"name":"@krispedia/baileys","ecosystem":"npm","purl":"pkg:npm/%40krispedia/baileys"},"versions":["6.7.23","6.7.24"]}]}

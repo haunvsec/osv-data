@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21003","published":"2026-12-01T00:00:00Z","modified":"2026-12-03T05:15:04.913416480Z","summary":"Malicious code in jlsdsjds (npm)","affected":[{"package":{"name":"jlsdsjds","ecosystem":"npm","purl":"pkg:npm/jlsdsjds"},"versions":["15.3.7","15.5.2","15.5.9"]}]}

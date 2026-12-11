@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20712","published":"2026-11-27T15:59:58Z","modified":"2026-11-27T16:32:13.539106545Z","aliases":["GHSA-hxgf-7384-6qp7"],"summary":"Malicious code in @nakanoo/baileys (npm)","affected":[{"package":{"name":"@nakanoo/baileys","ecosystem":"npm","purl":"pkg:npm/%40nakanoo/baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

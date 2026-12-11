@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21584","published":"2026-12-08T00:20:10Z","modified":"2026-12-08T00:45:16.029754320Z","aliases":["GHSA-c925-qrrh-j4j5"],"summary":"Malicious code in monte-apk-lib (npm)","affected":[{"package":{"name":"monte-apk-lib","ecosystem":"npm","purl":"pkg:npm/monte-apk-lib"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

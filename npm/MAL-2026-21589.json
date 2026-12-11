@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21589","published":"2026-12-08T00:24:45Z","modified":"2026-12-08T00:45:12.839770280Z","aliases":["GHSA-hxqf-xh56-vx8q"],"summary":"Malicious code in onigis (npm)","affected":[{"package":{"name":"onigis","ecosystem":"npm","purl":"pkg:npm/onigis"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

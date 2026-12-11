@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21600","published":"2026-12-08T12:42:50Z","modified":"2026-12-08T20:15:06.187283744Z","summary":"Malicious code in weex-mcp (PyPI)","affected":[{"package":{"name":"weex-mcp","ecosystem":"PyPI","purl":"pkg:pypi/weex-mcp"},"versions":["0.1.0","0.1.1"]}]}

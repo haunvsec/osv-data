@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21730","published":"2026-12-08T20:53:42Z","modified":"2026-12-08T22:30:28.835843589Z","aliases":["GHSA-gpq7-jh9p-9crv"],"summary":"Malicious code in @x_bow/common (npm)","affected":[{"package":{"name":"@x_bow/common","ecosystem":"npm","purl":"pkg:npm/%40x_bow/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

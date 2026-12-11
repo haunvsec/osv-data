@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20816","published":"2026-11-27T00:00:00Z","modified":"2026-12-01T09:30:04.285936248Z","summary":"Malicious code in thinuzbaileys (npm)","affected":[{"package":{"name":"thinuzbaileys","ecosystem":"npm","purl":"pkg:npm/thinuzbaileys"},"versions":["1.0.0","1.0.1"]}]}

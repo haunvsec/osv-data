@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21037","published":"2026-12-01T09:00:55Z","modified":"2026-12-03T08:30:05.561132722Z","summary":"Malicious code in aetheria-baileys (npm)","affected":[{"package":{"name":"aetheria-baileys","ecosystem":"npm","purl":"pkg:npm/aetheria-baileys"},"versions":["1.0.0","1.0.1","1.0.2"]}]}

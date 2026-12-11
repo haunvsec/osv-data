@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21123","published":"2026-12-04T00:17:27Z","modified":"2026-12-04T01:15:04.778855062Z","aliases":["GHSA-9x9w-3mrc-gxxq"],"summary":"Malicious code in result-type-tool (npm)","affected":[{"package":{"name":"result-type-tool","ecosystem":"npm","purl":"pkg:npm/result-type-tool"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

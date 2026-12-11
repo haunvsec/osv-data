@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20961","published":"2026-12-02T11:56:04Z","modified":"2026-12-02T12:45:07.329750113Z","aliases":["GHSA-p3c8-qjp4-4894"],"summary":"Malicious code in htch-runtime (npm)","affected":[{"package":{"name":"htch-runtime","ecosystem":"npm","purl":"pkg:npm/htch-runtime"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21126","published":"2026-12-02T08:00:00Z","modified":"2026-12-07T19:15:04.501836048Z","summary":"Malicious code in kaspacore-lib (npm)","affected":[{"package":{"name":"kaspacore-lib","ecosystem":"npm","purl":"pkg:npm/kaspacore-lib"},"versions":["1.0.1","1.1.1"]}]}

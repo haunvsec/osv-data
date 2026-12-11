@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21761","published":"2026-12-10T19:36:52Z","modified":"2026-12-10T20:30:05.954719106Z","summary":"Malicious code in passport-platform (npm)","affected":[{"package":{"name":"passport-platform","ecosystem":"npm","purl":"pkg:npm/passport-platform"},"versions":["0.1.0"]}]}

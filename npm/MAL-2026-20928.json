@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20928","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:15.015488628Z","aliases":["GHSA-6734-g6rw-pgj4"],"summary":"Malicious code in qr5dio (npm)","affected":[{"package":{"name":"qr5dio","ecosystem":"npm","purl":"pkg:npm/qr5dio"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

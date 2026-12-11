@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21093","published":"2026-12-03T00:00:00Z","modified":"2026-12-10T00:45:05.488627475Z","aliases":["GHSA-7hqv-g2rp-59wq"],"summary":"Malicious code in pmintl.net (npm)","affected":[{"package":{"name":"pmintl.net","ecosystem":"npm","purl":"pkg:npm/pmintl.net"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21335","published":"2026-12-07T18:18:22Z","modified":"2026-12-07T18:45:30.061876923Z","aliases":["GHSA-vhwm-m66w-p9hj"],"summary":"Malicious code in kusar0_bm (npm)","affected":[{"package":{"name":"kusar0_bm","ecosystem":"npm","purl":"pkg:npm/kusar0_bm"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

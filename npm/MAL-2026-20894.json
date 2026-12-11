@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20894","published":"2026-12-01T19:24:19Z","modified":"2026-12-01T20:30:07.127754116Z","aliases":["GHSA-w7cx-hcjj-6wvv"],"summary":"Malicious code in ms-graph-client (npm)","affected":[{"package":{"name":"ms-graph-client","ecosystem":"npm","purl":"pkg:npm/ms-graph-client"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20903","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:12.806914036Z","aliases":["GHSA-fv8f-673x-rv85"],"summary":"Malicious code in 5bimqm (npm)","affected":[{"package":{"name":"5bimqm","ecosystem":"npm","purl":"pkg:npm/5bimqm"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

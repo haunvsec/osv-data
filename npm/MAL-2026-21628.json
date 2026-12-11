@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21628","published":"2026-12-08T20:53:24Z","modified":"2026-12-08T22:30:25.241962522Z","aliases":["GHSA-jphx-f2rq-8c8w"],"summary":"Malicious code in @ai.com/common (npm)","affected":[{"package":{"name":"@ai.com/common","ecosystem":"npm","purl":"pkg:npm/%40ai.com/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

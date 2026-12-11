@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21331","published":"2026-12-07T17:37:50Z","modified":"2026-12-07T18:45:29.106617703Z","aliases":["GHSA-mc6h-vp4x-x532"],"summary":"Malicious code in kl2a40z_6ipv4 (npm)","affected":[{"package":{"name":"kl2a40z_6ipv4","ecosystem":"npm","purl":"pkg:npm/kl2a40z_6ipv4"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

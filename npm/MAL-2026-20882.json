@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20882","published":"2026-12-01T15:31:06Z","modified":"2026-12-01T16:31:22.144770301Z","aliases":["GHSA-x9x2-35xw-gvcc"],"summary":"Malicious code in tnl-agent (npm)","affected":[{"package":{"name":"tnl-agent","ecosystem":"npm","purl":"pkg:npm/tnl-agent"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

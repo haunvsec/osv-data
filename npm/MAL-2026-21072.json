@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21072","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:14.396016691Z","aliases":["GHSA-gcfj-2fgm-3jrq"],"summary":"Malicious code in safe-json-72 (npm)","affected":[{"package":{"name":"safe-json-72","ecosystem":"npm","purl":"pkg:npm/safe-json-72"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

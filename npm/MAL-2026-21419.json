@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21419","published":"2026-12-07T02:18:15Z","modified":"2026-12-08T06:45:10.489398984Z","summary":"Malicious code in store-topstraching-by (npm)","affected":[{"package":{"name":"store-topstraching-by","ecosystem":"npm","purl":"pkg:npm/store-topstraching-by"},"versions":["99.0.0"]}]}

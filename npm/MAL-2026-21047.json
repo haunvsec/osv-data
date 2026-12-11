@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21047","published":"2026-12-03T15:19:13Z","modified":"2026-12-03T15:30:05.099687944Z","aliases":["GHSA-vmpj-wmx4-8qr6"],"summary":"Malicious code in oddsockets-react-native (npm)","affected":[{"package":{"name":"oddsockets-react-native","ecosystem":"npm","purl":"pkg:npm/oddsockets-react-native"},"versions":["1.0.1","1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21616","published":"2026-12-05T00:00:00Z","modified":"2026-12-08T22:00:10.943945700Z","summary":"Malicious code in crypt-validater (npm)","affected":[{"package":{"name":"crypt-validater","ecosystem":"npm","purl":"pkg:npm/crypt-validater"},"versions":["1.1.2"]}]}

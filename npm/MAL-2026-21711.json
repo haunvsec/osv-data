@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21711","published":"2026-12-08T20:53:37Z","modified":"2026-12-08T22:30:31.957665499Z","aliases":["GHSA-3x86-2283-5fhw"],"summary":"Malicious code in @shieldai/common (npm)","affected":[{"package":{"name":"@shieldai/common","ecosystem":"npm","purl":"pkg:npm/%40shieldai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

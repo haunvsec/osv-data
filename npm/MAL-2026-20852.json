@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20852","published":"2026-12-01T14:12:13Z","modified":"2026-12-01T14:30:11.247621323Z","aliases":["GHSA-5f5r-fpp7-4jpw"],"summary":"Malicious code in oh-aicoding-tool (npm)","affected":[{"package":{"name":"oh-aicoding-tool","ecosystem":"npm","purl":"pkg:npm/oh-aicoding-tool"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

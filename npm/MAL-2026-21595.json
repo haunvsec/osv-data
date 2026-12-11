@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21595","published":"2026-12-08T00:15:00Z","modified":"2026-12-08T00:45:13.673186948Z","aliases":["GHSA-4553-m974-q6ff"],"summary":"Malicious code in zyphraxd-features (npm)","affected":[{"package":{"name":"zyphraxd-features","ecosystem":"npm","purl":"pkg:npm/zyphraxd-features"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

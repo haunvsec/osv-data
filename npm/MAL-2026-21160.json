@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21160","published":"2026-12-06T04:54:31Z","modified":"2026-12-08T06:45:10.532578142Z","summary":"Malicious code in wyverent (npm)","affected":[{"package":{"name":"wyverent","ecosystem":"npm","purl":"pkg:npm/wyverent"},"versions":["99.0.0"]}]}

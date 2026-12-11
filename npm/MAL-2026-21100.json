@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21100","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:56.508925862Z","aliases":["GHSA-5gv7-chqq-52jc"],"summary":"Malicious code in drag-dialog (npm)","affected":[{"package":{"name":"drag-dialog","ecosystem":"npm","purl":"pkg:npm/drag-dialog"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20911","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:12.005363882Z","aliases":["GHSA-6jr5-r76m-xm3r"],"summary":"Malicious code in dvnk7z (npm)","affected":[{"package":{"name":"dvnk7z","ecosystem":"npm","purl":"pkg:npm/dvnk7z"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21342","published":"2026-12-07T17:37:50Z","modified":"2026-12-07T18:45:30.107530316Z","aliases":["GHSA-wjfv-p3w6-mcmx"],"summary":"Malicious code in mbhq2pl9_6c5 (npm)","affected":[{"package":{"name":"mbhq2pl9_6c5","ecosystem":"npm","purl":"pkg:npm/mbhq2pl9_6c5"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

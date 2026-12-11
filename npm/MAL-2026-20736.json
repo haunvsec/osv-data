@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20736","published":"2026-11-27T22:40:19Z","modified":"2026-11-27T23:30:07.141535092Z","aliases":["GHSA-9fpx-2hv2-9q73"],"summary":"Malicious code in cvcpg-sear (npm)","affected":[{"package":{"name":"cvcpg-sear","ecosystem":"npm","purl":"pkg:npm/cvcpg-sear"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

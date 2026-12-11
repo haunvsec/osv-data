@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20892","published":"2026-12-01T15:28:14Z","modified":"2026-12-01T16:32:19.577690805Z","aliases":["GHSA-xcg5-rmrf-xg3v"],"summary":"Malicious code in ziialeys (npm)","affected":[{"package":{"name":"ziialeys","ecosystem":"npm","purl":"pkg:npm/ziialeys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

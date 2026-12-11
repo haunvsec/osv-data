@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20937","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:14.117252020Z","aliases":["GHSA-55f9-h9rw-4r4f"],"summary":"Malicious code in vdv6jg (npm)","affected":[{"package":{"name":"vdv6jg","ecosystem":"npm","purl":"pkg:npm/vdv6jg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

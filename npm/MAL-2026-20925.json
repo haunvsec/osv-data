@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20925","published":"2026-12-01T22:25:54Z","modified":"2026-12-01T23:30:15.023322865Z","aliases":["GHSA-3wm6-93gq-qvm3"],"summary":"Malicious code in okboou (npm)","affected":[{"package":{"name":"okboou","ecosystem":"npm","purl":"pkg:npm/okboou"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

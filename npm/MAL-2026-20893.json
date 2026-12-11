@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20893","published":"2026-12-01T17:38:18Z","modified":"2026-12-01T18:30:04.294501073Z","aliases":["GHSA-hvmv-j3vm-793f"],"summary":"Malicious code in ts-hyper-utils (npm)","affected":[{"package":{"name":"ts-hyper-utils","ecosystem":"npm","purl":"pkg:npm/ts-hyper-utils"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21739","published":"2026-12-09T22:34:32Z","modified":"2026-12-09T22:45:05.363082900Z","summary":"Malicious code in lane-m-snackager-clean (npm)","affected":[{"package":{"name":"lane-m-snackager-clean","ecosystem":"npm","purl":"pkg:npm/lane-m-snackager-clean"},"versions":["1.0.0"]}]}

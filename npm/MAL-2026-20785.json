@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20785","published":"2026-11-30T17:50:53Z","modified":"2026-11-30T18:30:04.150284527Z","aliases":["GHSA-f5jh-f38x-hh4g"],"summary":"Malicious code in baileys-reseh (npm)","affected":[{"package":{"name":"baileys-reseh","ecosystem":"npm","purl":"pkg:npm/baileys-reseh"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

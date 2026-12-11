@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21192","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:07.552826713Z","aliases":["GHSA-g272-2r6w-99pf"],"summary":"Malicious code in bufepevor (npm)","affected":[{"package":{"name":"bufepevor","ecosystem":"npm","purl":"pkg:npm/bufepevor"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

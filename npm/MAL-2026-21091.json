@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21091","published":"2026-12-03T00:00:00Z","modified":"2026-12-10T00:45:05.518755312Z","aliases":["GHSA-6r3g-qmfg-hv49"],"summary":"Malicious code in findticketsxjn (npm)","affected":[{"package":{"name":"findticketsxjn","ecosystem":"npm","purl":"pkg:npm/findticketsxjn"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

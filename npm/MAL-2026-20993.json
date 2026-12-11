@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20993","published":"2026-12-02T15:53:56Z","modified":"2026-12-02T16:30:05.349527988Z","aliases":["GHSA-f9p3-f27p-862q"],"summary":"Malicious code in webmd-pim (npm)","affected":[{"package":{"name":"webmd-pim","ecosystem":"npm","purl":"pkg:npm/webmd-pim"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

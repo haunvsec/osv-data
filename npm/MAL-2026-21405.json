@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21405","published":"2026-12-07T17:42:35Z","modified":"2026-12-07T18:45:37.016418669Z","aliases":["GHSA-qpj5-5jpp-2qhg"],"summary":"Malicious code in w34eypfh_kx (npm)","affected":[{"package":{"name":"w34eypfh_kx","ecosystem":"npm","purl":"pkg:npm/w34eypfh_kx"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

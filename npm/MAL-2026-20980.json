@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20980","published":"2026-12-02T14:22:21Z","modified":"2026-12-02T14:30:07.829952910Z","aliases":["GHSA-prg3-3wgj-cp9h"],"summary":"Malicious code in rtcm-l402-bridge (npm)","affected":[{"package":{"name":"rtcm-l402-bridge","ecosystem":"npm","purl":"pkg:npm/rtcm-l402-bridge"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

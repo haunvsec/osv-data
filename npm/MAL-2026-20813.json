@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20813","published":"2026-11-06T00:00:00Z","modified":"2026-12-01T09:15:05.158337509Z","summary":"Malicious code in @yaszz/bail (npm)","affected":[{"package":{"name":"@yaszz/bail","ecosystem":"npm","purl":"pkg:npm/%40yaszz/bail"},"versions":["1.0.0"]}]}

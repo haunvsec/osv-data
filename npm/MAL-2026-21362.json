@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21362","published":"2026-12-07T17:40:57Z","modified":"2026-12-07T18:45:35.607291536Z","aliases":["GHSA-gg63-2pfm-3rjw"],"summary":"Malicious code in qigwhuvr7_a1f (npm)","affected":[{"package":{"name":"qigwhuvr7_a1f","ecosystem":"npm","purl":"pkg:npm/qigwhuvr7_a1f"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

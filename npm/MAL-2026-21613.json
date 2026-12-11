@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21613","published":"2026-12-01T00:00:00Z","modified":"2026-12-08T21:45:06.777884118Z","summary":"Malicious code in @roxylabss/baileys (npm)","affected":[{"package":{"name":"@roxylabss/baileys","ecosystem":"npm","purl":"pkg:npm/%40roxylabss/baileys"},"versions":["2.0.12"]}]}

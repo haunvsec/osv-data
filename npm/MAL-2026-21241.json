@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21241","published":"2026-12-07T16:32:15Z","modified":"2026-12-07T17:31:20.609440680Z","aliases":["GHSA-w8rv-8qmj-hf62"],"summary":"Malicious code in nezd-creed-3-film (npm)","affected":[{"package":{"name":"nezd-creed-3-film","ecosystem":"npm","purl":"pkg:npm/nezd-creed-3-film"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20918","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:14.730306419Z","aliases":["GHSA-gvpc-hgvh-w2jj"],"summary":"Malicious code in jg95ql (npm)","affected":[{"package":{"name":"jg95ql","ecosystem":"npm","purl":"pkg:npm/jg95ql"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

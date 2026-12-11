@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21065","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:13.889284196Z","aliases":["GHSA-9xxj-3v72-p9gf"],"summary":"Malicious code in env-expand-radix (npm)","affected":[{"package":{"name":"env-expand-radix","ecosystem":"npm","purl":"pkg:npm/env-expand-radix"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

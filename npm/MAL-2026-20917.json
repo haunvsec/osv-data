@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20917","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:14.612026058Z","aliases":["GHSA-hcx8-3jhg-8wfg"],"summary":"Malicious code in icbi50 (npm)","affected":[{"package":{"name":"icbi50","ecosystem":"npm","purl":"pkg:npm/icbi50"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21759","published":"2026-12-10T19:54:37Z","modified":"2026-12-10T20:30:05.929138523Z","summary":"Malicious code in calculatorscool346 (npm)","affected":[{"package":{"name":"calculatorscool346","ecosystem":"npm","purl":"pkg:npm/calculatorscool346"},"versions":["1.0.1"]}]}

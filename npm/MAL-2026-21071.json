@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21071","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:11.180913550Z","aliases":["GHSA-v775-w3cx-mv3f"],"summary":"Malicious code in prettier-resolver (npm)","affected":[{"package":{"name":"prettier-resolver","ecosystem":"npm","purl":"pkg:npm/prettier-resolver"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

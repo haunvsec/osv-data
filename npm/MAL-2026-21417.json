@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21417","published":"2026-12-04T18:00:00Z","modified":"2026-12-08T06:00:05.316434185Z","summary":"Malicious code in org.nuget.google.protobuf (npm)","affected":[{"package":{"name":"org.nuget.google.protobuf","ecosystem":"npm","purl":"pkg:npm/org.nuget.google.protobuf"},"versions":["3.36.2"]}]}

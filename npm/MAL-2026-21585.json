@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21585","published":"2026-12-08T00:24:44Z","modified":"2026-12-08T00:45:11.127361093Z","aliases":["GHSA-jhwh-mg9r-g682"],"summary":"Malicious code in oktz-curve25519 (npm)","affected":[{"package":{"name":"oktz-curve25519","ecosystem":"npm","purl":"pkg:npm/oktz-curve25519"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

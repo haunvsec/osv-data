@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21328","published":"2026-12-07T17:36:21Z","modified":"2026-12-07T18:45:25.015514962Z","aliases":["GHSA-6g88-m9g7-m9gq"],"summary":"Malicious code in jorns_xno07 (npm)","affected":[{"package":{"name":"jorns_xno07","ecosystem":"npm","purl":"pkg:npm/jorns_xno07"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

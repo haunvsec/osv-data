@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20707","published":"2026-11-26T21:00:00Z","modified":"2026-12-03T19:45:06.359789083Z","aliases":["GHSA-c267-hvq4-ghm8"],"summary":"Malicious code in garaya-jiklop (npm)","affected":[{"package":{"name":"garaya-jiklop","ecosystem":"npm","purl":"pkg:npm/garaya-jiklop"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

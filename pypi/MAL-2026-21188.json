@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21188","published":"2026-12-07T14:16:52Z","modified":"2026-12-07T19:15:07.293327849Z","summary":"Malicious code in py-dparsing (PyPI)","affected":[{"package":{"name":"py-dparsing","ecosystem":"PyPI","purl":"pkg:pypi/py-dparsing"},"versions":["3.3.4"]}]}

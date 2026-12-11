@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21748","published":"2026-12-10T09:19:41Z","modified":"2026-12-10T09:30:09.324606138Z","aliases":["GHSA-84xf-82x2-m8g6"],"summary":"Malicious code in b4n1-audit (npm)","affected":[{"package":{"name":"b4n1-audit","ecosystem":"npm","purl":"pkg:npm/b4n1-audit"},"versions":["0.3.3"]}]}

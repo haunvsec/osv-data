@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21750","published":"2026-12-10T15:07:26Z","modified":"2026-12-10T15:30:04.162780919Z","summary":"Malicious code in greeting-color (PyPI)","affected":[{"package":{"name":"greeting-color","ecosystem":"PyPI","purl":"pkg:pypi/greeting-color"},"versions":["1.8"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21756","published":"2026-12-10T19:35:24Z","modified":"2026-12-10T19:45:28.976411087Z","summary":"Malicious code in databse-json (npm)","affected":[{"package":{"name":"databse-json","ecosystem":"npm","purl":"pkg:npm/databse-json"},"versions":["2.1.2"]}]}

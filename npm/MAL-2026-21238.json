@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21238","published":"2026-12-07T17:03:42Z","modified":"2026-12-07T17:31:18.379470167Z","aliases":["GHSA-8373-mch3-g7qc"],"summary":"Malicious code in kimetsunoyaiba (npm)","affected":[{"package":{"name":"kimetsunoyaiba","ecosystem":"npm","purl":"pkg:npm/kimetsunoyaiba"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

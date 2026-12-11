@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21173","published":"2026-12-02T18:54:55Z","modified":"2026-12-07T08:30:07.521843480Z","summary":"Malicious code in @estheryu/baileys (npm)","affected":[{"package":{"name":"@estheryu/baileys","ecosystem":"npm","purl":"pkg:npm/%40estheryu/baileys"},"versions":["1.0.0"]}]}

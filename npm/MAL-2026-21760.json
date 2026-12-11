@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21760","published":"2026-12-10T19:41:35Z","modified":"2026-12-10T20:30:05.947916412Z","summary":"Malicious code in nullsub (npm)","affected":[{"package":{"name":"nullsub","ecosystem":"npm","purl":"pkg:npm/nullsub"},"versions":["1.11.15"]}]}

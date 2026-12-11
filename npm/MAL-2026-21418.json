@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21418","published":"2026-12-07T06:00:27Z","modified":"2026-12-08T06:45:10.593289416Z","summary":"Malicious code in player-core-base (npm)","affected":[{"package":{"name":"player-core-base","ecosystem":"npm","purl":"pkg:npm/player-core-base"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20833","published":"2026-12-01T12:58:46Z","modified":"2026-12-01T13:30:12.185888841Z","aliases":["GHSA-6r74-qw78-5vqp"],"summary":"Malicious code in lib-d (npm)","affected":[{"package":{"name":"lib-d","ecosystem":"npm","purl":"pkg:npm/lib-d"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

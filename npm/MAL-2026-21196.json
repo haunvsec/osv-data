@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21196","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:05.931364197Z","aliases":["GHSA-5cc3-2m5p-62jj"],"summary":"Malicious code in hctest1794516986 (npm)","affected":[{"package":{"name":"hctest1794516986","ecosystem":"npm","purl":"pkg:npm/hctest1794516986"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

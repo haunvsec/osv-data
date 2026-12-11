@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21012","published":"2026-12-02T16:13:26Z","modified":"2026-12-03T08:15:05.500365747Z","summary":"Malicious code in @coinme-security/risk-sdk-react-native (npm)","affected":[{"package":{"name":"@coinme-security/risk-sdk-react-native","ecosystem":"npm","purl":"pkg:npm/%40coinme-security/risk-sdk-react-native"},"versions":["99.0.0"]}]}

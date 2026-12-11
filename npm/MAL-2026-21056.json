@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21056","published":"2026-12-03T18:17:33Z","modified":"2026-12-03T18:30:15.397073864Z","aliases":["GHSA-54p3-wmgf-5v8r"],"summary":"Malicious code in @goriv/eux (npm)","affected":[{"package":{"name":"@goriv/eux","ecosystem":"npm","purl":"pkg:npm/%40goriv/eux"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

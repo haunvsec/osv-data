@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21020","published":"2026-12-02T13:25:14Z","modified":"2026-12-03T08:15:05.515282605Z","summary":"Malicious code in coinme-greendot (npm)","affected":[{"package":{"name":"coinme-greendot","ecosystem":"npm","purl":"pkg:npm/coinme-greendot"},"versions":["99.0.0"]}]}

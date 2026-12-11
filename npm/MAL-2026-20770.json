@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20770","published":"2026-11-27T04:00:07Z","modified":"2026-12-03T06:30:05.721948124Z","summary":"Malicious code in @ngp-ui/api-client (npm)","affected":[{"package":{"name":"@ngp-ui/api-client","ecosystem":"npm","purl":"pkg:npm/%40ngp-ui/api-client"},"versions":["99.0.0"]}]}

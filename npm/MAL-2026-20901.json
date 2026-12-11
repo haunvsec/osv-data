@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20901","published":"2026-12-01T22:25:53Z","modified":"2026-12-01T23:30:11.802047952Z","aliases":["GHSA-7592-2ccp-3jw8"],"summary":"Malicious code in 2ejka1 (npm)","affected":[{"package":{"name":"2ejka1","ecosystem":"npm","purl":"pkg:npm/2ejka1"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

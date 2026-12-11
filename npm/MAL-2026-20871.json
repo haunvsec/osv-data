@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20871","published":"2026-12-01T14:39:20Z","modified":"2026-12-01T15:30:06.106212060Z","aliases":["GHSA-3r68-fgvg-8m2g"],"summary":"Malicious code in shadowx-fbdl (npm)","affected":[{"package":{"name":"shadowx-fbdl","ecosystem":"npm","purl":"pkg:npm/shadowx-fbdl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

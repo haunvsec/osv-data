@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21104","published":"2026-12-03T23:13:06Z","modified":"2026-12-03T23:31:18.988079746Z","aliases":["GHSA-6f4p-89xh-8gqg"],"summary":"Malicious code in hyupload-vue2sl (npm)","affected":[{"package":{"name":"hyupload-vue2sl","ecosystem":"npm","purl":"pkg:npm/hyupload-vue2sl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21068","published":"2026-12-03T17:49:37Z","modified":"2026-12-03T18:30:12.388047770Z","aliases":["GHSA-32mq-x2mc-922q"],"summary":"Malicious code in iso-datetime-31 (npm)","affected":[{"package":{"name":"iso-datetime-31","ecosystem":"npm","purl":"pkg:npm/iso-datetime-31"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

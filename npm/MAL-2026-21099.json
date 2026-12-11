@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21099","published":"2026-12-03T23:11:00Z","modified":"2026-12-03T23:31:41.988539794Z","aliases":["GHSA-826q-97x4-g329"],"summary":"Malicious code in currency-player (npm)","affected":[{"package":{"name":"currency-player","ecosystem":"npm","purl":"pkg:npm/currency-player"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

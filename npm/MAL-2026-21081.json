@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21081","published":"2026-12-03T20:39:12Z","modified":"2026-12-03T20:45:10.611816969Z","summary":"Malicious code in neun-by-neun (npm)","affected":[{"package":{"name":"neun-by-neun","ecosystem":"npm","purl":"pkg:npm/neun-by-neun"},"versions":["0.1.0"]}]}

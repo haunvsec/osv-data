@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21416","published":"2026-12-04T18:00:00Z","modified":"2026-12-08T06:00:05.283051486Z","summary":"Malicious code in com.unity.profiling.core (npm)","affected":[{"package":{"name":"com.unity.profiling.core","ecosystem":"npm","purl":"pkg:npm/com.unity.profiling.core"},"versions":["1.0.0"]}]}

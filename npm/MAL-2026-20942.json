@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20942","published":"2026-12-01T22:25:54Z","modified":"2026-12-01T23:30:14.113047610Z","aliases":["GHSA-q287-v799-vchj"],"summary":"Malicious code in xbtbdg (npm)","affected":[{"package":{"name":"xbtbdg","ecosystem":"npm","purl":"pkg:npm/xbtbdg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

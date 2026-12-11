@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21414","published":"2026-12-04T18:00:00Z","modified":"2026-12-08T06:00:05.280125056Z","summary":"Malicious code in com.niftyhat.fuzzysharp (npm)","affected":[{"package":{"name":"com.niftyhat.fuzzysharp","ecosystem":"npm","purl":"pkg:npm/com.niftyhat.fuzzysharp"},"versions":["2.0.0"]}]}

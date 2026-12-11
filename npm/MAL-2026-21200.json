@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21200","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:05.922640904Z","aliases":["GHSA-v59p-j3j2-mqh8"],"summary":"Malicious code in xoqajunix (npm)","affected":[{"package":{"name":"xoqajunix","ecosystem":"npm","purl":"pkg:npm/xoqajunix"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21564","published":"2026-12-07T22:23:44Z","modified":"2026-12-07T22:45:04.803073027Z","summary":"Malicious code in furukotest (npm)","affected":[{"package":{"name":"furukotest","ecosystem":"npm","purl":"pkg:npm/furukotest"},"versions":["4.7.0","4.6.9"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21076","published":"2026-12-03T20:19:53Z","modified":"2026-12-08T19:45:06.091880163Z","aliases":["GHSA-c9wv-9jmg-f7jp"],"summary":"Malicious code in kiki-agent (npm)","affected":[{"package":{"name":"kiki-agent","ecosystem":"npm","purl":"pkg:npm/kiki-agent"},"versions":["0.6.2","0.7.0"]}]}

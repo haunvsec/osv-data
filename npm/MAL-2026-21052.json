@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21052","published":"2026-12-03T18:14:22Z","modified":"2026-12-03T18:30:10.494771177Z","aliases":["GHSA-8xjw-9fpp-rvjh"],"summary":"Malicious code in @aaasd/pocpoc (npm)","affected":[{"package":{"name":"@aaasd/pocpoc","ecosystem":"npm","purl":"pkg:npm/%40aaasd/pocpoc"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

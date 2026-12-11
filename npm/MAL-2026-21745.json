@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21745","published":"2026-12-09T22:31:48Z","modified":"2026-12-09T22:45:05.358200802Z","summary":"Malicious code in quiet-lantern-b4f6 (npm)","affected":[{"package":{"name":"quiet-lantern-b4f6","ecosystem":"npm","purl":"pkg:npm/quiet-lantern-b4f6"},"versions":["1.0.0"]}]}

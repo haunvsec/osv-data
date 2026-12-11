@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21057","published":"2026-12-03T18:02:44Z","modified":"2026-12-03T18:30:15.294153821Z","aliases":["GHSA-vrjc-7g64-75hv"],"summary":"Malicious code in @haseefai/blip-linux-arm64 (npm)","affected":[{"package":{"name":"@haseefai/blip-linux-arm64","ecosystem":"npm","purl":"pkg:npm/%40haseefai/blip-linux-arm64"},"versions":["0.1.0"]}]}

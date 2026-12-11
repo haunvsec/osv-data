@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20867","published":"2026-12-01T15:13:27Z","modified":"2026-12-01T15:30:04.612281691Z","aliases":["GHSA-fqm3-7h29-mjj8"],"summary":"Malicious code in nme-library (npm)","affected":[{"package":{"name":"nme-library","ecosystem":"npm","purl":"pkg:npm/nme-library"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

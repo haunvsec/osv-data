@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21587","published":"2026-12-08T00:24:44Z","modified":"2026-12-08T00:45:12.133279828Z","aliases":["GHSA-xqrx-mh7x-vv4m"],"summary":"Malicious code in oktz-signal (npm)","affected":[{"package":{"name":"oktz-signal","ecosystem":"npm","purl":"pkg:npm/oktz-signal"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

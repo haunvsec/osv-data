@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20837","published":"2026-12-01T12:58:47Z","modified":"2026-12-01T13:30:09.179930418Z","aliases":["GHSA-hmvg-6r84-2hvh"],"summary":"Malicious code in non-stylex-lib (npm)","affected":[{"package":{"name":"non-stylex-lib","ecosystem":"npm","purl":"pkg:npm/non-stylex-lib"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

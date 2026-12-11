@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21193","published":"2026-12-07T14:43:51Z","modified":"2026-12-07T15:30:08.454423457Z","aliases":["GHSA-7p46-mg67-xqgg"],"summary":"Malicious code in cuckooroot (npm)","affected":[{"package":{"name":"cuckooroot","ecosystem":"npm","purl":"pkg:npm/cuckooroot"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

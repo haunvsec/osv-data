@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21117","published":"2026-12-04T00:17:27Z","modified":"2026-12-04T01:15:06.213073506Z","aliases":["GHSA-24xv-6c4v-5vg8"],"summary":"Malicious code in env-expand-node (npm)","affected":[{"package":{"name":"env-expand-node","ecosystem":"npm","purl":"pkg:npm/env-expand-node"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

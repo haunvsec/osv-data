@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20895","published":"2026-12-01T21:19:52Z","modified":"2026-12-01T21:30:05.026731944Z","aliases":["GHSA-hg4x-758f-fg74"],"summary":"Malicious code in algochat-ai (npm)","affected":[{"package":{"name":"algochat-ai","ecosystem":"npm","purl":"pkg:npm/algochat-ai"},"versions":["1.0.0"]}]}

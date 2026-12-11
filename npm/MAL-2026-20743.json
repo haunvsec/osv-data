@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20743","published":"2026-11-27T23:17:37Z","modified":"2026-11-28T00:45:32.439910125Z","aliases":["GHSA-hwxc-h2j7-h38q"],"summary":"Malicious code in localedate (npm)","affected":[{"package":{"name":"localedate","ecosystem":"npm","purl":"pkg:npm/localedate"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

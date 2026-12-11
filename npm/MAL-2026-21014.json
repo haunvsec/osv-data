@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21014","published":"2026-12-02T16:12:39Z","modified":"2026-12-03T08:15:06.812075247Z","summary":"Malicious code in @coinme-security/vault-sdk-react-native (npm)","affected":[{"package":{"name":"@coinme-security/vault-sdk-react-native","ecosystem":"npm","purl":"pkg:npm/%40coinme-security/vault-sdk-react-native"},"versions":["99.0.0"]}]}

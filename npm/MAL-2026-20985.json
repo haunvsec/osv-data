@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20985","published":"2026-12-02T15:45:06Z","modified":"2026-12-02T16:30:04.211469417Z","aliases":["GHSA-5v84-mq97-2368"],"summary":"Malicious code in gcoyp-xipvb-util (npm)","affected":[{"package":{"name":"gcoyp-xipvb-util","ecosystem":"npm","purl":"pkg:npm/gcoyp-xipvb-util"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

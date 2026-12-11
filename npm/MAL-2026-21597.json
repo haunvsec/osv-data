@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21597","published":"2026-12-05T00:00:00Z","modified":"2026-12-08T06:45:10.535225585Z","summary":"Malicious code in faster-axios (npm)","affected":[{"package":{"name":"faster-axios","ecosystem":"npm","purl":"pkg:npm/faster-axios"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

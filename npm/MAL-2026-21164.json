@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21164","published":"2026-12-06T18:17:33Z","modified":"2026-12-06T18:30:04.945110874Z","aliases":["GHSA-xxqg-p4jr-fqxx"],"summary":"Malicious code in watchmen-cli-win32-x64 (npm)","affected":[{"package":{"name":"watchmen-cli-win32-x64","ecosystem":"npm","purl":"pkg:npm/watchmen-cli-win32-x64"},"versions":["3.2.1"]}]}

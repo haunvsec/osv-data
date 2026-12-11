@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21767","published":"2026-12-10T20:22:07Z","modified":"2026-12-10T20:45:03.859693757Z","summary":"Malicious code in py-edge-telemetry (PyPI)","affected":[{"package":{"name":"py-edge-telemetry","ecosystem":"PyPI","purl":"pkg:pypi/py-edge-telemetry"},"versions":["0.1.1","0.1.0"]}]}

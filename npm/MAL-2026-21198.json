@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21198","published":"2026-12-07T14:36:22Z","modified":"2026-12-07T15:30:05.926798573Z","aliases":["GHSA-3wh9-hv82-6m9j"],"summary":"Malicious code in stageprobe (npm)","affected":[{"package":{"name":"stageprobe","ecosystem":"npm","purl":"pkg:npm/stageprobe"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

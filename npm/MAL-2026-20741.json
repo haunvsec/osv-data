@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20741","published":"2026-11-27T22:40:19Z","modified":"2026-11-27T23:30:07.773539031Z","aliases":["GHSA-7792-2fvq-9945"],"summary":"Malicious code in vourfly-search (npm)","affected":[{"package":{"name":"vourfly-search","ecosystem":"npm","purl":"pkg:npm/vourfly-search"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

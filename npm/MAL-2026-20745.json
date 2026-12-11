@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20745","published":"2026-11-28T19:14:24Z","modified":"2026-11-28T19:30:04.343909930Z","aliases":["GHSA-m84r-3742-mc89"],"summary":"Malicious code in skilldrop-cli (npm)","affected":[{"package":{"name":"skilldrop-cli","ecosystem":"npm","purl":"pkg:npm/skilldrop-cli"},"versions":["1.19.0"]}]}

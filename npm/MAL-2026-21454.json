@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21454","published":"2026-12-07T18:38:06Z","modified":"2026-12-07T20:30:08.800055094Z","aliases":["GHSA-x3hq-gm5j-9885"],"summary":"Malicious code in bjqkm_xv (npm)","affected":[{"package":{"name":"bjqkm_xv","ecosystem":"npm","purl":"pkg:npm/bjqkm_xv"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

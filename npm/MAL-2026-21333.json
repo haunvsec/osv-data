@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21333","published":"2026-12-07T17:40:56Z","modified":"2026-12-07T18:45:30.056447895Z","aliases":["GHSA-8p85-9j46-fpfw"],"summary":"Malicious code in kraz_pn (npm)","affected":[{"package":{"name":"kraz_pn","ecosystem":"npm","purl":"pkg:npm/kraz_pn"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

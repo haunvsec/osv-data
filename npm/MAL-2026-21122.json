@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21122","published":"2026-12-04T00:17:27Z","modified":"2026-12-04T01:15:04.784677533Z","aliases":["GHSA-8884-fpfh-78w4"],"summary":"Malicious code in result-type-io (npm)","affected":[{"package":{"name":"result-type-io","ecosystem":"npm","purl":"pkg:npm/result-type-io"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

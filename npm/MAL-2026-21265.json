@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21265","published":"2026-12-07T17:42:35Z","modified":"2026-12-07T18:45:22.399713799Z","aliases":["GHSA-96rr-8rhf-7m49"],"summary":"Malicious code in ads58c7_zjdpe (npm)","affected":[{"package":{"name":"ads58c7_zjdpe","ecosystem":"npm","purl":"pkg:npm/ads58c7_zjdpe"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

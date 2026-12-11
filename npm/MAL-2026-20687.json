@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20687","published":"2026-11-27T05:29:46Z","modified":"2026-11-27T06:30:03.963989319Z","aliases":["GHSA-xpw5-gfcw-m3cj"],"summary":"Malicious code in @omnitron-dev/omnitron (npm)","affected":[{"package":{"name":"@omnitron-dev/omnitron","ecosystem":"npm","purl":"pkg:npm/%40omnitron-dev/omnitron"},"versions":["0.4.18"]}]}

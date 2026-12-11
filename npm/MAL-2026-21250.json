@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21250","published":"2026-12-07T16:32:15Z","modified":"2026-12-07T17:31:18.487306760Z","aliases":["GHSA-vr89-2pcp-fjjp"],"summary":"Malicious code in videa-hu-creed-3 (npm)","affected":[{"package":{"name":"videa-hu-creed-3","ecosystem":"npm","purl":"pkg:npm/videa-hu-creed-3"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

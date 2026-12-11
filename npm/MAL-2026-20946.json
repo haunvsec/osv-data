@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20946","published":"2026-12-01T00:00:00Z","modified":"2026-12-02T01:45:22.925417430Z","summary":"Malicious code in native-rabobank (npm)","affected":[{"package":{"name":"native-rabobank","ecosystem":"npm","purl":"pkg:npm/native-rabobank"},"versions":["1.0.0"]}]}

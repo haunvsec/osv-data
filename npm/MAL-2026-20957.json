@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20957","published":"2026-12-01T14:29:32Z","modified":"2026-12-03T14:30:07.572155672Z","aliases":["GHSA-x2wf-pcrq-c4q5"],"summary":"Malicious code in corsair-nav (npm)","affected":[{"package":{"name":"corsair-nav","ecosystem":"npm","purl":"pkg:npm/corsair-nav"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

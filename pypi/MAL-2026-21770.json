@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21770","published":"2026-12-10T21:01:43Z","modified":"2026-12-10T21:16:48.808949094Z","summary":"Malicious code in gs-quant-auth (PyPI)","affected":[{"package":{"name":"gs-quant-auth","ecosystem":"PyPI","purl":"pkg:pypi/gs-quant-auth"},"versions":["4.8.0"]}]}

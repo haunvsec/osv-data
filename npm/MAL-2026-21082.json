@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21082","published":"2026-12-03T20:38:44Z","modified":"2026-12-07T15:30:07.480362691Z","aliases":["GHSA-4j2v-hvc8-588c"],"summary":"Malicious code in nocuhel (npm)","affected":[{"package":{"name":"nocuhel","ecosystem":"npm","purl":"pkg:npm/nocuhel"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

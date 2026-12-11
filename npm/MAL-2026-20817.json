@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20817","published":"2026-11-27T18:00:00Z","modified":"2026-12-01T09:45:15.578048618Z","summary":"Malicious code in @rizzzdcc/alwaysrizz (npm)","affected":[{"package":{"name":"@rizzzdcc/alwaysrizz","ecosystem":"npm","purl":"pkg:npm/%40rizzzdcc/alwaysrizz"},"versions":["2.0.0"]}]}

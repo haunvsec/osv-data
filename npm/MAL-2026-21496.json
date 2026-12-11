@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21496","published":"2026-12-07T18:34:06Z","modified":"2026-12-07T20:30:13.366687776Z","aliases":["GHSA-9fpr-2qjv-8pxp"],"summary":"Malicious code in n7xwc_owk1a (npm)","affected":[{"package":{"name":"n7xwc_owk1a","ecosystem":"npm","purl":"pkg:npm/n7xwc_owk1a"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

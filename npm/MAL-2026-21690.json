@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21690","published":"2026-12-08T20:53:34Z","modified":"2026-12-08T22:30:21.225642898Z","aliases":["GHSA-fwv9-h78g-c9mh"],"summary":"Malicious code in @nexa_ai/common (npm)","affected":[{"package":{"name":"@nexa_ai/common","ecosystem":"npm","purl":"pkg:npm/%40nexa_ai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

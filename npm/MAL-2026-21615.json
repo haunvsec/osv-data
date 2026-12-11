@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21615","published":"2026-12-04T00:00:00Z","modified":"2026-12-08T21:45:06.772288041Z","summary":"Malicious code in @rydaimut/baileys (npm)","affected":[{"package":{"name":"@rydaimut/baileys","ecosystem":"npm","purl":"pkg:npm/%40rydaimut/baileys"},"versions":["1.0.0"]}]}

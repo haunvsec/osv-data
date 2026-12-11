@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20769","published":"2026-11-25T00:00:00Z","modified":"2026-11-30T03:45:05.429501760Z","summary":"Malicious code in @kui-react/checkbox (npm)","affected":[{"package":{"name":"@kui-react/checkbox","ecosystem":"npm","purl":"pkg:npm/%40kui-react/checkbox"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

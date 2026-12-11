@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21583","published":"2026-12-08T00:18:33Z","modified":"2026-12-08T00:45:09.572193674Z","aliases":["GHSA-qgcx-q7mx-x2hg"],"summary":"Malicious code in lily-baileys (npm)","affected":[{"package":{"name":"lily-baileys","ecosystem":"npm","purl":"pkg:npm/lily-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21018","published":"2026-12-02T13:24:02Z","modified":"2026-12-03T08:15:06.807337732Z","summary":"Malicious code in coinme-edd (npm)","affected":[{"package":{"name":"coinme-edd","ecosystem":"npm","purl":"pkg:npm/coinme-edd"},"versions":["99.0.0"]}]}

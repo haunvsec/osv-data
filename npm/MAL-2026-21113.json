@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21113","published":"2026-12-03T23:13:06Z","modified":"2026-12-03T23:31:52.762642117Z","aliases":["GHSA-8x93-622j-8v8w"],"summary":"Malicious code in zwplayer-react-sl (npm)","affected":[{"package":{"name":"zwplayer-react-sl","ecosystem":"npm","purl":"pkg:npm/zwplayer-react-sl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

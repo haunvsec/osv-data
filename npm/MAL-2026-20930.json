@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20930","published":"2026-12-01T22:25:54Z","modified":"2026-12-01T23:30:13.713489668Z","aliases":["GHSA-8px8-gv5v-mp6f"],"summary":"Malicious code in rv0p04 (npm)","affected":[{"package":{"name":"rv0p04","ecosystem":"npm","purl":"pkg:npm/rv0p04"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

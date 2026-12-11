@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21734","published":"2026-12-09T09:57:26Z","modified":"2026-12-09T10:30:05.374598221Z","aliases":["GHSA-g57c-wphx-39x4"],"summary":"Malicious code in @scanx-sec/rules (npm)","affected":[{"package":{"name":"@scanx-sec/rules","ecosystem":"npm","purl":"pkg:npm/%40scanx-sec/rules"},"versions":["0.1.0"]}]}

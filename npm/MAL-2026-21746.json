@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21746","published":"2026-12-09T22:31:57Z","modified":"2026-12-09T22:45:05.367556638Z","summary":"Malicious code in quiet-lantern-e9db (npm)","affected":[{"package":{"name":"quiet-lantern-e9db","ecosystem":"npm","purl":"pkg:npm/quiet-lantern-e9db"},"versions":["1.0.0"]}]}

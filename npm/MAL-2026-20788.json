@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20788","published":"2026-11-30T17:54:27Z","modified":"2026-11-30T18:30:04.152423371Z","aliases":["GHSA-5x9r-hggh-p3h8"],"summary":"Malicious code in rest-easy-style (npm)","affected":[{"package":{"name":"rest-easy-style","ecosystem":"npm","purl":"pkg:npm/rest-easy-style"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

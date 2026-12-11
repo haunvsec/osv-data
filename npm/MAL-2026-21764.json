@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21764","published":"2026-12-10T20:09:21Z","modified":"2026-12-10T20:30:05.904485354Z","aliases":["GHSA-xp2c-24hx-cchf"],"summary":"Malicious code in create-zero101 (npm)","affected":[{"package":{"name":"create-zero101","ecosystem":"npm","purl":"pkg:npm/create-zero101"},"versions":["0.9.0"]}]}

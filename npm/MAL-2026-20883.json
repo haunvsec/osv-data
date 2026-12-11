@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20883","published":"2026-12-01T16:04:24Z","modified":"2026-12-01T16:31:22.148188138Z","aliases":["GHSA-rj6m-82hg-c8wg"],"summary":"Malicious code in tunnel-xinyi (npm)","affected":[{"package":{"name":"tunnel-xinyi","ecosystem":"npm","purl":"pkg:npm/tunnel-xinyi"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

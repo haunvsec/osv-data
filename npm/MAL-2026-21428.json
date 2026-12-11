@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21428","published":"2026-12-07T18:34:06Z","modified":"2026-12-07T20:30:12.076625141Z","aliases":["GHSA-mf23-5q8w-f9xx"],"summary":"Malicious code in 4fq_px5 (npm)","affected":[{"package":{"name":"4fq_px5","ecosystem":"npm","purl":"pkg:npm/4fq_px5"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

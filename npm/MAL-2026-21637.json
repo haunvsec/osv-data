@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21637","published":"2026-12-08T20:53:26Z","modified":"2026-12-08T22:30:19.527480423Z","aliases":["GHSA-pj2x-5x83-6f55"],"summary":"Malicious code in @astranis/common (npm)","affected":[{"package":{"name":"@astranis/common","ecosystem":"npm","purl":"pkg:npm/%40astranis/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20699","published":"2026-11-27T14:01:21Z","modified":"2026-11-27T14:30:05.173999744Z","aliases":["GHSA-c7jw-r5j8-2jjw"],"summary":"Malicious code in dtec-bail (npm)","affected":[{"package":{"name":"dtec-bail","ecosystem":"npm","purl":"pkg:npm/dtec-bail"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

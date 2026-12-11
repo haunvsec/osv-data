@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21009","published":"2026-12-02T16:12:28Z","modified":"2026-12-03T08:15:06.811241902Z","summary":"Malicious code in @coinme-security/onboarding-sdk-react (npm)","affected":[{"package":{"name":"@coinme-security/onboarding-sdk-react","ecosystem":"npm","purl":"pkg:npm/%40coinme-security/onboarding-sdk-react"},"versions":["99.0.0"]}]}

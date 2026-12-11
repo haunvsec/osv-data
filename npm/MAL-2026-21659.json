@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21659","published":"2026-12-08T20:53:29Z","modified":"2026-12-08T22:30:22.974400900Z","aliases":["GHSA-f6r4-pq37-9p6g"],"summary":"Malicious code in @dadaai/common (npm)","affected":[{"package":{"name":"@dadaai/common","ecosystem":"npm","purl":"pkg:npm/%40dadaai/common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

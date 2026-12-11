@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20742","published":"2026-11-27T22:40:19Z","modified":"2026-11-27T23:30:08.116772057Z","aliases":["GHSA-2j2v-j986-9rwv"],"summary":"Malicious code in vourfly-tele (npm)","affected":[{"package":{"name":"vourfly-tele","ecosystem":"npm","purl":"pkg:npm/vourfly-tele"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

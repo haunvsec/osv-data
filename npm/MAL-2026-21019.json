@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21019","published":"2026-12-02T13:23:14Z","modified":"2026-12-03T08:15:06.818229205Z","summary":"Malicious code in coinme-engage (npm)","affected":[{"package":{"name":"coinme-engage","ecosystem":"npm","purl":"pkg:npm/coinme-engage"},"versions":["99.0.0"]}]}

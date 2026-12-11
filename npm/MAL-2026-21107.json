@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21107","published":"2026-12-03T23:13:06Z","modified":"2026-12-03T23:31:23.901277259Z","aliases":["GHSA-r39q-8fg8-vcwc"],"summary":"Malicious code in sl-upload (npm)","affected":[{"package":{"name":"sl-upload","ecosystem":"npm","purl":"pkg:npm/sl-upload"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

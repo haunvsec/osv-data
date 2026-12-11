@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-20814","published":"2026-11-29T01:11:08Z","modified":"2026-12-02T03:45:05.286606688Z","summary":"Malicious code in combined-baileys (npm)","affected":[{"package":{"name":"combined-baileys","ecosystem":"npm","purl":"pkg:npm/combined-baileys"},"versions":["1.0.0","1.0.1","1.1.4"]}]}

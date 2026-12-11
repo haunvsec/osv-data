@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21094","published":"2026-12-03T00:00:00Z","modified":"2026-12-10T21:15:35.036989279Z","aliases":["GHSA-j894-c4rf-cjxc"],"summary":"Malicious code in ticketsforapprove (npm)","affected":[{"package":{"name":"ticketsforapprove","ecosystem":"npm","purl":"pkg:npm/ticketsforapprove"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

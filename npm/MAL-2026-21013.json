@@ -1,0 +1,1 @@
+{"schema_version":"1.9.2","id":"MAL-2026-21013","published":"2026-12-02T16:14:00Z","modified":"2026-12-03T08:15:05.512136694Z","summary":"Malicious code in @coinme-security/vault-sdk-js (npm)","affected":[{"package":{"name":"@coinme-security/vault-sdk-js","ecosystem":"npm","purl":"pkg:npm/%40coinme-security/vault-sdk-js"},"versions":["99.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21758","published":"2026-12-10T19:45:13Z","modified":"2026-12-10T20:30:05.227651562Z","summary":"Malicious code in @rootenterprise/rootrework (npm)","affected":[{"package":{"name":"@rootenterprise/rootrework","ecosystem":"npm","purl":"pkg:npm/%40rootenterprise/rootrework"},"versions":["1.0.1"]}]}

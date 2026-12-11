@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21603","published":"2026-12-08T20:54:37Z","modified":"2026-12-08T21:15:04.894064160Z","summary":"Malicious code in condemnedforce-bayiles (npm)","affected":[{"package":{"name":"condemnedforce-bayiles","ecosystem":"npm","purl":"pkg:npm/condemnedforce-bayiles"},"versions":["2.3.0-clean"]}]}
