@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21832","published":"2026-12-14T09:34:55Z","modified":"2026-12-14T10:30:04.368021354Z","aliases":["GHSA-3r6q-99q5-gx6g"],"summary":"Malicious code in dsh-qx-purge (npm)","affected":[{"package":{"name":"dsh-qx-purge","ecosystem":"npm","purl":"pkg:npm/dsh-qx-purge"},"versions":["3.0.0","2.2.1"]}]}

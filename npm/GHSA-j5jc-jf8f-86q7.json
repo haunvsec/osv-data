@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-j5jc-jf8f-86q7","published":"2020-09-01T20:38:30Z","modified":"2023-07-27T20:34:44Z","summary":"Malicious Package in dictum.js","affected":[{"package":{"name":"dictum.js","ecosystem":"npm","purl":"pkg:npm/dictum.js"},"versions":["1.0.5"]}]}
+{"schema_version":"1.9.0","id":"GHSA-j5jc-jf8f-86q7","published":"2020-09-01T20:38:30Z","modified":"2023-07-27T20:34:44Z","summary":"Malicious Package in dictum.js","affected":[{"package":{"name":"dictum.js","ecosystem":"npm","purl":"pkg:npm/dictum.js"},"versions":["1.0.5"]}]}

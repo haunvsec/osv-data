@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21824","published":"2026-12-11T21:05:00Z","modified":"2026-12-14T05:45:04.229767761Z","summary":"Malicious code in @habibicox10/zapo-id (npm)","affected":[{"package":{"name":"@habibicox10/zapo-id","ecosystem":"npm","purl":"pkg:npm/%40habibicox10/zapo-id"},"versions":["1.10.0","1.10.1"]}]}

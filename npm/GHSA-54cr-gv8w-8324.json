@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-54cr-gv8w-8324","published":"2020-09-01T20:36:22Z","modified":"2023-07-27T20:32:35Z","summary":"Malicious Package in xoc","affected":[{"package":{"name":"xoc","ecosystem":"npm","purl":"pkg:npm/xoc"},"versions":["1.0.7"]}]}
+{"schema_version":"1.9.0","id":"GHSA-54cr-gv8w-8324","published":"2020-09-01T20:36:22Z","modified":"2023-07-27T20:32:35Z","summary":"Malicious Package in xoc","affected":[{"package":{"name":"xoc","ecosystem":"npm","purl":"pkg:npm/xoc"},"versions":["1.0.7"]}]}

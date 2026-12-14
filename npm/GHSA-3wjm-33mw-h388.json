@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-3wjm-33mw-h388","published":"2020-09-01T20:34:14Z","modified":"2023-07-27T20:10:51Z","summary":"Malicious Package in s3asy","affected":[{"package":{"name":"s3asy","ecosystem":"npm","purl":"pkg:npm/s3asy"},"versions":["0.4.8"]}]}
+{"schema_version":"1.9.0","id":"GHSA-3wjm-33mw-h388","published":"2020-09-01T20:34:14Z","modified":"2023-07-27T20:10:51Z","summary":"Malicious Package in s3asy","affected":[{"package":{"name":"s3asy","ecosystem":"npm","purl":"pkg:npm/s3asy"},"versions":["0.4.8"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21828","published":"2026-12-13T21:47:26Z","modified":"2026-12-14T06:00:14.518428145Z","summary":"Malicious code in @dead.internet.company/hal-assistant (npm)","affected":[{"package":{"name":"@dead.internet.company/hal-assistant","ecosystem":"npm","purl":"pkg:npm/%40dead.internet.company/hal-assistant"},"versions":["1.0.0"]}]}

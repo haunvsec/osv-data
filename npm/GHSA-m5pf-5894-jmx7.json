@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-m5pf-5894-jmx7","published":"2020-09-03T19:08:00Z","modified":"2023-07-25T20:37:38Z","summary":"Malicious Package in sailclothjs","affected":[{"package":{"name":"sailclothjs","ecosystem":"npm","purl":"pkg:npm/sailclothjs"},"versions":["1.2.6"]}]}
+{"schema_version":"1.9.0","id":"GHSA-m5pf-5894-jmx7","published":"2020-09-03T19:08:00Z","modified":"2023-07-25T20:37:38Z","summary":"Malicious Package in sailclothjs","affected":[{"package":{"name":"sailclothjs","ecosystem":"npm","purl":"pkg:npm/sailclothjs"},"versions":["1.2.6"]}]}

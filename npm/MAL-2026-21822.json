@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21822","published":"2026-12-10T00:00:00Z","modified":"2026-12-14T05:30:05.138937841Z","summary":"Malicious code in @danielparker04051997/glow-tele (npm)","affected":[{"package":{"name":"@danielparker04051997/glow-tele","ecosystem":"npm","purl":"pkg:npm/%40danielparker04051997/glow-tele"},"versions":["0.1.0","0.1.1"]}]}

@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-94m7-w873-6wwf","published":"2020-09-01T20:28:56Z","modified":"2023-07-27T20:34:14Z","summary":"Malicious Package in modlibrary","affected":[{"package":{"name":"modlibrary","ecosystem":"npm","purl":"pkg:npm/modlibrary"},"versions":["0.1.1"]}]}
+{"schema_version":"1.9.0","id":"GHSA-94m7-w873-6wwf","published":"2020-09-01T20:28:56Z","modified":"2023-07-27T20:34:14Z","summary":"Malicious Package in modlibrary","affected":[{"package":{"name":"modlibrary","ecosystem":"npm","purl":"pkg:npm/modlibrary"},"versions":["0.1.1"]}]}

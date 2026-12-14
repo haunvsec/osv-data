@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-563h-697m-j7x5","published":"2020-09-03T19:18:58Z","modified":"2023-07-27T20:36:07Z","summary":"Malicious Package in device-mqtt","affected":[{"package":{"name":"device-mqtt","ecosystem":"npm","purl":"pkg:npm/device-mqtt"},"versions":["1.0.11"]}]}
+{"schema_version":"1.9.0","id":"GHSA-563h-697m-j7x5","published":"2020-09-03T19:18:58Z","modified":"2023-07-27T20:36:07Z","summary":"Malicious Package in device-mqtt","affected":[{"package":{"name":"device-mqtt","ecosystem":"npm","purl":"pkg:npm/device-mqtt"},"versions":["1.0.11"]}]}

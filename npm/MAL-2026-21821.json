@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21821","published":"2026-12-09T00:00:00Z","modified":"2026-12-14T05:30:05.144202160Z","summary":"Malicious code in log-input (npm)","affected":[{"package":{"name":"log-input","ecosystem":"npm","purl":"pkg:npm/log-input"},"versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7"]}]}

@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-fgfj-rj24-mj7q","published":"2020-09-02T21:47:08Z","modified":"2023-07-27T20:16:43Z","summary":"Malicious Package in kraken-api","affected":[{"package":{"name":"kraken-api","ecosystem":"npm","purl":"pkg:npm/kraken-api"},"versions":["0.1.8"]}]}
+{"schema_version":"1.9.0","id":"GHSA-fgfj-rj24-mj7q","published":"2020-09-02T21:47:08Z","modified":"2023-07-27T20:16:43Z","summary":"Malicious Package in kraken-api","affected":[{"package":{"name":"kraken-api","ecosystem":"npm","purl":"pkg:npm/kraken-api"},"versions":["0.1.8"]}]}

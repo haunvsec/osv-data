@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-9cq4-mhmr-84gm","published":"2020-09-01T20:26:49Z","modified":"2023-07-27T20:06:02Z","summary":"Malicious Package in jasmin","affected":[{"package":{"name":"jasmin","ecosystem":"npm","purl":"pkg:npm/jasmin"},"versions":["0.0.3"]}]}
+{"schema_version":"1.9.0","id":"GHSA-9cq4-mhmr-84gm","published":"2020-09-01T20:26:49Z","modified":"2023-07-27T20:06:02Z","summary":"Malicious Package in jasmin","affected":[{"package":{"name":"jasmin","ecosystem":"npm","purl":"pkg:npm/jasmin"},"versions":["0.0.3"]}]}

@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-3wh2-2pp3-2823","published":"2020-09-01T20:35:18Z","modified":"2023-07-27T00:02:26Z","summary":"Malicious Package in simple-alipay","affected":[{"package":{"name":"simple-alipay","ecosystem":"npm","purl":"pkg:npm/simple-alipay"},"versions":["1.0.1"]}]}
+{"schema_version":"1.9.0","id":"GHSA-3wh2-2pp3-2823","published":"2020-09-01T20:35:18Z","modified":"2023-07-27T00:02:26Z","summary":"Malicious Package in simple-alipay","affected":[{"package":{"name":"simple-alipay","ecosystem":"npm","purl":"pkg:npm/simple-alipay"},"versions":["1.0.1"]}]}

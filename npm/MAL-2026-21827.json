@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21827","published":"2026-12-10T21:49:23Z","modified":"2026-12-14T05:45:04.241795326Z","summary":"Malicious code in danzvip (npm)","affected":[{"package":{"name":"danzvip","ecosystem":"npm","purl":"pkg:npm/danzvip"},"versions":["1.0.0"]}]}

@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-84qj-9qf2-q92r","published":"2020-09-03T00:32:30Z","modified":"2023-07-13T21:06:36Z","summary":"Malicious Package in pm-controls","affected":[{"package":{"name":"pm-controls","ecosystem":"npm","purl":"pkg:npm/pm-controls"},"versions":["1.1.8"]}]}
+{"schema_version":"1.9.0","id":"GHSA-84qj-9qf2-q92r","published":"2020-09-03T00:32:30Z","modified":"2023-07-13T21:06:36Z","summary":"Malicious Package in pm-controls","affected":[{"package":{"name":"pm-controls","ecosystem":"npm","purl":"pkg:npm/pm-controls"},"versions":["1.1.8"]}]}

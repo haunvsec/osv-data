@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-gjc9-932x-c59p","published":"2020-09-03T00:34:33Z","modified":"2023-07-25T20:40:16Z","summary":"Malicious Package in leaflet-gpx","affected":[{"package":{"name":"leaflet-gpx","ecosystem":"npm","purl":"pkg:npm/leaflet-gpx"},"versions":["1.0.1"]}]}
+{"schema_version":"1.9.0","id":"GHSA-gjc9-932x-c59p","published":"2020-09-03T00:34:33Z","modified":"2023-07-25T20:40:16Z","summary":"Malicious Package in leaflet-gpx","affected":[{"package":{"name":"leaflet-gpx","ecosystem":"npm","purl":"pkg:npm/leaflet-gpx"},"versions":["1.0.1"]}]}

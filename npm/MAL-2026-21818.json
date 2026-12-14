@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21818","published":"2026-12-14T02:26:53Z","modified":"2026-12-14T03:00:04.200247452Z","aliases":["GHSA-3g2f-6qvx-69ww"],"summary":"Malicious code in ravi.bot (npm)","affected":[{"package":{"name":"ravi.bot","ecosystem":"npm","purl":"pkg:npm/ravi.bot"},"versions":["3.261213.12"]}]}

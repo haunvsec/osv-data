@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"PYSEC-2024-1","published":"2024-01-03T23:23:36.586611Z","modified":"2024-01-03T22:31:36Z","summary":"gratient 0.5 contains credential harvesting code","affected":[{"package":{"name":"gratient","ecosystem":"PyPI","purl":"pkg:pypi/gratient"},"versions":["0.5"]}]}
+{"schema_version":"1.7.5","id":"PYSEC-2024-1","published":"2024-01-03T22:31:36Z","modified":"2024-01-03T22:31:36Z","summary":"gratient 0.5 contains credential harvesting code","affected":[{"package":{"name":"gratient","ecosystem":"PyPI","purl":"pkg:pypi/gratient"},"versions":["0.5"]}]}

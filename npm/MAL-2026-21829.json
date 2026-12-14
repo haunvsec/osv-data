@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21829","published":"2026-12-10T22:31:35Z","modified":"2026-12-14T06:00:14.501828797Z","summary":"Malicious code in @gwnshop/zapo (npm)","affected":[{"package":{"name":"@gwnshop/zapo","ecosystem":"npm","purl":"pkg:npm/%40gwnshop/zapo"},"versions":["1.0.3"]}]}

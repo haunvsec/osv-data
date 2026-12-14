@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"GHSA-p7w2-mc6m-mfx2","published":"2020-09-11T21:22:25Z","modified":"2023-07-27T20:30:39Z","summary":"Malicious Package in scroool","affected":[{"package":{"name":"scroool","ecosystem":"npm","purl":"pkg:npm/scroool"},"versions":["0.1.7"]}]}
+{"schema_version":"1.9.0","id":"GHSA-p7w2-mc6m-mfx2","published":"2020-09-11T21:22:25Z","modified":"2023-07-27T20:30:39Z","summary":"Malicious Package in scroool","affected":[{"package":{"name":"scroool","ecosystem":"npm","purl":"pkg:npm/scroool"},"versions":["0.1.7"]}]}
