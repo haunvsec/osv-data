@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21848","published":"2026-12-14T16:13:29Z","modified":"2026-12-14T16:31:21.774460223Z","aliases":["GHSA-jh3m-4r5c-c4p8"],"summary":"Malicious code in netvein-mcp (npm)","affected":[{"package":{"name":"netvein-mcp","ecosystem":"npm","purl":"pkg:npm/netvein-mcp"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

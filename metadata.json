@@ -1,6 +1,6 @@
 {
-  "last_crawl_time": "2026-12-14T16:44:16Z",
-  "last_attempt_time": "2026-12-14T16:44:16Z",
+  "last_crawl_time": "2026-12-14T17:25:51Z",
+  "last_attempt_time": "2026-12-14T17:25:51Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
   "method": "full_dump",
@@ -12,57 +12,90 @@
   ],
   "ecosystem_counts": {
     "maven": 7355,
-    "npm": 234386,
+    "npm": 234407,
     "pypi": 27309,
     "redhat": 26678
   },
-  "total_vulnerabilities": 295728,
+  "total_vulnerabilities": 295749,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-14T11:25:16Z",
+      "last_attempt_time": "2026-12-14T17:25:51Z",
       "last_method": "full_dump",
-      "last_downloaded": 5965,
-      "last_skipped": 1389,
+      "last_downloaded": 0,
+      "last_skipped": 7354,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-14T11:25:16Z",
+      "last_successful_crawl_time": "2026-12-14T17:25:51Z",
       "last_modified_time": "2026-12-13T22:26:17.406452742Z"
     },
     "npm": {
-      "last_attempt_time": "2026-12-14T11:25:16Z",
+      "last_attempt_time": "2026-12-14T17:25:51Z",
       "last_method": "full_dump",
-      "last_downloaded": 5901,
-      "last_skipped": 228480,
+      "last_downloaded": 28,
+      "last_skipped": 234374,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-14T11:25:16Z",
-      "last_modified_time": "2026-12-14T10:30:04.368021354Z"
+      "last_successful_crawl_time": "2026-12-14T17:25:51Z",
+      "last_modified_time": "2026-12-14T16:32:00.514200668Z"
     },
     "pypi": {
-      "last_attempt_time": "2026-12-14T11:25:16Z",
+      "last_attempt_time": "2026-12-14T17:25:51Z",
       "last_method": "full_dump",
-      "last_downloaded": 4480,
-      "last_skipped": 22800,
+      "last_downloaded": 1,
+      "last_skipped": 27279,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-14T11:25:16Z",
-      "last_modified_time": "2026-12-14T10:30:02.757407956Z"
+      "last_successful_crawl_time": "2026-12-14T17:25:51Z",
+      "last_modified_time": "2026-12-14T16:31:58.884336747Z"
     },
     "redhat": {
-      "last_attempt_time": "2026-12-14T16:44:16Z",
+      "last_attempt_time": "2026-12-14T17:25:51Z",
       "last_method": "full_dump",
       "last_downloaded": 0,
       "last_skipped": 26678,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-14T16:44:16Z",
+      "last_successful_crawl_time": "2026-12-14T17:25:51Z",
       "last_modified_time": "2026-12-14T09:15:02.713901192Z"
     }
   },
   "last_run": {
-    "started_at": "2026-12-14T16:43:48Z",
+    "started_at": "2026-12-14T17:23:37Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
     "method": "full_dump",
     "ecosystems": [
+      "maven",
+      "npm",
+      "pypi",
       "redhat"
     ],
     "ecosystem_results": [
+      {
+        "ecosystem": "maven",
+        "method": "full_dump",
+        "downloaded": 0,
+        "skipped": 7354,
+        "indexed": 0,
+        "existing": 0,
+        "latest_modified_time": "2026-12-13T22:26:17.406452742Z",
+        "success": true
+      },
+      {
+        "ecosystem": "npm",
+        "method": "full_dump",
+        "downloaded": 28,
+        "skipped": 234374,
+        "indexed": 0,
+        "existing": 0,
+        "latest_modified_time": "2026-12-14T16:32:00.514200668Z",
+        "success": true
+      },
+      {
+        "ecosystem": "pypi",
+        "method": "full_dump",
+        "downloaded": 1,
+        "skipped": 27279,
+        "indexed": 0,
+        "existing": 0,
+        "latest_modified_time": "2026-12-14T16:31:58.884336747Z",
+        "success": true
+      },
       {
         "ecosystem": "redhat",
         "method": "full_dump",
@@ -74,14 +107,14 @@
         "success": true
       }
     ],
-    "vulns_downloaded": 0,
-    "vulns_skipped": 26678,
+    "vulns_downloaded": 29,
+    "vulns_skipped": 295685,
     "errors": [],
     "dry_run": false,
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-14T16:44:16Z",
-    "duration_seconds": 27.79
+    "finished_at": "2026-12-14T17:25:51Z",
+    "duration_seconds": 134.02
   }
 }

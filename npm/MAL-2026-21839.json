@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21839","published":"2026-12-14T13:47:28Z","modified":"2026-12-14T14:30:05.011445293Z","aliases":["GHSA-5459-9jwv-xc3h"],"summary":"Malicious code in @fcamt/fca (npm)","affected":[{"package":{"name":"@fcamt/fca","ecosystem":"npm","purl":"pkg:npm/%40fcamt/fca"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21844","published":"2026-12-14T14:41:51Z","modified":"2026-12-14T15:30:03.908092633Z","aliases":["GHSA-hh8x-9pp5-cpq6"],"summary":"Malicious code in @artzen/uibox (npm)","affected":[{"package":{"name":"@artzen/uibox","ecosystem":"npm","purl":"pkg:npm/%40artzen/uibox"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

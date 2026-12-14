@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21847","published":"2026-12-14T16:10:01Z","modified":"2026-12-14T16:31:21.420405179Z","aliases":["GHSA-p4wx-9hmq-59xp"],"summary":"Malicious code in @yassinsan/fca (npm)","affected":[{"package":{"name":"@yassinsan/fca","ecosystem":"npm","purl":"pkg:npm/%40yassinsan/fca"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}
