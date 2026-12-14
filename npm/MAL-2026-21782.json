@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21782","published":"2026-12-11T16:38:09Z","modified":"2026-12-11T17:30:02.470038709Z","aliases":["GHSA-fpgq-99rm-fpv2"],"summary":"Malicious code in itm-dashboard (npm)","affected":[{"package":{"name":"itm-dashboard","ecosystem":"npm","purl":"pkg:npm/itm-dashboard"},"versions":["0.0.1","0.0.0-stage"]}]}

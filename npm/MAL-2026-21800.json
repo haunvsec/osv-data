@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21800","published":"2026-12-13T08:18:41Z","modified":"2026-12-13T09:30:04.027390346Z","aliases":["GHSA-42qq-v8qw-r2xv"],"summary":"Malicious code in dsh-blender-hud (npm)","affected":[{"package":{"name":"dsh-blender-hud","ecosystem":"npm","purl":"pkg:npm/dsh-blender-hud"},"versions":["0.1.0","0.1.1"]}]}

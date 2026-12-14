@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21795","published":"2026-12-12T09:37:37Z","modified":"2026-12-12T10:15:03.205734168Z","summary":"Malicious code in argus-fim (PyPI)","affected":[{"package":{"name":"argus-fim","ecosystem":"PyPI","purl":"pkg:pypi/argus-fim"},"versions":["1.1.0","1.2.0","1.3.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21799","published":"2026-12-13T02:19:58Z","modified":"2026-12-13T02:30:04.730733711Z","aliases":["GHSA-4vhx-6c2m-55hv"],"summary":"Malicious code in @piezas/mock-win32-x64 (npm)","affected":[{"package":{"name":"@piezas/mock-win32-x64","ecosystem":"npm","purl":"pkg:npm/%40piezas/mock-win32-x64"},"versions":["0.1.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21797","published":"2026-12-12T22:37:21Z","modified":"2026-12-13T00:45:02.541340228Z","summary":"Malicious code in anthropic-utils (PyPI)","affected":[{"package":{"name":"anthropic-utils","ecosystem":"PyPI","purl":"pkg:pypi/anthropic-utils"},"versions":["0.28.1","0.28.2"]}]}

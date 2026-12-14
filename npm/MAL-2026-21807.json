@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21807","published":"2026-12-13T15:26:00Z","modified":"2026-12-13T16:30:04.013212456Z","aliases":["GHSA-gmqg-mvmh-m6j3"],"summary":"Malicious code in plasmite (npm)","affected":[{"package":{"name":"plasmite","ecosystem":"npm","purl":"pkg:npm/plasmite"},"versions":["2.0.3"]}]}

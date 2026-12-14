@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21816","published":"2026-12-13T20:43:56Z","modified":"2026-12-13T21:15:02.967272594Z","summary":"Malicious code in miloco (PyPI)","affected":[{"package":{"name":"miloco","ecosystem":"PyPI","purl":"pkg:pypi/miloco"},"versions":["99.0.0"]}]}

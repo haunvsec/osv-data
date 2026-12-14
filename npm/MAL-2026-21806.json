@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21806","published":"2026-12-13T15:40:03Z","modified":"2026-12-13T16:30:04.013865517Z","aliases":["GHSA-4rm8-c2c7-2qhv"],"summary":"Malicious code in dsh-pcwork (npm)","affected":[{"package":{"name":"dsh-pcwork","ecosystem":"npm","purl":"pkg:npm/dsh-pcwork"},"versions":["0.3.0"]}]}

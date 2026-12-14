@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21812","published":"2026-12-13T18:03:48Z","modified":"2026-12-13T18:30:03.958192864Z","aliases":["GHSA-w463-4672-x897"],"summary":"Malicious code in @appthreat/parsa-darwin-x64 (npm)","affected":[{"package":{"name":"@appthreat/parsa-darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40appthreat/parsa-darwin-x64"},"versions":["2.0.3"]}]}

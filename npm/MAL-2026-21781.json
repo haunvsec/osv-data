@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21781","published":"2026-12-11T16:24:03Z","modified":"2026-12-11T17:30:02.469476482Z","aliases":["GHSA-gr4g-6ppf-fw2j"],"summary":"Malicious code in ecto-probe-x7q (npm)","affected":[{"package":{"name":"ecto-probe-x7q","ecosystem":"npm","purl":"pkg:npm/ecto-probe-x7q"},"versions":["1.0.0","0.0.0-stage"]}]}

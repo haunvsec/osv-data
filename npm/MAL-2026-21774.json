@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21774","published":"2026-12-07T00:00:00Z","modified":"2026-12-11T06:45:05.170408625Z","summary":"Malicious code in @lendkxa/baileys (npm)","affected":[{"package":{"name":"@lendkxa/baileys","ecosystem":"npm","purl":"pkg:npm/%40lendkxa/baileys"},"versions":["0.1.0"]}]}

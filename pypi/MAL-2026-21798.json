@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21798","published":"2026-12-12T22:40:12Z","modified":"2026-12-13T00:45:03.772414989Z","summary":"Malicious code in claude-utils (PyPI)","affected":[{"package":{"name":"claude-utils","ecosystem":"PyPI","purl":"pkg:pypi/claude-utils"},"versions":["1.0.0","1.0.2","1.0.3"]}]}
