@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21863","published":"2026-12-14T17:55:40Z","modified":"2026-12-14T18:30:06.472897229Z","aliases":["GHSA-vx92-2fxx-7p3j"],"summary":"Malicious code in mycore-common (npm)","affected":[{"package":{"name":"mycore-common","ecosystem":"npm","purl":"pkg:npm/mycore-common"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

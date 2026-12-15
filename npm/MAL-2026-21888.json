@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21888","published":"2026-12-14T21:31:48Z","modified":"2026-12-14T22:30:05.187778247Z","aliases":["GHSA-crfc-frhg-46rx"],"summary":"Malicious code in jsdecryptor (npm)","affected":[{"package":{"name":"jsdecryptor","ecosystem":"npm","purl":"pkg:npm/jsdecryptor"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

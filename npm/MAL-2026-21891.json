@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21891","published":"2026-12-14T21:28:28Z","modified":"2026-12-14T22:30:06.363193127Z","aliases":["GHSA-m3rc-7vxc-rc75"],"summary":"Malicious code in vimalite (npm)","affected":[{"package":{"name":"vimalite","ecosystem":"npm","purl":"pkg:npm/vimalite"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

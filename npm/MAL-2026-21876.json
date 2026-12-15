@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21876","published":"2026-12-14T18:57:39Z","modified":"2026-12-14T19:45:21.893763211Z","aliases":["GHSA-r2x5-rvqj-h9wr"],"summary":"Malicious code in @keb-org/consol-darwin-x64 (npm)","affected":[{"package":{"name":"@keb-org/consol-darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40keb-org/consol-darwin-x64"},"versions":["0.4.0"]}]}

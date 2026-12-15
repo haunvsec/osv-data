@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21872","published":"2026-12-14T18:57:46Z","modified":"2026-12-14T19:45:21.269441302Z","aliases":["GHSA-5cr9-vm24-6jcj"],"summary":"Malicious code in @betterleaks/cli-darwin-x64 (npm)","affected":[{"package":{"name":"@betterleaks/cli-darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40betterleaks/cli-darwin-x64"},"versions":["2.0.0-rc.21"]}]}

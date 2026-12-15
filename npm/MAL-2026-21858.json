@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21858","published":"2026-12-14T17:55:41Z","modified":"2026-12-14T18:30:04.111969296Z","aliases":["GHSA-2f79-64cw-mcw3"],"summary":"Malicious code in enfuce-mca-sdk (npm)","affected":[{"package":{"name":"enfuce-mca-sdk","ecosystem":"npm","purl":"pkg:npm/enfuce-mca-sdk"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

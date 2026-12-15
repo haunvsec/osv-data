@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21880","published":"2026-12-14T18:57:30Z","modified":"2026-12-14T19:45:16.469139848Z","aliases":["GHSA-hcv6-4mww-7p6r"],"summary":"Malicious code in ludus-cli-darwin-x64 (npm)","affected":[{"package":{"name":"ludus-cli-darwin-x64","ecosystem":"npm","purl":"pkg:npm/ludus-cli-darwin-x64"},"versions":["0.13.1"]}]}

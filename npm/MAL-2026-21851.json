@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21851","published":"2026-12-14T16:57:44Z","modified":"2026-12-14T17:26:18.421083452Z","aliases":["GHSA-prmg-2rh6-h892"],"summary":"Malicious code in @supercov/cli-darwin-arm64 (npm)","affected":[{"package":{"name":"@supercov/cli-darwin-arm64","ecosystem":"npm","purl":"pkg:npm/%40supercov/cli-darwin-arm64"},"versions":["5.1.0"]}]}

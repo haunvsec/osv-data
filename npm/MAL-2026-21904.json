@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21904","published":"2026-12-15T00:48:35Z","modified":"2026-12-15T01:30:04.840699847Z","aliases":["GHSA-hw4m-vcr5-w3c7"],"summary":"Malicious code in stillwatch (npm)","affected":[{"package":{"name":"stillwatch","ecosystem":"npm","purl":"pkg:npm/stillwatch"},"versions":["0.1.0-alpha.3"]}]}

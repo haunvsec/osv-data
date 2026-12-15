@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21889","published":"2026-12-14T21:26:12Z","modified":"2026-12-14T22:30:06.350122965Z","aliases":["GHSA-9gjf-gmjg-769p"],"summary":"Malicious code in raza-baileys (npm)","affected":[{"package":{"name":"raza-baileys","ecosystem":"npm","purl":"pkg:npm/raza-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

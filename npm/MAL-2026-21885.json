@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21885","published":"2026-12-14T22:08:50Z","modified":"2026-12-14T22:30:04.545179727Z","aliases":["GHSA-6wpm-6984-5wqg"],"summary":"Malicious code in claude-code-privacy-guard (npm)","affected":[{"package":{"name":"claude-code-privacy-guard","ecosystem":"npm","purl":"pkg:npm/claude-code-privacy-guard"},"versions":["1.0.4"]}]}

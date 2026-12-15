@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21856","published":"2026-12-14T17:52:04Z","modified":"2026-12-14T18:30:05.574966739Z","aliases":["GHSA-96h6-877q-32wv"],"summary":"Malicious code in @qinghuangniao/heron-ai (npm)","affected":[{"package":{"name":"@qinghuangniao/heron-ai","ecosystem":"npm","purl":"pkg:npm/%40qinghuangniao/heron-ai"},"versions":["0.0.63-darwin-x64"]}]}

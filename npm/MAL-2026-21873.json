@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21873","published":"2026-12-14T18:57:38Z","modified":"2026-12-14T19:45:15.715668741Z","aliases":["GHSA-9jm5-6gfj-3wrc"],"summary":"Malicious code in @brrrty/darwin-x64 (npm)","affected":[{"package":{"name":"@brrrty/darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40brrrty/darwin-x64"},"versions":["0.2.78"]}]}

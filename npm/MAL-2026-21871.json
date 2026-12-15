@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21871","published":"2026-12-14T18:57:05Z","modified":"2026-12-14T19:45:25.375723188Z","aliases":["GHSA-mjm7-prwf-rx4m"],"summary":"Malicious code in @0xff-ai/ael-darwin-arm64 (npm)","affected":[{"package":{"name":"@0xff-ai/ael-darwin-arm64","ecosystem":"npm","purl":"pkg:npm/%400xff-ai/ael-darwin-arm64"},"versions":["0.2.0"]}]}

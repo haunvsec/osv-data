@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21882","published":"2026-12-14T21:21:02Z","modified":"2026-12-14T22:30:06.599511838Z","aliases":["GHSA-mc37-8cg5-v29g"],"summary":"Malicious code in @ferzey/baileys (npm)","affected":[{"package":{"name":"@ferzey/baileys","ecosystem":"npm","purl":"pkg:npm/%40ferzey/baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

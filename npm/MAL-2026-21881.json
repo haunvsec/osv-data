@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21881","published":"2026-12-14T18:25:28Z","modified":"2026-12-14T19:45:20.765465867Z","aliases":["GHSA-mx42-mr2h-rhhj"],"summary":"Malicious code in nine-by-nine (npm)","affected":[{"package":{"name":"nine-by-nine","ecosystem":"npm","purl":"pkg:npm/nine-by-nine"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

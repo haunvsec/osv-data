@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21853","published":"2026-12-14T18:00:39Z","modified":"2026-12-14T19:45:21.904905272Z","aliases":["GHSA-449p-jjgr-h25m"],"summary":"Malicious code in @fullstacked/darwin-x64 (npm)","affected":[{"package":{"name":"@fullstacked/darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40fullstacked/darwin-x64"},"versions":["1.0.2-1946","1.0.2-1944"]}]}

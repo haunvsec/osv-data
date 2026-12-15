@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21852","published":"2026-12-14T17:21:28Z","modified":"2026-12-14T18:30:04.109896599Z","aliases":["GHSA-6739-cqh9-33cc"],"summary":"Malicious code in 0zmucx_mtb (npm)","affected":[{"package":{"name":"0zmucx_mtb","ecosystem":"npm","purl":"pkg:npm/0zmucx_mtb"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

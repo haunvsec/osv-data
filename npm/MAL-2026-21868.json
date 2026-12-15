@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21868","published":"2026-12-14T18:05:06Z","modified":"2026-12-14T18:30:05.577189069Z","aliases":["GHSA-p8c6-v276-v8x5"],"summary":"Malicious code in rand-util-sdk (npm)","affected":[{"package":{"name":"rand-util-sdk","ecosystem":"npm","purl":"pkg:npm/rand-util-sdk"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

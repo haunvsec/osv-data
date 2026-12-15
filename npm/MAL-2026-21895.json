@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21895","published":"2026-12-14T21:28:30Z","modified":"2026-12-14T22:30:06.354444666Z","aliases":["GHSA-r877-c352-r395"],"summary":"Malicious code in vimukthilib (npm)","affected":[{"package":{"name":"vimukthilib","ecosystem":"npm","purl":"pkg:npm/vimukthilib"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}
