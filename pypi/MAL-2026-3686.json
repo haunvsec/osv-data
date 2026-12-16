@@ -1,1 +1,1 @@
-{"schema_version":"1.7.5","id":"MAL-2026-3686","published":"2026-05-13T00:19:49Z","modified":"2026-06-15T03:00:55.097953687Z","summary":"Malicious code in amino-fix (PyPI)","affected":[{"package":{"name":"amino-fix","ecosystem":"PyPI","purl":"pkg:pypi/amino-fix"},"versions":["2.1.8"]}]}
+{"schema_version":"1.9.3","id":"MAL-2026-3686","published":"2026-05-13T00:19:49Z","modified":"2026-12-16T02:45:06.384616552Z","summary":"Malicious code in amino-fix (PyPI)","affected":[{"package":{"name":"amino-fix","ecosystem":"PyPI","purl":"pkg:pypi/amino-fix"},"versions":["2.1.8"]}]}

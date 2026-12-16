@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21917","published":"2026-12-16T00:45:36Z","modified":"2026-12-16T01:45:04.899331916Z","summary":"Malicious code in betspace-core-ui (npm)","affected":[{"package":{"name":"betspace-core-ui","ecosystem":"npm","purl":"pkg:npm/betspace-core-ui"},"versions":["9.9.9"]}]}

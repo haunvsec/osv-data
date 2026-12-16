@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21913","published":"2026-12-15T18:23:13Z","modified":"2026-12-15T18:30:04.572480874Z","aliases":["GHSA-9hq7-pf57-p2mq"],"summary":"Malicious code in @onecrew/lite-win32-x64 (npm)","affected":[{"package":{"name":"@onecrew/lite-win32-x64","ecosystem":"npm","purl":"pkg:npm/%40onecrew/lite-win32-x64"},"versions":["0.9.23"]}]}

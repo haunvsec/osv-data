@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21912","published":"2026-12-15T16:59:05Z","modified":"2026-12-15T17:45:03.122167988Z","summary":"Malicious code in tickmetric (PyPI)","affected":[{"package":{"name":"tickmetric","ecosystem":"PyPI","purl":"pkg:pypi/tickmetric"},"versions":["1.0"]}]}

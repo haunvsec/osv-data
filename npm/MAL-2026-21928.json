@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21928","published":"2026-12-16T05:11:33Z","modified":"2026-12-16T05:45:04.673517233Z","summary":"Malicious code in tiny-pixel-beacon-helper (npm)","affected":[{"package":{"name":"tiny-pixel-beacon-helper","ecosystem":"npm","purl":"pkg:npm/tiny-pixel-beacon-helper"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21925","published":"2026-12-16T02:10:33Z","modified":"2026-12-16T05:45:04.668429461Z","summary":"Malicious code in tiny-metrics-helper (npm)","affected":[{"package":{"name":"tiny-metrics-helper","ecosystem":"npm","purl":"pkg:npm/tiny-metrics-helper"},"versions":["1.0.0"]}]}

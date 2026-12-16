@@ -1,1 +1,1 @@
-{"schema_version":"1.7.5","id":"MAL-2026-4773","published":"2026-05-20T17:29:55Z","modified":"2026-05-26T06:03:15.615562621Z","summary":"Malicious code in vlifegram (PyPI)","affected":[{"package":{"name":"vlifegram","ecosystem":"PyPI","purl":"pkg:pypi/vlifegram"},"versions":["2.1.2.4"]}]}
+{"schema_version":"1.9.3","id":"MAL-2026-4773","published":"2026-05-20T17:29:55Z","modified":"2026-12-16T02:45:06.351198860Z","summary":"Malicious code in vlifegram (PyPI)","affected":[{"package":{"name":"vlifegram","ecosystem":"PyPI","purl":"pkg:pypi/vlifegram"},"versions":["2.1.2.4"]}]}

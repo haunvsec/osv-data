@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21926","published":"2026-12-16T05:11:20Z","modified":"2026-12-16T05:45:04.669042998Z","summary":"Malicious code in banner-debounce-utils (npm)","affected":[{"package":{"name":"banner-debounce-utils","ecosystem":"npm","purl":"pkg:npm/banner-debounce-utils"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21916","published":"2026-12-16T00:45:32Z","modified":"2026-12-16T01:45:04.901823626Z","summary":"Malicious code in 7bitsoft (npm)","affected":[{"package":{"name":"7bitsoft","ecosystem":"npm","purl":"pkg:npm/7bitsoft"},"versions":["9.9.9"]}]}

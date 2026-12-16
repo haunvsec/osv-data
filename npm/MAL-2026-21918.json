@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21918","published":"2026-12-16T00:35:27Z","modified":"2026-12-16T01:45:04.894957858Z","summary":"Malicious code in softswiss (npm)","affected":[{"package":{"name":"softswiss","ecosystem":"npm","purl":"pkg:npm/softswiss"},"versions":["9.9.9","9.9.10"]}]}
