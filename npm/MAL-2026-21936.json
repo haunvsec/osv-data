@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21936","published":"2026-12-16T21:04:00Z","modified":"2026-12-16T21:15:05.705658622Z","summary":"Malicious code in cedar-lumen-web (npm)","affected":[{"package":{"name":"cedar-lumen-web","ecosystem":"npm","purl":"pkg:npm/cedar-lumen-web"},"versions":["1.0.1","1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21929","published":"2026-12-16T16:38:20Z","modified":"2026-12-16T17:15:03.527713542Z","summary":"Malicious code in port-thread (PyPI)","affected":[{"package":{"name":"port-thread","ecosystem":"PyPI","purl":"pkg:pypi/port-thread"},"versions":["1.0","1.1"]}]}

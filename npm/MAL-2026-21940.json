@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21940","published":"2026-12-16T21:00:12Z","modified":"2026-12-16T21:15:05.452731344Z","summary":"Malicious code in velvet-iris-web (npm)","affected":[{"package":{"name":"velvet-iris-web","ecosystem":"npm","purl":"pkg:npm/velvet-iris-web"},"versions":["1.0.0","1.0.1"]}]}

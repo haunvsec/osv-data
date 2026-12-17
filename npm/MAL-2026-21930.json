@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21930","published":"2026-12-16T20:35:47Z","modified":"2026-12-16T20:45:04.277730056Z","summary":"Malicious code in bootstrapper-takata (npm)","affected":[{"package":{"name":"bootstrapper-takata","ecosystem":"npm","purl":"pkg:npm/bootstrapper-takata"},"versions":["2.55.55"]}]}

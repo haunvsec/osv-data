@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21938","published":"2026-12-16T20:59:29Z","modified":"2026-12-16T21:15:06.777231651Z","summary":"Malicious code in harbor-mist-web (npm)","affected":[{"package":{"name":"harbor-mist-web","ecosystem":"npm","purl":"pkg:npm/harbor-mist-web"},"versions":["1.0.0","1.0.1","1.0.4","1.0.2","1.0.3"]}]}

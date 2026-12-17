@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21931","published":"2026-12-16T20:24:07Z","modified":"2026-12-16T20:45:04.586143239Z","summary":"Malicious code in eslint-plugin-intelligent-network (npm)","affected":[{"package":{"name":"eslint-plugin-intelligent-network","ecosystem":"npm","purl":"pkg:npm/eslint-plugin-intelligent-network"},"versions":["1.0.0"]}]}

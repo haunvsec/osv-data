@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21941","published":"2026-12-16T20:59:46Z","modified":"2026-12-16T21:15:06.757997581Z","summary":"Malicious code in willow-fern-web (npm)","affected":[{"package":{"name":"willow-fern-web","ecosystem":"npm","purl":"pkg:npm/willow-fern-web"},"versions":["1.0.0","1.0.1"]}]}

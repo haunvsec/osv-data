@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21935","published":"2026-12-16T21:00:26Z","modified":"2026-12-16T21:15:05.714126072Z","summary":"Malicious code in amber-drift-web (npm)","affected":[{"package":{"name":"amber-drift-web","ecosystem":"npm","purl":"pkg:npm/amber-drift-web"},"versions":["1.0.0"]}]}
