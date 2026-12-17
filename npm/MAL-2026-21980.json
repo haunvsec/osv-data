@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21980","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:04.404936755Z","summary":"Malicious code in lumeravi (npm)","affected":[{"package":{"name":"lumeravi","ecosystem":"npm","purl":"pkg:npm/lumeravi"},"versions":["1.0.0"]}]}

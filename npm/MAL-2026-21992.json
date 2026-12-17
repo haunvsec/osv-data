@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21992","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:07.737920229Z","summary":"Malicious code in stonebrook-amber (npm)","affected":[{"package":{"name":"stonebrook-amber","ecosystem":"npm","purl":"pkg:npm/stonebrook-amber"},"versions":["1.0.0"]}]}

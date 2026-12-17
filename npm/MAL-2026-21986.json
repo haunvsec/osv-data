@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21986","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:08.652724531Z","summary":"Malicious code in noraveli (npm)","affected":[{"package":{"name":"noraveli","ecosystem":"npm","purl":"pkg:npm/noraveli"},"versions":["1.0.0"]}]}

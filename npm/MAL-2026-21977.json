@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21977","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:06.385416126Z","summary":"Malicious code in heathford-zircon (npm)","affected":[{"package":{"name":"heathford-zircon","ecosystem":"npm","purl":"pkg:npm/heathford-zircon"},"versions":["1.0.0"]}]}

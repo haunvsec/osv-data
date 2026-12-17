@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21959","published":"2026-12-17T07:46:18Z","modified":"2026-12-17T08:30:03.339020585Z","summary":"Malicious code in tronspec (PyPI)","affected":[{"package":{"name":"tronspec","ecosystem":"PyPI","purl":"pkg:pypi/tronspec"},"versions":["0.0.1"]}]}

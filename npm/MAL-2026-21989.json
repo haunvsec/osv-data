@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21989","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:08.694795398Z","summary":"Malicious code in selvoro (npm)","affected":[{"package":{"name":"selvoro","ecosystem":"npm","purl":"pkg:npm/selvoro"},"versions":["1.0.0"]}]}

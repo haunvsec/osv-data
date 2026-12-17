@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21994","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:08.858349199Z","summary":"Malicious code in velnori (npm)","affected":[{"package":{"name":"velnori","ecosystem":"npm","purl":"pkg:npm/velnori"},"versions":["1.0.0"]}]}

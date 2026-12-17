@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21958","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T08:00:05.983060072Z","summary":"Malicious code in @dead.internet/hal-ai (npm)","affected":[{"package":{"name":"@dead.internet/hal-ai","ecosystem":"npm","purl":"pkg:npm/%40dead.internet/hal-ai"},"versions":["1.0.0"]}]}

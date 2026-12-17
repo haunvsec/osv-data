@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21985","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:08.244257052Z","summary":"Malicious code in neravelo (npm)","affected":[{"package":{"name":"neravelo","ecosystem":"npm","purl":"pkg:npm/neravelo"},"versions":["1.0.0"]}]}

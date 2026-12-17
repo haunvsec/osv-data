@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21947","published":"2026-12-16T23:35:01Z","modified":"2026-12-17T04:30:05.373853186Z","aliases":["GHSA-26w2-f4rr-5w8m"],"summary":"Malicious code in @reachdog/mcp (npm)","affected":[{"package":{"name":"@reachdog/mcp","ecosystem":"npm","purl":"pkg:npm/%40reachdog/mcp"},"versions":["0.1.1"]}]}

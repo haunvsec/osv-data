@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21965","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:04.408829007Z","summary":"Malicious code in birchmere-dune (npm)","affected":[{"package":{"name":"birchmere-dune","ecosystem":"npm","purl":"pkg:npm/birchmere-dune"},"versions":["1.0.0"]}]}

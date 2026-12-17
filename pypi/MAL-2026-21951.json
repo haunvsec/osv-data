@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21951","published":"2026-12-17T07:12:08Z","modified":"2026-12-17T07:45:05.104975073Z","summary":"Malicious code in httpx-retry-kit (PyPI)","affected":[{"package":{"name":"httpx-retry-kit","ecosystem":"PyPI","purl":"pkg:pypi/httpx-retry-kit"},"versions":["1.6.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21993","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:07.742040544Z","summary":"Malicious code in taviren (npm)","affected":[{"package":{"name":"taviren","ecosystem":"npm","purl":"pkg:npm/taviren"},"versions":["1.0.0"]}]}

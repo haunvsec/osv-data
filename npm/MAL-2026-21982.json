@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21982","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:04.405754527Z","summary":"Malicious code in marshvale-lichen (npm)","affected":[{"package":{"name":"marshvale-lichen","ecosystem":"npm","purl":"pkg:npm/marshvale-lichen"},"versions":["1.0.0"]}]}

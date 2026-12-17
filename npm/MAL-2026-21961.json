@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21961","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:05.883125083Z","summary":"Malicious code in alderquay-mist (npm)","affected":[{"package":{"name":"alderquay-mist","ecosystem":"npm","purl":"pkg:npm/alderquay-mist"},"versions":["1.0.0"]}]}

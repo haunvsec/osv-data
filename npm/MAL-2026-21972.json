@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21972","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:06.435962015Z","summary":"Malicious code in fernmere-quartz (npm)","affected":[{"package":{"name":"fernmere-quartz","ecosystem":"npm","purl":"pkg:npm/fernmere-quartz"},"versions":["1.0.0"]}]}

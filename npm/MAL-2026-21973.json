@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21973","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:06.389016403Z","summary":"Malicious code in fernwick-opal (npm)","affected":[{"package":{"name":"fernwick-opal","ecosystem":"npm","purl":"pkg:npm/fernwick-opal"},"versions":["1.0.0"]}]}

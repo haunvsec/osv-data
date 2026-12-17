@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21988","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:08.693290111Z","summary":"Malicious code in rowanvale-mica (npm)","affected":[{"package":{"name":"rowanvale-mica","ecosystem":"npm","purl":"pkg:npm/rowanvale-mica"},"versions":["1.0.0"]}]}

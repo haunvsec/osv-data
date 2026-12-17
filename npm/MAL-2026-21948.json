@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21948","published":"2026-12-16T23:31:38Z","modified":"2026-12-17T05:30:03.934038355Z","aliases":["GHSA-68qw-ccv3-2w2w"],"summary":"Malicious code in codegoblin-darwin-arm64 (npm)","affected":[{"package":{"name":"codegoblin-darwin-arm64","ecosystem":"npm","purl":"pkg:npm/codegoblin-darwin-arm64"},"versions":["0.4.1","0.4.2"]}]}

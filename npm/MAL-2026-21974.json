@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21974","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:06.389881320Z","summary":"Malicious code in foxmere-alabaster (npm)","affected":[{"package":{"name":"foxmere-alabaster","ecosystem":"npm","purl":"pkg:npm/foxmere-alabaster"},"versions":["1.0.0"]}]}

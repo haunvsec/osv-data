@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21978","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:04.411847958Z","summary":"Malicious code in ivydale-citrine (npm)","affected":[{"package":{"name":"ivydale-citrine","ecosystem":"npm","purl":"pkg:npm/ivydale-citrine"},"versions":["1.0.0"]}]}

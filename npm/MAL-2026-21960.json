@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-21960","published":"2026-12-16T00:00:00Z","modified":"2026-12-17T09:15:04.407980511Z","summary":"Malicious code in alderfen-opal (npm)","affected":[{"package":{"name":"alderfen-opal","ecosystem":"npm","purl":"pkg:npm/alderfen-opal"},"versions":["1.0.0","1.0.1"]}]}
