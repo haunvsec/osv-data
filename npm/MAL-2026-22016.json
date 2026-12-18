@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22016","published":"2026-12-18T00:58:59Z","modified":"2026-12-18T01:30:08.659961492Z","aliases":["GHSA-3j8q-377f-8vwg"],"summary":"Malicious code in flexi-r9x (npm)","affected":[{"package":{"name":"flexi-r9x","ecosystem":"npm","purl":"pkg:npm/flexi-r9x"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

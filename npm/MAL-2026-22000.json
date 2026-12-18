@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22000","published":"2026-12-17T19:15:17Z","modified":"2026-12-17T19:30:07.468279790Z","aliases":["GHSA-23p7-qhqw-5v6x"],"summary":"Malicious code in @bnjs/bs58 (npm)","affected":[{"package":{"name":"@bnjs/bs58","ecosystem":"npm","purl":"pkg:npm/%40bnjs/bs58"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

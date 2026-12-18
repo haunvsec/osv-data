@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22002","published":"2026-12-17T19:08:12Z","modified":"2026-12-17T19:30:07.313586920Z","aliases":["GHSA-4f5r-mwcj-r7h4"],"summary":"Malicious code in @tsjunk/chalk (npm)","affected":[{"package":{"name":"@tsjunk/chalk","ecosystem":"npm","purl":"pkg:npm/%40tsjunk/chalk"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

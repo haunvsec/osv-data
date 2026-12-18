@@ -1,1 +1,1 @@
-{"schema_version":"1.7.3","id":"MAL-2024-1546","published":"2024-06-06T13:18:09Z","modified":"2024-06-06T13:18:09Z","summary":"Malicious code in Nasrtox (PyPI)","affected":[{"package":{"name":"nasrtox","ecosystem":"PyPI","purl":"pkg:pypi/nasrtox"},"versions":["8.0"]}]}
+{"schema_version":"1.9.3","id":"MAL-2024-1546","published":"2024-06-06T13:18:09Z","modified":"2026-12-07T20:04:42Z","summary":"Malicious code in Nasrtox (PyPI)","affected":[{"package":{"name":"nasrtox","ecosystem":"PyPI","purl":"pkg:pypi/nasrtox"},"versions":["8.0"]}]}
