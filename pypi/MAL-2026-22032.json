@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22032","published":"2026-12-14T11:38:25Z","modified":"2026-12-18T09:30:29.879614190Z","summary":"Malicious code in solidity-test (PyPI)","affected":[{"package":{"name":"solidity-test","ecosystem":"PyPI","purl":"pkg:pypi/solidity-test"},"versions":["0.1.0","0.1.1"]}]}

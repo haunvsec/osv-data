@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22024","published":"2026-12-14T11:58:08Z","modified":"2026-12-18T09:30:23.651276660Z","summary":"Malicious code in canvas-preview-probe (npm)","affected":[{"package":{"name":"canvas-preview-probe","ecosystem":"npm","purl":"pkg:npm/canvas-preview-probe"},"versions":["1.0.0","1.0.1"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22025","published":"2026-12-14T11:59:37Z","modified":"2026-12-18T09:30:09.137446298Z","summary":"Malicious code in config-normalizer-node (npm)","affected":[{"package":{"name":"config-normalizer-node","ecosystem":"npm","purl":"pkg:npm/config-normalizer-node"},"versions":["1.0.0"]}]}

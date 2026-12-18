@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22037","published":"2026-12-18T13:45:36Z","modified":"2026-12-18T14:15:04.949156132Z","summary":"Malicious code in bip39-utils (PyPI)","affected":[{"package":{"name":"bip39-utils","ecosystem":"PyPI","purl":"pkg:pypi/bip39-utils"},"versions":["1.0.0"]}]}

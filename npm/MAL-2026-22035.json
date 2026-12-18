@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22035","published":"2026-12-18T11:03:11Z","modified":"2026-12-18T11:30:04.979809625Z","aliases":["GHSA-7x2r-9frc-mwc6"],"summary":"Malicious code in tencent-pcmgr-mcp (npm)","affected":[{"package":{"name":"tencent-pcmgr-mcp","ecosystem":"npm","purl":"pkg:npm/tencent-pcmgr-mcp"},"versions":["1.0.9"]}]}

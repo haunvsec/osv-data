@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22039","published":"2026-12-18T13:45:20Z","modified":"2026-12-18T14:15:04.943876192Z","summary":"Malicious code in eth-account-utils (PyPI)","affected":[{"package":{"name":"eth-account-utils","ecosystem":"PyPI","purl":"pkg:pypi/eth-account-utils"},"versions":["1.0.0"]}]}

@@ -1,1 +1,1 @@
-{"schema_version":"1.9.3","id":"MAL-2026-21943","published":"2026-12-16T19:25:53Z","modified":"2026-12-18T00:30:05.009852311Z","summary":"Malicious code in pyhrev102 (PyPI)","affected":[{"package":{"name":"pyhrev102","ecosystem":"PyPI","purl":"pkg:pypi/pyhrev102"},"versions":["0.0.1"]}]}
+{"schema_version":"1.9.3","id":"MAL-2026-21943","published":"2026-12-16T19:25:53Z","modified":"2026-12-18T06:30:04.195558350Z","summary":"Malicious code in pyhrev102 (PyPI)","affected":[{"package":{"name":"pyhrev102","ecosystem":"PyPI","purl":"pkg:pypi/pyhrev102"},"versions":["0.0.1"]}]}

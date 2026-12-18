@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22018","published":"2026-12-18T01:40:36Z","modified":"2026-12-18T02:30:04.212317877Z","aliases":["GHSA-3phj-75fw-f6r8"],"summary":"Malicious code in @aronnaxlin/hop-darwin-x64 (npm)","affected":[{"package":{"name":"@aronnaxlin/hop-darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40aronnaxlin/hop-darwin-x64"},"versions":["0.1.0-preview.3"]}]}

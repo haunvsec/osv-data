@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22027","published":"2026-12-14T12:03:21Z","modified":"2026-12-18T09:30:25.155177860Z","summary":"Malicious code in esbuilder-runner (npm)","affected":[{"package":{"name":"esbuilder-runner","ecosystem":"npm","purl":"pkg:npm/esbuilder-runner"},"versions":["1.0.0"]}]}

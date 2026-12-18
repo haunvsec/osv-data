@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22040","published":"2026-12-18T13:46:44Z","modified":"2026-12-18T14:15:04.946061947Z","summary":"Malicious code in eth-keychain-utils (PyPI)","affected":[{"package":{"name":"eth-keychain-utils","ecosystem":"PyPI","purl":"pkg:pypi/eth-keychain-utils"},"versions":["1.0.0"]}]}

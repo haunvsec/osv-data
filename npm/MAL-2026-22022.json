@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22022","published":"2026-12-17T21:45:19Z","modified":"2026-12-18T06:45:04.534000581Z","summary":"Malicious code in create-shopnex-app (npm)","affected":[{"package":{"name":"create-shopnex-app","ecosystem":"npm","purl":"pkg:npm/create-shopnex-app"},"versions":["3.56.5"]}]}

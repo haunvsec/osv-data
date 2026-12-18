@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22031","published":"2026-12-14T11:38:24Z","modified":"2026-12-18T09:30:29.576914958Z","summary":"Malicious code in secretinspector (PyPI)","affected":[{"package":{"name":"secretinspector","ecosystem":"PyPI","purl":"pkg:pypi/secretinspector"},"versions":["0.0.1","0.0.2","0.1.0"]}]}

@@ -1,9 +1,9 @@
 {
-  "last_crawl_time": "2026-12-18T01:39:17Z",
-  "last_attempt_time": "2026-12-18T01:39:17Z",
+  "last_crawl_time": "2026-12-18T14:32:34Z",
+  "last_attempt_time": "2026-12-18T14:32:34Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
-  "method": "full_dump",
+  "method": "incremental",
   "ecosystems": [
     "maven",
     "npm",
@@ -12,109 +12,77 @@
   ],
   "ecosystem_counts": {
     "maven": 7357,
-    "npm": 234566,
-    "pypi": 27334,
-    "redhat": 26916
+    "npm": 234581,
+    "pypi": 27344,
+    "redhat": 26941
   },
-  "total_vulnerabilities": 296173,
+  "total_vulnerabilities": 296223,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-18T01:39:17Z",
-      "last_method": "full_dump",
-      "last_downloaded": 0,
-      "last_skipped": 7356,
+      "last_attempt_time": "2026-12-18T14:30:12Z",
+      "last_method": "incremental",
+      "last_downloaded": 1,
+      "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-18T01:39:17Z",
-      "last_modified_time": "2026-12-17T13:45:04.303040432Z"
+      "last_successful_crawl_time": "2026-12-18T14:30:12Z",
+      "last_modified_time": "2026-12-18T06:00:06.151729332Z"
     },
     "npm": {
-      "last_attempt_time": "2026-12-18T01:39:17Z",
-      "last_method": "full_dump",
-      "last_downloaded": 34,
-      "last_skipped": 234527,
+      "last_attempt_time": "2026-12-18T14:30:19Z",
+      "last_method": "incremental",
+      "last_downloaded": 77,
+      "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-18T01:39:17Z",
-      "last_modified_time": "2026-12-18T01:30:08.659961492Z"
+      "last_successful_crawl_time": "2026-12-18T14:30:19Z",
+      "last_modified_time": "2026-12-18T12:30:04.293909539Z"
     },
     "pypi": {
-      "last_attempt_time": "2026-12-18T01:39:17Z",
-      "last_method": "full_dump",
-      "last_downloaded": 20,
-      "last_skipped": 27285,
+      "last_attempt_time": "2026-12-18T14:30:24Z",
+      "last_method": "incremental",
+      "last_downloaded": 21,
+      "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-18T01:39:17Z",
-      "last_modified_time": "2026-12-18T00:45:07.041801546Z"
+      "last_successful_crawl_time": "2026-12-18T14:30:24Z",
+      "last_modified_time": "2026-12-18T14:15:04.955384819Z"
     },
     "redhat": {
-      "last_attempt_time": "2026-12-18T01:39:17Z",
-      "last_method": "full_dump",
-      "last_downloaded": 1874,
-      "last_skipped": 25042,
+      "last_attempt_time": "2026-12-18T14:32:34Z",
+      "last_method": "incremental",
+      "last_downloaded": 2321,
+      "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-18T01:39:17Z",
-      "last_modified_time": "2026-12-17T21:28:36.706502304Z"
+      "last_successful_crawl_time": "2026-12-18T14:32:34Z",
+      "last_modified_time": "2026-12-18T09:28:51.553015989Z"
     }
   },
   "last_run": {
-    "started_at": "2026-12-18T01:27:26Z",
+    "started_at": "2026-12-18T14:30:24Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
-    "method": "full_dump",
+    "method": "incremental",
     "ecosystems": [
-      "maven",
-      "npm",
-      "pypi",
       "redhat"
     ],
     "ecosystem_results": [
       {
-        "ecosystem": "maven",
-        "method": "full_dump",
-        "downloaded": 0,
-        "skipped": 7356,
-        "indexed": 0,
-        "existing": 0,
-        "latest_modified_time": "2026-12-17T13:45:04.303040432Z",
-        "success": true
-      },
-      {
-        "ecosystem": "npm",
-        "method": "full_dump",
-        "downloaded": 34,
-        "skipped": 234527,
-        "indexed": 0,
-        "existing": 0,
-        "latest_modified_time": "2026-12-18T01:30:08.659961492Z",
-        "success": true
-      },
-      {
-        "ecosystem": "pypi",
-        "method": "full_dump",
-        "downloaded": 20,
-        "skipped": 27285,
-        "indexed": 0,
-        "existing": 0,
-        "latest_modified_time": "2026-12-18T00:45:07.041801546Z",
-        "success": true
-      },
-      {
         "ecosystem": "redhat",
-        "method": "full_dump",
-        "downloaded": 1874,
-        "skipped": 25042,
+        "method": "incremental",
+        "downloaded": 2321,
+        "skipped": 0,
         "indexed": 0,
         "existing": 0,
-        "latest_modified_time": "2026-12-17T21:28:36.706502304Z",
-        "success": true
+        "latest_modified_time": "2026-12-18T09:28:51.553015989Z",
+        "success": true,
+        "failed": 0
       }
     ],
-    "vulns_downloaded": 1928,
-    "vulns_skipped": 294210,
+    "vulns_downloaded": 2321,
+    "vulns_skipped": 0,
     "errors": [],
     "dry_run": false,
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-18T01:39:17Z",
-    "duration_seconds": 711.06
+    "finished_at": "2026-12-18T14:32:34Z",
+    "duration_seconds": 129.88
   }
 }

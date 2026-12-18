@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22029","published":"2026-12-14T12:23:07Z","modified":"2026-12-18T09:30:10.469514579Z","summary":"Malicious code in tsp-client (npm)","affected":[{"package":{"name":"tsp-client","ecosystem":"npm","purl":"pkg:npm/tsp-client"},"versions":["0.0.1"]}]}
