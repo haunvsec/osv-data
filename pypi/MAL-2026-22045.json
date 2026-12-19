@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22045","published":"2026-12-18T15:17:23Z","modified":"2026-12-18T16:15:44.145829790Z","summary":"Malicious code in eth-signer-utils (PyPI)","affected":[{"package":{"name":"eth-signer-utils","ecosystem":"PyPI","purl":"pkg:pypi/eth-signer-utils"},"versions":["1.0.0","1.0.1"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22050","published":"2026-12-18T15:07:31Z","modified":"2026-12-18T16:15:45.735397980Z","summary":"Malicious code in tron-wallet-utils (PyPI)","affected":[{"package":{"name":"tron-wallet-utils","ecosystem":"PyPI","purl":"pkg:pypi/tron-wallet-utils"},"versions":["1.0.0","1.0.1"]}]}

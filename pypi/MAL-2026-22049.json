@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22049","published":"2026-12-18T15:09:30Z","modified":"2026-12-18T16:15:45.011619744Z","summary":"Malicious code in py-solana-wallet (PyPI)","affected":[{"package":{"name":"py-solana-wallet","ecosystem":"PyPI","purl":"pkg:pypi/py-solana-wallet"},"versions":["1.0.0","1.0.1"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22053","published":"2026-12-18T15:22:38Z","modified":"2026-12-18T16:30:55.555484363Z","aliases":["GHSA-jp9h-r2jj-mm3x"],"summary":"Malicious code in @willaimg/yatsp (npm)","affected":[{"package":{"name":"@willaimg/yatsp","ecosystem":"npm","purl":"pkg:npm/%40willaimg/yatsp"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22071","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:15:03.525048767Z","summary":"Malicious code in raster-decode (npm)","affected":[{"package":{"name":"raster-decode","ecosystem":"npm","purl":"pkg:npm/raster-decode"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

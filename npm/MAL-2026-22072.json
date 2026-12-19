@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22072","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:15:03.588262689Z","summary":"Malicious code in raster-run (npm)","affected":[{"package":{"name":"raster-run","ecosystem":"npm","purl":"pkg:npm/raster-run"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

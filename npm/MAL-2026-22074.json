@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22074","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:30:06.572413748Z","summary":"Malicious code in @jetavie404/why (npm)","affected":[{"package":{"name":"@jetavie404/why","ecosystem":"npm","purl":"pkg:npm/%40jetavie404/why"},"versions":["0.0.2"]}]}

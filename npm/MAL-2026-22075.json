@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22075","published":"2026-12-17T00:00:00Z","modified":"2026-12-18T23:30:06.586045793Z","summary":"Malicious code in @keirabail/why (npm)","affected":[{"package":{"name":"@keirabail/why","ecosystem":"npm","purl":"pkg:npm/%40keirabail/why"},"versions":["1.0.1"]}]}

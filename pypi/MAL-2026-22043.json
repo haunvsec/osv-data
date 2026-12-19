@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22043","published":"2026-12-18T15:16:16Z","modified":"2026-12-18T16:15:43.997504181Z","summary":"Malicious code in eth-keystore-utils (PyPI)","affected":[{"package":{"name":"eth-keystore-utils","ecosystem":"PyPI","purl":"pkg:pypi/eth-keystore-utils"},"versions":["1.0.0","1.0.1"]}]}

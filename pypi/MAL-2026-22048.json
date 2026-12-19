@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22048","published":"2026-12-18T15:10:01Z","modified":"2026-12-18T16:15:45.070211743Z","summary":"Malicious code in py-eth-wallet (PyPI)","affected":[{"package":{"name":"py-eth-wallet","ecosystem":"PyPI","purl":"pkg:pypi/py-eth-wallet"},"versions":["1.0.0","1.0.1"]}]}

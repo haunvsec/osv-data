@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22068","published":"2026-12-18T20:34:00Z","modified":"2026-12-18T21:15:02.911884755Z","summary":"Malicious code in cli-anything-adguardhome (PyPI)","affected":[{"package":{"name":"cli-anything-adguardhome","ecosystem":"PyPI","purl":"pkg:pypi/cli-anything-adguardhome"},"versions":["0.1.0"]}]}

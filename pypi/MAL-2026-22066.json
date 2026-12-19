@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22066","published":"2026-12-18T19:57:42Z","modified":"2026-12-18T20:45:03.660710852Z","summary":"Malicious code in auto-edit-video (PyPI)","affected":[{"package":{"name":"auto-edit-video","ecosystem":"PyPI","purl":"pkg:pypi/auto-edit-video"},"versions":["0.1.0"]}]}

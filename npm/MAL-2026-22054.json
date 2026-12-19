@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22054","published":"2026-12-18T15:25:22Z","modified":"2026-12-18T16:31:45.855383051Z","aliases":["GHSA-7vj6-r4fx-9jh3"],"summary":"Malicious code in ep-theme-clean (npm)","affected":[{"package":{"name":"ep-theme-clean","ecosystem":"npm","purl":"pkg:npm/ep-theme-clean"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

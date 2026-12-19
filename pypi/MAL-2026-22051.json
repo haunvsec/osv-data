@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22051","published":"2026-12-18T15:12:42Z","modified":"2026-12-18T16:15:46.039880259Z","summary":"Malicious code in walletconnect-utils (PyPI)","affected":[{"package":{"name":"walletconnect-utils","ecosystem":"PyPI","purl":"pkg:pypi/walletconnect-utils"},"versions":["1.0.0","1.0.1"]}]}

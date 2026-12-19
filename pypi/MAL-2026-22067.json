@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22067","published":"2026-12-18T19:57:43Z","modified":"2026-12-18T20:45:03.635198865Z","summary":"Malicious code in azlin (PyPI)","affected":[{"package":{"name":"azlin","ecosystem":"PyPI","purl":"pkg:pypi/azlin"},"versions":["0.1.0"]}]}

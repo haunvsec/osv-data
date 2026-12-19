@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22044","published":"2026-12-18T15:16:53Z","modified":"2026-12-18T16:15:43.892009840Z","summary":"Malicious code in eth-seed-utils (PyPI)","affected":[{"package":{"name":"eth-seed-utils","ecosystem":"PyPI","purl":"pkg:pypi/eth-seed-utils"},"versions":["1.0.0","1.0.1"]}]}

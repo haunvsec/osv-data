@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22052","published":"2026-12-18T15:13:18Z","modified":"2026-12-18T16:15:46.057088577Z","summary":"Malicious code in web3-wallet-utils (PyPI)","affected":[{"package":{"name":"web3-wallet-utils","ecosystem":"PyPI","purl":"pkg:pypi/web3-wallet-utils"},"versions":["1.0.0","1.0.1"]}]}

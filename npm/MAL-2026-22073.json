@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22073","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:15:03.583774471Z","summary":"Malicious code in raster-svg (npm)","affected":[{"package":{"name":"raster-svg","ecosystem":"npm","purl":"pkg:npm/raster-svg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

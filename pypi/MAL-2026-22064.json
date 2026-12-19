@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22064","published":"2026-12-18T19:57:19Z","modified":"2026-12-18T20:45:03.650149070Z","summary":"Malicious code in accelerateeinops (PyPI)","affected":[{"package":{"name":"accelerateeinops","ecosystem":"PyPI","purl":"pkg:pypi/accelerateeinops"},"versions":["0.1.0"]}]}
