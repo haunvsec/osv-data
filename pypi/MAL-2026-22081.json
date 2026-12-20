@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22081","published":"2026-12-19T09:18:49Z","modified":"2026-12-19T11:15:04.730881774Z","summary":"Malicious code in qorin-ui (PyPI)","affected":[{"package":{"name":"qorin-ui","ecosystem":"PyPI","purl":"pkg:pypi/qorin-ui"},"versions":["1.0.0","1.2.3"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22083","published":"2026-12-19T09:18:42Z","modified":"2026-12-19T11:15:04.102854439Z","summary":"Malicious code in quartz-tools (PyPI)","affected":[{"package":{"name":"quartz-tools","ecosystem":"PyPI","purl":"pkg:pypi/quartz-tools"},"versions":["1.0.0"]}]}

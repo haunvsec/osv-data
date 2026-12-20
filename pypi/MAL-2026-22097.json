@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22097","published":"2026-12-19T13:05:43Z","modified":"2026-12-19T16:15:05.034945397Z","summary":"Malicious code in fixlayer213 (PyPI)","affected":[{"package":{"name":"fixlayer213","ecosystem":"PyPI","purl":"pkg:pypi/fixlayer213"},"versions":["1.0.0"]}]}

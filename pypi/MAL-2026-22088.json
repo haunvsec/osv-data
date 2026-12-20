@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22088","published":"2026-12-19T09:18:25Z","modified":"2026-12-19T10:45:12.992330351Z","summary":"Malicious code in rdxstealth211 (PyPI)","affected":[{"package":{"name":"rdxstealth211","ecosystem":"PyPI","purl":"pkg:pypi/rdxstealth211"},"versions":["1.0.0"]}]}

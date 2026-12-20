@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22092","published":"2026-12-19T10:36:47Z","modified":"2026-12-19T11:15:02.742543397Z","summary":"Malicious code in hexrelay (PyPI)","affected":[{"package":{"name":"hexrelay","ecosystem":"PyPI","purl":"pkg:pypi/hexrelay"},"versions":["1.0.0"]}]}

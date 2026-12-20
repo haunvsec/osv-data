@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22095","published":"2026-12-19T10:53:45Z","modified":"2026-12-19T11:45:03.398122894Z","summary":"Malicious code in veltra-tools (PyPI)","affected":[{"package":{"name":"veltra-tools","ecosystem":"PyPI","purl":"pkg:pypi/veltra-tools"},"versions":["1.0.0","1.1.0"]}]}

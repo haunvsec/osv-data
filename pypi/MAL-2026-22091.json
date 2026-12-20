@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22091","published":"2026-12-19T10:50:14Z","modified":"2026-12-19T16:15:05.905853574Z","summary":"Malicious code in driftlink (PyPI)","affected":[{"package":{"name":"driftlink","ecosystem":"PyPI","purl":"pkg:pypi/driftlink"},"versions":["1.0.0"]}]}

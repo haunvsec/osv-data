@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22105","published":"2026-12-19T21:14:07Z","modified":"2026-12-19T21:45:03.642132598Z","summary":"Malicious code in py-frame-helper (PyPI)","affected":[{"package":{"name":"py-frame-helper","ecosystem":"PyPI","purl":"pkg:pypi/py-frame-helper"},"versions":["0.0.1"]}]}

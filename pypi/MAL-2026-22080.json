@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22080","published":"2026-12-19T09:18:19Z","modified":"2026-12-19T11:15:03.840797674Z","summary":"Malicious code in orbit-sync (PyPI)","affected":[{"package":{"name":"orbit-sync","ecosystem":"PyPI","purl":"pkg:pypi/orbit-sync"},"versions":["1.0.0"]}]}

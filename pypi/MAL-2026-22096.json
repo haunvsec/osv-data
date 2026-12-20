@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22096","published":"2026-12-19T11:03:23Z","modified":"2026-12-19T11:45:03.396227323Z","summary":"Malicious code in nimbus-link (PyPI)","affected":[{"package":{"name":"nimbus-link","ecosystem":"PyPI","purl":"pkg:pypi/nimbus-link"},"versions":["1.0.0"]}]}

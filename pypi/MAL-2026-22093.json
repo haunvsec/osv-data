@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22093","published":"2026-12-19T10:52:48Z","modified":"2026-12-19T16:15:05.037241557Z","summary":"Malicious code in nexo-utils (PyPI)","affected":[{"package":{"name":"nexo-utils","ecosystem":"PyPI","purl":"pkg:pypi/nexo-utils"},"versions":["0.0.1","0.0.2","0.0.4","0.0.5","0.0.10","0.0.30","0.0.40","0.0.50","1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22085","published":"2026-12-19T09:18:00Z","modified":"2026-12-19T11:15:04.711742073Z","summary":"Malicious code in rdxheal204 (PyPI)","affected":[{"package":{"name":"rdxheal204","ecosystem":"PyPI","purl":"pkg:pypi/rdxheal204"},"versions":["1.0.0"]}]}

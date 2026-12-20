@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22109","published":"2026-12-19T23:24:17Z","modified":"2026-12-19T23:45:03.819933494Z","summary":"Malicious code in textmint (PyPI)","affected":[{"package":{"name":"textmint","ecosystem":"PyPI","purl":"pkg:pypi/textmint"},"versions":["1.0.0"]}]}

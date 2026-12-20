@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22086","published":"2026-12-19T09:17:40Z","modified":"2026-12-19T11:15:02.798962249Z","summary":"Malicious code in rdxhelper209 (PyPI)","affected":[{"package":{"name":"rdxhelper209","ecosystem":"PyPI","purl":"pkg:pypi/rdxhelper209"},"versions":["1.0.0"]}]}

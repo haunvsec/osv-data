@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22099","published":"2026-12-19T14:22:29Z","modified":"2026-12-19T14:45:05.503889845Z","summary":"Malicious code in pf-install-canary-parent (PyPI)","affected":[{"package":{"name":"pf-install-canary-parent","ecosystem":"PyPI","purl":"pkg:pypi/pf-install-canary-parent"},"versions":["1.0.0"]}]}

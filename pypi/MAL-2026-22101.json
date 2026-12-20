@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22101","published":"2026-12-19T14:53:15Z","modified":"2026-12-19T16:15:05.034412828Z","summary":"Malicious code in winsteal216 (PyPI)","affected":[{"package":{"name":"winsteal216","ecosystem":"PyPI","purl":"pkg:pypi/winsteal216"},"versions":["1.0.0"]}]}

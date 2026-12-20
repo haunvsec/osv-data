@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22082","published":"2026-12-19T09:18:33Z","modified":"2026-12-19T11:15:04.122993166Z","summary":"Malicious code in qorin-widgets (PyPI)","affected":[{"package":{"name":"qorin-widgets","ecosystem":"PyPI","purl":"pkg:pypi/qorin-widgets"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22078","published":"2026-12-19T09:18:12Z","modified":"2026-12-19T11:15:02.747637584Z","summary":"Malicious code in fixall211 (PyPI)","affected":[{"package":{"name":"fixall211","ecosystem":"PyPI","purl":"pkg:pypi/fixall211"},"versions":["1.0.0"]}]}

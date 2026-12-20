@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22090","published":"2026-12-19T10:51:34Z","modified":"2026-12-19T16:15:05.037415044Z","summary":"Malicious code in cobalt-sync (PyPI)","affected":[{"package":{"name":"cobalt-sync","ecosystem":"PyPI","purl":"pkg:pypi/cobalt-sync"},"versions":["1.0.0"]}]}

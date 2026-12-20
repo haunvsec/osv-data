@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22104","published":"2026-12-19T18:21:07Z","modified":"2026-12-19T19:30:04.358848553Z","aliases":["GHSA-2458-7gqw-9p7x"],"summary":"Malicious code in terafactory (npm)","affected":[{"package":{"name":"terafactory","ecosystem":"npm","purl":"pkg:npm/terafactory"},"versions":["0.1.0-alpha.5","0.1.0-alpha.7","0.1.0-alpha.6"]}]}
