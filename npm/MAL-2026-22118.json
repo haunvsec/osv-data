@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22118","published":"2026-12-20T05:13:56Z","modified":"2026-12-20T05:45:04.379541576Z","summary":"Malicious code in kage-baileys (npm)","affected":[{"package":{"name":"kage-baileys","ecosystem":"npm","purl":"pkg:npm/kage-baileys"},"versions":["26.12.83","26.12.81","26.12.84"]}]}

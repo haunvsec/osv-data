@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22122","published":"2026-12-20T11:32:31Z","modified":"2026-12-20T12:30:04.654295348Z","aliases":["GHSA-wq6g-hg93-jv76"],"summary":"Malicious code in magpie-privacy-cn (npm)","affected":[{"package":{"name":"magpie-privacy-cn","ecosystem":"npm","purl":"pkg:npm/magpie-privacy-cn"},"versions":["0.2.2"]}]}

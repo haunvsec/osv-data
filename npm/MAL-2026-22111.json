@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22111","published":"2026-12-20T03:02:45Z","modified":"2026-12-20T03:30:03.945285650Z","summary":"Malicious code in @glady/glady-rn-uikit-lib (npm)","affected":[{"package":{"name":"@glady/glady-rn-uikit-lib","ecosystem":"npm","purl":"pkg:npm/%40glady/glady-rn-uikit-lib"},"versions":["999.0.0"]}]}

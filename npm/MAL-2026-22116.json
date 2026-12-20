@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22116","published":"2026-12-20T04:50:30Z","modified":"2026-12-20T05:15:05.180716860Z","summary":"Malicious code in @awangxcode/qiro-baileys (npm)","affected":[{"package":{"name":"@awangxcode/qiro-baileys","ecosystem":"npm","purl":"pkg:npm/%40awangxcode/qiro-baileys"},"versions":["1.1.1","1.1.2"]}]}

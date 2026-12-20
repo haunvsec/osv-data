@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22117","published":"2026-12-20T05:00:23Z","modified":"2026-12-20T05:15:05.186645470Z","summary":"Malicious code in @zeusync/baileys (npm)","affected":[{"package":{"name":"@zeusync/baileys","ecosystem":"npm","purl":"pkg:npm/%40zeusync/baileys"},"versions":["0.0.4"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22110","published":"2026-12-20T00:19:11Z","modified":"2026-12-20T00:45:05.208031132Z","aliases":["GHSA-mpc4-9vg3-j48w"],"summary":"Malicious code in @corca-org/ceal-win32-x64 (npm)","affected":[{"package":{"name":"@corca-org/ceal-win32-x64","ecosystem":"npm","purl":"pkg:npm/%40corca-org/ceal-win32-x64"},"versions":["1.1.3"]}]}

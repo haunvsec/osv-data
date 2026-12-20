@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22119","published":"2026-12-20T05:37:10Z","modified":"2026-12-20T06:30:09.624120267Z","summary":"Malicious code in @itsliam/ciellevip01 (npm)","affected":[{"package":{"name":"@itsliam/ciellevip01","ecosystem":"npm","purl":"pkg:npm/%40itsliam/ciellevip01"},"versions":["1.0.3"]}]}
