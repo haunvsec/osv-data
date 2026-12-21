@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22175","published":"2026-12-21T12:11:18Z","modified":"2026-12-21T12:30:04.556977250Z","aliases":["GHSA-gvp9-pm6f-gxvq"],"summary":"Malicious code in @hivey/cli (npm)","affected":[{"package":{"name":"@hivey/cli","ecosystem":"npm","purl":"pkg:npm/%40hivey/cli"},"versions":["0.9.208"]}]}

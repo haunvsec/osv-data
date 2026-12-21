@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22173","published":"2026-12-21T01:56:13Z","modified":"2026-12-21T02:30:05.778272700Z","aliases":["GHSA-fxr8-mv7q-6p94"],"summary":"Malicious code in @dprint/darwin-x64 (npm)","affected":[{"package":{"name":"@dprint/darwin-x64","ecosystem":"npm","purl":"pkg:npm/%40dprint/darwin-x64"},"versions":["0.67.1"]}]}
