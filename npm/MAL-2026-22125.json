@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22125","published":"2026-12-20T20:11:08Z","modified":"2026-12-20T20:30:09.723069697Z","summary":"Malicious code in daas-common (npm)","affected":[{"package":{"name":"daas-common","ecosystem":"npm","purl":"pkg:npm/daas-common"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22130","published":"2026-12-20T20:11:57Z","modified":"2026-12-20T20:30:08.489998033Z","summary":"Malicious code in digits-shared (npm)","affected":[{"package":{"name":"digits-shared","ecosystem":"npm","purl":"pkg:npm/digits-shared"},"versions":["1.0.0"]}]}

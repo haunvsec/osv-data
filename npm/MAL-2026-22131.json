@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22131","published":"2026-12-20T20:11:37Z","modified":"2026-12-20T20:30:07.990048009Z","summary":"Malicious code in digits-telemetry (npm)","affected":[{"package":{"name":"digits-telemetry","ecosystem":"npm","purl":"pkg:npm/digits-telemetry"},"versions":["1.0.0"]}]}

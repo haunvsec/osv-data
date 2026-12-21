@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22170","published":"2026-12-20T22:19:22Z","modified":"2026-12-20T22:45:06.836078556Z","summary":"Malicious code in tmo-ui (npm)","affected":[{"package":{"name":"tmo-ui","ecosystem":"npm","purl":"pkg:npm/tmo-ui"},"versions":["1.0.0"]}]}

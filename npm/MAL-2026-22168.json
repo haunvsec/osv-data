@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22168","published":"2026-12-20T22:19:50Z","modified":"2026-12-20T22:45:05.144422522Z","summary":"Malicious code in phoenix-commons (npm)","affected":[{"package":{"name":"phoenix-commons","ecosystem":"npm","purl":"pkg:npm/phoenix-commons"},"versions":["1.0.0"]}]}

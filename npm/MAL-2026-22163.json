@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22163","published":"2026-12-20T22:20:49Z","modified":"2026-12-20T22:45:05.149304411Z","summary":"Malicious code in digits-store (npm)","affected":[{"package":{"name":"digits-store","ecosystem":"npm","purl":"pkg:npm/digits-store"},"versions":["1.0.0"]}]}

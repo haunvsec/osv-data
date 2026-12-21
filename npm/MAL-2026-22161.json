@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22161","published":"2026-12-20T22:19:57Z","modified":"2026-12-20T22:45:05.149336351Z","summary":"Malicious code in digits-auth (npm)","affected":[{"package":{"name":"digits-auth","ecosystem":"npm","purl":"pkg:npm/digits-auth"},"versions":["1.0.0"]}]}

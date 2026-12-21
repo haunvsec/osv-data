@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22165","published":"2026-12-20T22:20:15Z","modified":"2026-12-20T22:45:05.138607394Z","summary":"Malicious code in digits-ui (npm)","affected":[{"package":{"name":"digits-ui","ecosystem":"npm","purl":"pkg:npm/digits-ui"},"versions":["1.0.0"]}]}

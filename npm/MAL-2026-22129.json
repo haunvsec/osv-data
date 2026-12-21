@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22129","published":"2026-12-20T20:11:30Z","modified":"2026-12-20T20:30:08.038927964Z","summary":"Malicious code in digits-logging (npm)","affected":[{"package":{"name":"digits-logging","ecosystem":"npm","purl":"pkg:npm/digits-logging"},"versions":["1.0.0"]}]}

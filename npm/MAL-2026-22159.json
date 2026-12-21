@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22159","published":"2026-12-20T22:21:06Z","modified":"2026-12-20T22:45:05.147155907Z","summary":"Malicious code in daaswebclient-common (npm)","affected":[{"package":{"name":"daaswebclient-common","ecosystem":"npm","purl":"pkg:npm/daaswebclient-common"},"versions":["1.0.0"]}]}

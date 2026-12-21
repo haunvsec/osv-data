@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22136","published":"2026-12-20T20:11:15Z","modified":"2026-12-20T20:30:08.039964157Z","summary":"Malicious code in phoenix-commerce (npm)","affected":[{"package":{"name":"phoenix-commerce","ecosystem":"npm","purl":"pkg:npm/phoenix-commerce"},"versions":["1.0.0"]}]}

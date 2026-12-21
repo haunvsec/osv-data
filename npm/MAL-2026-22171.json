@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22171","published":"2026-12-20T22:19:15Z","modified":"2026-12-20T22:45:06.787242566Z","summary":"Malicious code in tmobile-shared-ui (npm)","affected":[{"package":{"name":"tmobile-shared-ui","ecosystem":"npm","purl":"pkg:npm/tmobile-shared-ui"},"versions":["1.0.0"]}]}

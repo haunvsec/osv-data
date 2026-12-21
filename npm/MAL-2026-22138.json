@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22138","published":"2026-12-20T20:10:01Z","modified":"2026-12-20T20:30:11.231752192Z","summary":"Malicious code in tdds-tmobile-base (npm)","affected":[{"package":{"name":"tdds-tmobile-base","ecosystem":"npm","purl":"pkg:npm/tdds-tmobile-base"},"versions":["1.0.0"]}]}

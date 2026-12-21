@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22133","published":"2026-12-20T20:11:50Z","modified":"2026-12-20T20:30:08.039623718Z","summary":"Malicious code in electron-mac-core-location (npm)","affected":[{"package":{"name":"electron-mac-core-location","ecosystem":"npm","purl":"pkg:npm/electron-mac-core-location"},"versions":["1.0.0"]}]}

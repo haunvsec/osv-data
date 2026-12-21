@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22157","published":"2026-12-20T21:14:24Z","modified":"2026-12-20T21:45:05.164572873Z","summary":"Malicious code in f9d6-probe-depurl2 (npm)","affected":[{"package":{"name":"f9d6-probe-depurl2","ecosystem":"npm","purl":"pkg:npm/f9d6-probe-depurl2"},"versions":["1.0.0"]}]}

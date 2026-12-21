@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22149","published":"2026-12-20T19:20:40Z","modified":"2026-12-20T20:30:11.078457937Z","summary":"Malicious code in pyhrev216 (PyPI)","affected":[{"package":{"name":"pyhrev216","ecosystem":"PyPI","purl":"pkg:pypi/pyhrev216"},"versions":["1.0.0"]}]}

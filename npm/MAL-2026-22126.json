@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22126","published":"2026-12-20T20:11:43Z","modified":"2026-12-20T20:30:08.489241398Z","summary":"Malicious code in digits-common-lib (npm)","affected":[{"package":{"name":"digits-common-lib","ecosystem":"npm","purl":"pkg:npm/digits-common-lib"},"versions":["1.0.0"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22167","published":"2026-12-20T22:19:37Z","modified":"2026-12-20T22:45:06.827072184Z","summary":"Malicious code in ngp-ui-components (npm)","affected":[{"package":{"name":"ngp-ui-components","ecosystem":"npm","purl":"pkg:npm/ngp-ui-components"},"versions":["1.0.0"]}]}

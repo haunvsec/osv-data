@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22162","published":"2026-12-20T22:20:37Z","modified":"2026-12-20T22:45:06.781227472Z","summary":"Malicious code in digits-ipc (npm)","affected":[{"package":{"name":"digits-ipc","ecosystem":"npm","purl":"pkg:npm/digits-ipc"},"versions":["1.0.0"]}]}

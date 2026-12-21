@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22145","published":"2026-12-20T20:10:28Z","modified":"2026-12-20T20:30:11.578789680Z","summary":"Malicious code in tmobile-web-components (npm)","affected":[{"package":{"name":"tmobile-web-components","ecosystem":"npm","purl":"pkg:npm/tmobile-web-components"},"versions":["1.0.0"]}]}

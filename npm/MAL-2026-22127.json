@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22127","published":"2026-12-20T20:12:10Z","modified":"2026-12-20T20:30:08.893424406Z","summary":"Malicious code in digits-desktop (npm)","affected":[{"package":{"name":"digits-desktop","ecosystem":"npm","purl":"pkg:npm/digits-desktop"},"versions":["1.0.0"]}]}

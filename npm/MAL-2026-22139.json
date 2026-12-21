@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22139","published":"2026-12-20T20:10:35Z","modified":"2026-12-20T20:30:08.036721913Z","summary":"Malicious code in tlife-react-components (npm)","affected":[{"package":{"name":"tlife-react-components","ecosystem":"npm","purl":"pkg:npm/tlife-react-components"},"versions":["1.0.0"]}]}

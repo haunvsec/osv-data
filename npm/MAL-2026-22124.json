@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22124","published":"2026-12-20T20:11:24Z","modified":"2026-12-20T20:30:09.722853479Z","summary":"Malicious code in cdigits (npm)","affected":[{"package":{"name":"cdigits","ecosystem":"npm","purl":"pkg:npm/cdigits"},"versions":["1.0.0"]}]}

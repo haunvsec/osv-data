@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22132","published":"2026-12-20T20:10:14Z","modified":"2026-12-20T20:30:07.885519633Z","summary":"Malicious code in digx-design-tokens (npm)","affected":[{"package":{"name":"digx-design-tokens","ecosystem":"npm","purl":"pkg:npm/digx-design-tokens"},"versions":["1.0.0"]}]}

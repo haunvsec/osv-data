@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22137","published":"2026-12-20T20:10:49Z","modified":"2026-12-20T20:30:08.898063448Z","summary":"Malicious code in phoenix-webpack-aemsync (npm)","affected":[{"package":{"name":"phoenix-webpack-aemsync","ecosystem":"npm","purl":"pkg:npm/phoenix-webpack-aemsync"},"versions":["1.0.0"]}]}

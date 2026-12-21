@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22143","published":"2026-12-20T20:10:08Z","modified":"2026-12-20T20:30:11.227335093Z","summary":"Malicious code in tmobile-js-utils (npm)","affected":[{"package":{"name":"tmobile-js-utils","ecosystem":"npm","purl":"pkg:npm/tmobile-js-utils"},"versions":["1.0.0"]}]}

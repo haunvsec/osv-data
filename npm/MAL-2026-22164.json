@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22164","published":"2026-12-20T22:20:09Z","modified":"2026-12-20T22:45:05.140043269Z","summary":"Malicious code in digits-types (npm)","affected":[{"package":{"name":"digits-types","ecosystem":"npm","purl":"pkg:npm/digits-types"},"versions":["1.0.0"]}]}
