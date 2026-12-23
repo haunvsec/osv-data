@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22208","published":"2026-12-21T21:03:07Z","modified":"2026-12-21T21:30:04.506930493Z","aliases":["GHSA-xmrh-94gc-c422"],"summary":"Malicious code in supun-ai (npm)","affected":[{"package":{"name":"supun-ai","ecosystem":"npm","purl":"pkg:npm/supun-ai"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

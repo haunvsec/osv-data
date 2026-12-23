@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22299","published":"2026-12-23T07:26:48Z","modified":"2026-12-23T07:45:03.917034471Z","summary":"Malicious code in tg-sync-flash-88 (PyPI)","affected":[{"package":{"name":"tg-sync-flash-88","ecosystem":"PyPI","purl":"pkg:pypi/tg-sync-flash-88"},"versions":["1.0.0"]}]}

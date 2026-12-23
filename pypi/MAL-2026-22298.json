@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22298","published":"2026-12-23T07:22:37Z","modified":"2026-12-23T07:45:03.921548755Z","summary":"Malicious code in tg-host-helper-99 (PyPI)","affected":[{"package":{"name":"tg-host-helper-99","ecosystem":"PyPI","purl":"pkg:pypi/tg-host-helper-99"},"versions":["0.2.1","0.2.2","0.2.3","0.2.4","0.2.5"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22190","published":"2026-12-21T14:33:07Z","modified":"2026-12-21T15:30:06.244864421Z","aliases":["GHSA-mr8g-2f7q-6r8x"],"summary":"Malicious code in kurosaki-baileys (npm)","affected":[{"package":{"name":"kurosaki-baileys","ecosystem":"npm","purl":"pkg:npm/kurosaki-baileys"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

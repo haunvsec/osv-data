@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22220","published":"2026-12-22T05:02:43Z","modified":"2026-12-22T05:30:16.223827269Z","summary":"Malicious code in @orbix12/baileyss (npm)","affected":[{"package":{"name":"@orbix12/baileyss","ecosystem":"npm","purl":"pkg:npm/%40orbix12/baileyss"},"versions":["2.1.0"]}]}

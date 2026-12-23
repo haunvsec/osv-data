@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22201","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.483440494Z","aliases":["GHSA-9862-49fv-85g5"],"summary":"Malicious code in social-dl (npm)","affected":[{"package":{"name":"social-dl","ecosystem":"npm","purl":"pkg:npm/social-dl"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

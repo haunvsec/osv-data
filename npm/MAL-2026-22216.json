@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22216","published":"2026-12-22T04:06:12Z","modified":"2026-12-22T04:30:10.129077123Z","summary":"Malicious code in @bebiks-npmreg-org/test-tarlink-4b00a3 (npm)","affected":[{"package":{"name":"@bebiks-npmreg-org/test-tarlink-4b00a3","ecosystem":"npm","purl":"pkg:npm/%40bebiks-npmreg-org/test-tarlink-4b00a3"},"versions":["1.1.35"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22204","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.428345897Z","aliases":["GHSA-2cmg-2xpg-jcrf"],"summary":"Malicious code in voip-plogme (npm)","affected":[{"package":{"name":"voip-plogme","ecosystem":"npm","purl":"pkg:npm/voip-plogme"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

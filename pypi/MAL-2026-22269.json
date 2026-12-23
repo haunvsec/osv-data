@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22269","published":"2026-12-22T21:09:27Z","modified":"2026-12-22T21:45:03.645884788Z","summary":"Malicious code in wsebetvsex (PyPI)","affected":[{"package":{"name":"wsebetvsex","ecosystem":"PyPI","purl":"pkg:pypi/wsebetvsex"},"versions":["1.2.0"]}]}

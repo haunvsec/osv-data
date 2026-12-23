@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22206","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.488459229Z","aliases":["GHSA-6xc7-gh7m-c6cq"],"summary":"Malicious code in voip-tts (npm)","affected":[{"package":{"name":"voip-tts","ecosystem":"npm","purl":"pkg:npm/voip-tts"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22192","published":"2026-12-21T16:33:22Z","modified":"2026-12-21T17:29:36.112571133Z","aliases":["GHSA-q8q2-rx2f-gjcx"],"summary":"Malicious code in catafra-petal (npm)","affected":[{"package":{"name":"catafra-petal","ecosystem":"npm","purl":"pkg:npm/catafra-petal"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22228","published":"2026-12-22T12:13:05Z","modified":"2026-12-22T12:30:47.767261229Z","summary":"Malicious code in pymilvus (PyPI)","affected":[{"package":{"name":"pymilvus","ecosystem":"PyPI","purl":"pkg:pypi/pymilvus"},"versions":["3.0.6"]}]}

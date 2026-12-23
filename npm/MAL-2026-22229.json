@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22229","published":"2026-12-22T12:12:38Z","modified":"2026-12-22T12:30:47.966176896Z","aliases":["GHSA-j2mh-f68w-mjv4"],"summary":"Malicious code in paraglide (npm)","affected":[{"package":{"name":"paraglide","ecosystem":"npm","purl":"pkg:npm/paraglide"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

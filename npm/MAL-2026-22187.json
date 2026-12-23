@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22187","published":"2026-12-21T14:28:14Z","modified":"2026-12-21T15:30:04.500749695Z","aliases":["GHSA-wqrr-7vh6-5wcm"],"summary":"Malicious code in dsh-mobile-frpc-win32-arm64 (npm)","affected":[{"package":{"name":"dsh-mobile-frpc-win32-arm64","ecosystem":"npm","purl":"pkg:npm/dsh-mobile-frpc-win32-arm64"},"versions":["0.72.0"]}]}

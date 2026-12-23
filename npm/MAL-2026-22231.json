@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22231","published":"2026-12-22T13:27:44Z","modified":"2026-12-22T14:30:04.460129481Z","aliases":["GHSA-c9x9-3w2v-42hv"],"summary":"Malicious code in dsh-meeting-plugin (npm)","affected":[{"package":{"name":"dsh-meeting-plugin","ecosystem":"npm","purl":"pkg:npm/dsh-meeting-plugin"},"versions":["0.9.0"]}]}

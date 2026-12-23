@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22203","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.490741141Z","aliases":["GHSA-6893-h7xx-5rwv"],"summary":"Malicious code in voip-core (npm)","affected":[{"package":{"name":"voip-core","ecosystem":"npm","purl":"pkg:npm/voip-core"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

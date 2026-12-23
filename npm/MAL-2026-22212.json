@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22212","published":"2026-12-21T21:37:35Z","modified":"2026-12-21T22:15:05.076274741Z","summary":"Malicious code in dopplerlaziza (npm)","affected":[{"package":{"name":"dopplerlaziza","ecosystem":"npm","purl":"pkg:npm/dopplerlaziza"},"versions":["1.0.0"]}]}

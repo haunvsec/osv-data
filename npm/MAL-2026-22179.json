@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22179","published":"2026-12-21T13:37:55Z","modified":"2026-12-21T20:45:04.946359315Z","aliases":["GHSA-4qpj-j32f-j7wg"],"summary":"Malicious code in baileys-2026 (npm)","affected":[{"package":{"name":"baileys-2026","ecosystem":"npm","purl":"pkg:npm/baileys-2026"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

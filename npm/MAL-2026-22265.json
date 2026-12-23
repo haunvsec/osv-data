@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22265","published":"2026-12-22T18:21:11Z","modified":"2026-12-22T19:30:08.379288631Z","aliases":["GHSA-66qc-42g5-rm2w"],"summary":"Malicious code in mpc-remote (npm)","affected":[{"package":{"name":"mpc-remote","ecosystem":"npm","purl":"pkg:npm/mpc-remote"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

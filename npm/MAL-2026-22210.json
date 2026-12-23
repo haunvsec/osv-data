@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22210","published":"2026-12-21T21:57:48Z","modified":"2026-12-21T22:15:05.097408141Z","summary":"Malicious code in @bebiks-npmreg-org/test-mxss-small (npm)","affected":[{"package":{"name":"@bebiks-npmreg-org/test-mxss-small","ecosystem":"npm","purl":"pkg:npm/%40bebiks-npmreg-org/test-mxss-small"},"versions":["1.0.2","1.0.3"]}]}

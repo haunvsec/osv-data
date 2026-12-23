@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22224","published":"2026-12-22T07:55:26Z","modified":"2026-12-22T08:30:15.720943069Z","summary":"Malicious code in pyxcp (PyPI)","affected":[{"package":{"name":"pyxcp","ecosystem":"PyPI","purl":"pkg:pypi/pyxcp"},"versions":["0.31.1"]}]}

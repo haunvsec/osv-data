@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22215","published":"2026-12-22T03:00:47Z","modified":"2026-12-22T03:30:04.657197240Z","aliases":["GHSA-7r3g-m845-wvxj"],"summary":"Malicious code in b4n1-secrets (npm)","affected":[{"package":{"name":"b4n1-secrets","ecosystem":"npm","purl":"pkg:npm/b4n1-secrets"},"versions":["0.1.5"]}]}

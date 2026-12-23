@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22202","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.486561719Z","aliases":["GHSA-9fh4-v369-f2vg"],"summary":"Malicious code in tgplus (npm)","affected":[{"package":{"name":"tgplus","ecosystem":"npm","purl":"pkg:npm/tgplus"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

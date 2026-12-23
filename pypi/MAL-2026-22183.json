@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22183","published":"2026-12-21T14:40:03Z","modified":"2026-12-21T17:45:11.017921330Z","summary":"Malicious code in deploykite (PyPI)","affected":[{"package":{"name":"deploykite","ecosystem":"PyPI","purl":"pkg:pypi/deploykite"},"versions":["0.1.0","0.1.2","0.1.3","0.1.1","0.1.5"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22186","published":"2026-12-21T14:38:00Z","modified":"2026-12-21T15:30:04.465535264Z","aliases":["GHSA-56vq-rj2j-6xfp"],"summary":"Malicious code in @v12-engine/editor (npm)","affected":[{"package":{"name":"@v12-engine/editor","ecosystem":"npm","purl":"pkg:npm/%40v12-engine/editor"},"versions":["0.5.0"]}]}

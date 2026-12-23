@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22199","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.484683332Z","aliases":["GHSA-jgqj-cqjg-27j4"],"summary":"Malicious code in cdloger (npm)","affected":[{"package":{"name":"cdloger","ecosystem":"npm","purl":"pkg:npm/cdloger"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

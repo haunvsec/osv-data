@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22230","published":"2026-12-22T12:39:56Z","modified":"2026-12-22T13:30:04.513874745Z","summary":"Malicious code in test-forge-utils-helper (npm)","affected":[{"package":{"name":"test-forge-utils-helper","ecosystem":"npm","purl":"pkg:npm/test-forge-utils-helper"},"versions":["1.0.4"]}]}

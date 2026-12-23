@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22200","published":"2026-12-21T17:37:16Z","modified":"2026-12-21T18:30:04.507268657Z","aliases":["GHSA-4q5x-96jh-7v5c"],"summary":"Malicious code in pro-tg (npm)","affected":[{"package":{"name":"pro-tg","ecosystem":"npm","purl":"pkg:npm/pro-tg"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

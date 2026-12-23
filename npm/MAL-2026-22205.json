@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22205","published":"2026-12-21T17:37:17Z","modified":"2026-12-21T18:30:04.479568423Z","aliases":["GHSA-j4r3-6937-6fqp"],"summary":"Malicious code in voip-tinyasr (npm)","affected":[{"package":{"name":"voip-tinyasr","ecosystem":"npm","purl":"pkg:npm/voip-tinyasr"},"ranges":[{"type":"SEMVER","events":[{"introduced":"0"}]}]}]}

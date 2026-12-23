@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22227","published":"2026-12-22T11:18:15Z","modified":"2026-12-22T15:45:19.078133548Z","summary":"Malicious code in supunfernando-baileys (npm)","affected":[{"package":{"name":"supunfernando-baileys","ecosystem":"npm","purl":"pkg:npm/supunfernando-baileys"},"versions":["0.0.16","0.0.17"]}]}

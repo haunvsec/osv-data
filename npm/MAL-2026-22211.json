@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22211","published":"2026-12-21T21:57:58Z","modified":"2026-12-21T22:15:05.090971828Z","summary":"Malicious code in @bebiks-npmweb-org/test-npm-xss-meta (npm)","affected":[{"package":{"name":"@bebiks-npmweb-org/test-npm-xss-meta","ecosystem":"npm","purl":"pkg:npm/%40bebiks-npmweb-org/test-npm-xss-meta"},"versions":["1.0.0","1.0.2"]}]}

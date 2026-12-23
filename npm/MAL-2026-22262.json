@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22262","published":"2026-12-22T19:16:56Z","modified":"2026-12-22T20:30:04.075752498Z","aliases":["GHSA-pqmp-55j9-g48f"],"summary":"Malicious code in dsh-native-uia (npm)","affected":[{"package":{"name":"dsh-native-uia","ecosystem":"npm","purl":"pkg:npm/dsh-native-uia"},"versions":["0.10.4","0.10.5","0.10.6"]}]}

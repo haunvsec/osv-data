@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22219","published":"2026-12-22T04:36:10Z","modified":"2026-12-22T04:45:13.799979161Z","summary":"Malicious code in z123-gate (npm)","affected":[{"package":{"name":"z123-gate","ecosystem":"npm","purl":"pkg:npm/z123-gate"},"versions":["1.0.3"]}]}
