@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22318","published":"2026-12-24T11:23:03Z","modified":"2026-12-24T11:45:03.610249189Z","summary":"Malicious code in tg-flash-cloud-102 (PyPI)","affected":[{"package":{"name":"tg-flash-cloud-102","ecosystem":"PyPI","purl":"pkg:pypi/tg-flash-cloud-102"},"versions":["0.1.0"]}]}

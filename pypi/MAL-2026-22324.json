@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22324","published":"2026-12-24T12:21:11Z","modified":"2026-12-24T12:45:02.998863463Z","summary":"Malicious code in tg-cyber-token-get (PyPI)","affected":[{"package":{"name":"tg-cyber-token-get","ecosystem":"PyPI","purl":"pkg:pypi/tg-cyber-token-get"},"versions":["0.1.0"]}]}
