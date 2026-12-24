@@ -1,6 +1,6 @@
 {
-  "last_crawl_time": "2026-12-24T02:02:56Z",
-  "last_attempt_time": "2026-12-24T02:02:56Z",
+  "last_crawl_time": "2026-12-24T03:26:15Z",
+  "last_attempt_time": "2026-12-24T03:26:15Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
   "method": "incremental",
@@ -11,32 +11,30 @@
     "redhat"
   ],
   "ecosystem_counts": {
-    "maven": 7392,
-    "npm": 234839,
+    "maven": 7428,
+    "npm": 234852,
     "pypi": 27470,
     "redhat": 27196
   },
-  "total_vulnerabilities": 296897,
+  "total_vulnerabilities": 296946,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-24T01:45:46Z",
+      "last_attempt_time": "2026-12-24T03:25:54Z",
       "last_method": "incremental",
-      "last_downloaded": 0,
+      "last_downloaded": 36,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-23T08:10:38Z",
-      "last_modified_time": "2026-12-22T23:00:11.998386867Z",
-      "last_error": "GET failed after 5 attempts: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /osv-vulnerabilities/Maven/modified_id.csv (Caused by NameResolutionError(\"HTTPSConnection(host='storage.googleapis.com', port=443): Failed to resolve 'storage.googleapis.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      "last_successful_crawl_time": "2026-12-24T03:25:54Z",
+      "last_modified_time": "2026-12-23T22:26:15.334837642Z"
     },
     "npm": {
-      "last_attempt_time": "2026-12-24T02:02:16Z",
+      "last_attempt_time": "2026-12-24T03:26:15Z",
       "last_method": "incremental",
-      "last_downloaded": 0,
+      "last_downloaded": 67,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-23T08:11:39Z",
-      "last_modified_time": "2026-12-23T05:45:07.038366599Z",
-      "last_error": "GET failed after 5 attempts: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /osv-vulnerabilities/npm/modified_id.csv (Caused by NameResolutionError(\"HTTPSConnection(host='storage.googleapis.com', port=443): Failed to resolve 'storage.googleapis.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      "last_successful_crawl_time": "2026-12-24T03:26:15Z",
+      "last_modified_time": "2026-12-24T02:45:14.689690747Z"
     },
     "pypi": {
       "last_attempt_time": "2026-12-24T02:02:39Z",
@@ -58,33 +56,33 @@
     }
   },
   "last_run": {
-    "started_at": "2026-12-24T02:02:40Z",
+    "started_at": "2026-12-24T03:25:54Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
     "method": "incremental",
     "ecosystems": [
-      "redhat"
+      "npm"
     ],
     "ecosystem_results": [
       {
-        "ecosystem": "redhat",
+        "ecosystem": "npm",
         "method": "incremental",
-        "downloaded": 63,
+        "downloaded": 67,
         "skipped": 0,
         "indexed": 0,
         "existing": 0,
-        "latest_modified_time": "2026-12-24T01:00:09.07340179Z",
+        "latest_modified_time": "2026-12-24T02:45:14.689690747Z",
         "success": true,
         "failed": 0
       }
     ],
-    "vulns_downloaded": 63,
+    "vulns_downloaded": 67,
     "vulns_skipped": 0,
     "errors": [],
     "dry_run": false,
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-24T02:02:56Z",
-    "duration_seconds": 15.49
+    "finished_at": "2026-12-24T03:26:15Z",
+    "duration_seconds": 20.73
   }
 }

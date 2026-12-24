@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22311","published":"2026-12-24T02:12:25Z","modified":"2026-12-24T02:30:05.882182842Z","summary":"Malicious code in mzazibaileys (npm)","affected":[{"package":{"name":"mzazibaileys","ecosystem":"npm","purl":"pkg:npm/mzazibaileys"},"versions":["2.3.0","2.3.2","2.3.1"]}]}

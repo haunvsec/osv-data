@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22310","published":"2026-12-24T02:10:55Z","modified":"2026-12-24T02:30:04.656929918Z","summary":"Malicious code in @invulnerabile/baileys (npm)","affected":[{"package":{"name":"@invulnerabile/baileys","ecosystem":"npm","purl":"pkg:npm/%40invulnerabile/baileys"},"versions":["1.0.0"]}]}

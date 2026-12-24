@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22304","published":"2026-12-23T17:48:56Z","modified":"2026-12-23T18:30:04.881643354Z","aliases":["GHSA-rf2j-px52-5wjx"],"summary":"Malicious code in @dcdavidev/thehouse-win32-x64 (npm)","affected":[{"package":{"name":"@dcdavidev/thehouse-win32-x64","ecosystem":"npm","purl":"pkg:npm/%40dcdavidev/thehouse-win32-x64"},"versions":["2.9.1"]}]}
