@@ -1,6 +1,6 @@
 {
-  "last_crawl_time": "2026-12-24T14:22:27Z",
-  "last_attempt_time": "2026-12-24T14:22:27Z",
+  "last_crawl_time": "2026-12-25T02:15:11Z",
+  "last_attempt_time": "2026-12-25T02:15:11Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
   "method": "incremental",
@@ -12,29 +12,29 @@
   ],
   "ecosystem_counts": {
     "maven": 7428,
-    "npm": 234852,
+    "npm": 234866,
     "pypi": 27480,
     "redhat": 27196
   },
-  "total_vulnerabilities": 296956,
+  "total_vulnerabilities": 296970,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-24T03:25:54Z",
+      "last_attempt_time": "2026-12-25T01:16:48Z",
       "last_method": "incremental",
-      "last_downloaded": 36,
+      "last_downloaded": 0,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-24T03:25:54Z",
+      "last_successful_crawl_time": "2026-12-25T01:16:48Z",
       "last_modified_time": "2026-12-23T22:26:15.334837642Z"
     },
     "npm": {
-      "last_attempt_time": "2026-12-24T03:26:15Z",
+      "last_attempt_time": "2026-12-25T02:15:11Z",
       "last_method": "incremental",
-      "last_downloaded": 67,
+      "last_downloaded": 133,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-24T03:26:15Z",
-      "last_modified_time": "2026-12-24T02:45:14.689690747Z"
+      "last_successful_crawl_time": "2026-12-25T02:15:11Z",
+      "last_modified_time": "2026-12-24T20:45:07.590778458Z"
     },
     "pypi": {
       "last_attempt_time": "2026-12-24T14:22:25Z",
@@ -56,33 +56,33 @@
     }
   },
   "last_run": {
-    "started_at": "2026-12-24T14:22:26Z",
+    "started_at": "2026-12-25T01:16:49Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
     "method": "incremental",
     "ecosystems": [
-      "redhat"
+      "npm"
     ],
     "ecosystem_results": [
       {
-        "ecosystem": "redhat",
+        "ecosystem": "npm",
         "method": "incremental",
-        "downloaded": 0,
+        "downloaded": 133,
         "skipped": 0,
         "indexed": 0,
         "existing": 0,
-        "latest_modified_time": null,
+        "latest_modified_time": "2026-12-24T20:45:07.590778458Z",
         "success": true,
         "failed": 0
       }
     ],
-    "vulns_downloaded": 0,
+    "vulns_downloaded": 133,
     "vulns_skipped": 0,
     "errors": [],
     "dry_run": false,
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-24T14:22:27Z",
-    "duration_seconds": 0.6
+    "finished_at": "2026-12-25T02:15:11Z",
+    "duration_seconds": 3501.56
   }
 }

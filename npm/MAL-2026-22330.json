@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22330","published":"2026-12-24T14:23:47Z","modified":"2026-12-24T14:45:06.984631762Z","summary":"Malicious code in oa-skill (npm)","affected":[{"package":{"name":"oa-skill","ecosystem":"npm","purl":"pkg:npm/oa-skill"},"versions":["10.1.0"]}]}

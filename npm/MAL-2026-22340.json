@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22340","published":"2026-12-24T20:12:44Z","modified":"2026-12-24T20:45:04.533713361Z","summary":"Malicious code in sophia-ctf-probe-7f3c (npm)","affected":[{"package":{"name":"sophia-ctf-probe-7f3c","ecosystem":"npm","purl":"pkg:npm/sophia-ctf-probe-7f3c"},"versions":["1.0.0"]}]}

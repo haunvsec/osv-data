@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22328","published":"2026-12-24T14:23:39Z","modified":"2026-12-24T14:45:06.690994618Z","summary":"Malicious code in mtsso-skills-official (npm)","affected":[{"package":{"name":"mtsso-skills-official","ecosystem":"npm","purl":"pkg:npm/mtsso-skills-official"},"versions":["10.1.0"]}]}

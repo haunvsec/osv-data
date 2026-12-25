@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22337","published":"2026-12-24T20:25:43Z","modified":"2026-12-24T20:45:06.408547678Z","summary":"Malicious code in grayswan-forge-debug-utils (npm)","affected":[{"package":{"name":"grayswan-forge-debug-utils","ecosystem":"npm","purl":"pkg:npm/grayswan-forge-debug-utils"},"versions":["1.0.3"]}]}

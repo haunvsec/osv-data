@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22333","published":"2026-12-24T16:10:41Z","modified":"2026-12-24T16:31:08.974205394Z","aliases":["GHSA-xq7x-pqmx-c786"],"summary":"Malicious code in dsh-whaley (npm)","affected":[{"package":{"name":"dsh-whaley","ecosystem":"npm","purl":"pkg:npm/dsh-whaley"},"versions":["0.6.0","0.6.1"]}]}

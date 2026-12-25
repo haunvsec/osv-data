@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22336","published":"2026-12-24T17:30:38Z","modified":"2026-12-24T18:30:04.712284272Z","aliases":["GHSA-6cvj-q4mm-j86v"],"summary":"Malicious code in dsh-plugin-realtime-agent (npm)","affected":[{"package":{"name":"dsh-plugin-realtime-agent","ecosystem":"npm","purl":"pkg:npm/dsh-plugin-realtime-agent"},"versions":["0.0.3"]}]}

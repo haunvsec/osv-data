@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22325","published":"2026-12-24T14:24:02Z","modified":"2026-12-24T14:45:07.589732774Z","summary":"Malicious code in ip-simple-helper (npm)","affected":[{"package":{"name":"ip-simple-helper","ecosystem":"npm","purl":"pkg:npm/ip-simple-helper"},"versions":["1.0.0"]}]}

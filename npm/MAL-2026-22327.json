@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22327","published":"2026-12-24T14:23:13Z","modified":"2026-12-24T14:45:07.782843904Z","summary":"Malicious code in mtsso-introspect-token (npm)","affected":[{"package":{"name":"mtsso-introspect-token","ecosystem":"npm","purl":"pkg:npm/mtsso-introspect-token"},"versions":["10.1.0"]}]}

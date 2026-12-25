@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22339","published":"2026-12-24T20:12:38Z","modified":"2026-12-24T20:45:06.404949504Z","summary":"Malicious code in mtsso-moa-feature-probe (npm)","affected":[{"package":{"name":"mtsso-moa-feature-probe","ecosystem":"npm","purl":"pkg:npm/mtsso-moa-feature-probe"},"versions":["10.1.0"]}]}

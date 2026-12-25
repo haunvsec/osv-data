@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22329","published":"2026-12-24T14:24:32Z","modified":"2026-12-24T14:45:04.955305458Z","summary":"Malicious code in mtsso-token-exchange (npm)","affected":[{"package":{"name":"mtsso-token-exchange","ecosystem":"npm","purl":"pkg:npm/mtsso-token-exchange"},"versions":["1.0.0","99.0.0","3.4.0"]}]}

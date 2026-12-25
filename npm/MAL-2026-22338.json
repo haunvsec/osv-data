@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22338","published":"2026-12-24T20:12:58Z","modified":"2026-12-24T20:45:07.590778458Z","summary":"Malicious code in mtsso-client-credentials (npm)","affected":[{"package":{"name":"mtsso-client-credentials","ecosystem":"npm","purl":"pkg:npm/mtsso-client-credentials"},"versions":["10.1.0"]}]}
