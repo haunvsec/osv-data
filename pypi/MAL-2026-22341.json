@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22341","published":"2026-12-24T21:15:27Z","modified":"2026-12-24T21:45:03.867020460Z","summary":"Malicious code in alkosw4r (PyPI)","affected":[{"package":{"name":"alkosw4r","ecosystem":"PyPI","purl":"pkg:pypi/alkosw4r"},"versions":["1.0.0"]}]}

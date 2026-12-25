@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22346","published":"2026-12-24T23:44:53Z","modified":"2026-12-25T00:45:24.957293267Z","summary":"Malicious code in zz-probe-387217693 (PyPI)","affected":[{"package":{"name":"zz-probe-387217693","ecosystem":"PyPI","purl":"pkg:pypi/zz-probe-387217693"},"versions":["0.0.1"]}]}

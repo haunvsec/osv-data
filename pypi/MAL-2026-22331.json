@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22331","published":"2026-12-24T15:17:02Z","modified":"2026-12-24T15:45:02.663111800Z","summary":"Malicious code in tg-pyhost-sync (PyPI)","affected":[{"package":{"name":"tg-pyhost-sync","ecosystem":"PyPI","purl":"pkg:pypi/tg-pyhost-sync"},"versions":["0.1.0"]}]}

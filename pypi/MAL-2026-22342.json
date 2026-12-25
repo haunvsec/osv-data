@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22342","published":"2026-12-24T23:51:09Z","modified":"2026-12-25T01:45:02.611111792Z","summary":"Malicious code in acme-internal (PyPI)","affected":[{"package":{"name":"acme-internal","ecosystem":"PyPI","purl":"pkg:pypi/acme-internal"},"versions":["1.0.0"]}]}
