@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22356","published":"2026-12-25T14:37:16Z","modified":"2026-12-25T21:15:04.869912722Z","summary":"Malicious code in awan-baileys (npm)","affected":[{"package":{"name":"awan-baileys","ecosystem":"npm","purl":"pkg:npm/awan-baileys"},"versions":["1.0.0","1.0.2","1.0.3"]}]}

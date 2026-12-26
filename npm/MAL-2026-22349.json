@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22349","published":"2026-12-25T02:55:13Z","modified":"2026-12-25T03:30:04.877015597Z","aliases":["GHSA-rj92-q3fg-83hh"],"summary":"Malicious code in @gcss/win32-x64 (npm)","affected":[{"package":{"name":"@gcss/win32-x64","ecosystem":"npm","purl":"pkg:npm/%40gcss/win32-x64"},"versions":["1.0.1"]}]}

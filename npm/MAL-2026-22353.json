@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22353","published":"2026-12-25T06:46:35Z","modified":"2026-12-25T10:30:06.591688161Z","aliases":["GHSA-m72c-vwr4-86vf"],"summary":"Malicious code in @tfnb666/taffy-ver (npm)","affected":[{"package":{"name":"@tfnb666/taffy-ver","ecosystem":"npm","purl":"pkg:npm/%40tfnb666/taffy-ver"},"versions":["1.0.39","1.0.55"]}]}

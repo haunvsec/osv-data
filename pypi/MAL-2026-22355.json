@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22355","published":"2026-12-25T14:35:31Z","modified":"2026-12-25T15:45:03.442401093Z","summary":"Malicious code in swiftfetch (PyPI)","affected":[{"package":{"name":"swiftfetch","ecosystem":"PyPI","purl":"pkg:pypi/swiftfetch"},"versions":["2.34.2","2.34.3"]}]}

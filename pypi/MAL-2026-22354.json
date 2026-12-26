@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22354","published":"2026-12-25T08:33:01Z","modified":"2026-12-25T13:15:03.530030342Z","summary":"Malicious code in centaur-sdk (PyPI)","affected":[{"package":{"name":"centaur-sdk","ecosystem":"PyPI","purl":"pkg:pypi/centaur-sdk"},"versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"]}]}

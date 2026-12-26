@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22357","published":"2026-12-26T01:41:18Z","modified":"2026-12-26T02:30:04.799784320Z","aliases":["GHSA-4jfx-7h3v-m2v4"],"summary":"Malicious code in oh-my-gigabytes-win32-x64 (npm)","affected":[{"package":{"name":"oh-my-gigabytes-win32-x64","ecosystem":"npm","purl":"pkg:npm/oh-my-gigabytes-win32-x64"},"versions":["0.4.1"]}]}

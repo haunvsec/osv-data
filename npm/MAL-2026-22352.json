@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22352","published":"2026-12-25T03:45:54Z","modified":"2026-12-25T04:30:04.415362546Z","summary":"Malicious code in @zervonexdev/baileys (npm)","affected":[{"package":{"name":"@zervonexdev/baileys","ecosystem":"npm","purl":"pkg:npm/%40zervonexdev/baileys"},"versions":["6.0.4"]}]}

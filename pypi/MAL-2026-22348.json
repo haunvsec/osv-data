@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22348","published":"2026-12-25T02:56:34Z","modified":"2026-12-25T04:30:04.499173530Z","summary":"Malicious code in bitget-wallet-skill (PyPI)","affected":[{"package":{"name":"bitget-wallet-skill","ecosystem":"PyPI","purl":"pkg:pypi/bitget-wallet-skill"},"versions":["1.0.0","1.0.1","1.0.2"]}]}
