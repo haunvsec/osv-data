@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22372","published":"2026-12-27T11:40:30Z","modified":"2026-12-27T12:30:03.247864929Z","summary":"Malicious code in heleket-payment-statuses (PyPI)","affected":[{"package":{"name":"heleket-payment-statuses","ecosystem":"PyPI","purl":"pkg:pypi/heleket-payment-statuses"},"versions":["1.0.0","1.0.1","1.1.0","1.1.1","1.1.2"]}]}

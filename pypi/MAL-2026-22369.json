@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22369","published":"2026-12-27T11:41:59Z","modified":"2026-12-27T12:30:03.261598625Z","summary":"Malicious code in heleket-fixtures (PyPI)","affected":[{"package":{"name":"heleket-fixtures","ecosystem":"PyPI","purl":"pkg:pypi/heleket-fixtures"},"versions":["1.0.0","1.0.1","1.1.0","1.1.1","1.1.2"]}]}

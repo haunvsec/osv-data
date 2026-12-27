@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22373","published":"2026-12-27T11:36:03Z","modified":"2026-12-27T12:30:03.252620102Z","summary":"Malicious code in heleket-sanctions (PyPI)","affected":[{"package":{"name":"heleket-sanctions","ecosystem":"PyPI","purl":"pkg:pypi/heleket-sanctions"},"versions":["1.0.0"]}]}

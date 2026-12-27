@@ -1,6 +1,6 @@
 {
-  "last_crawl_time": "2026-12-27T00:59:25Z",
-  "last_attempt_time": "2026-12-27T00:59:25Z",
+  "last_crawl_time": "2026-12-27T13:13:02Z",
+  "last_attempt_time": "2026-12-27T13:13:02Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
   "method": "incremental",
@@ -12,51 +12,51 @@
   ],
   "ecosystem_counts": {
     "maven": 7428,
-    "npm": 234876,
-    "pypi": 27496,
+    "npm": 234877,
+    "pypi": 27506,
     "redhat": 27196
   },
-  "total_vulnerabilities": 296996,
+  "total_vulnerabilities": 297007,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-27T00:59:21Z",
+      "last_attempt_time": "2026-12-27T13:12:56Z",
       "last_method": "incremental",
       "last_downloaded": 0,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-27T00:59:21Z",
+      "last_successful_crawl_time": "2026-12-27T13:12:56Z",
       "last_modified_time": "2026-12-23T22:26:15.334837642Z"
     },
     "npm": {
-      "last_attempt_time": "2026-12-27T00:59:24Z",
+      "last_attempt_time": "2026-12-27T13:12:58Z",
       "last_method": "incremental",
-      "last_downloaded": 6,
+      "last_downloaded": 3,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-27T00:59:24Z",
-      "last_modified_time": "2026-12-26T23:45:04.941752976Z"
+      "last_successful_crawl_time": "2026-12-27T13:12:58Z",
+      "last_modified_time": "2026-12-27T06:45:04.277179523Z"
     },
     "pypi": {
-      "last_attempt_time": "2026-12-27T00:59:25Z",
+      "last_attempt_time": "2026-12-27T13:13:00Z",
       "last_method": "incremental",
-      "last_downloaded": 2,
+      "last_downloaded": 11,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-27T00:59:25Z",
-      "last_modified_time": "2026-12-26T23:45:05.038328609Z"
+      "last_successful_crawl_time": "2026-12-27T13:13:00Z",
+      "last_modified_time": "2026-12-27T12:30:03.261598571Z"
     },
     "redhat": {
-      "last_attempt_time": "2026-12-27T00:59:25Z",
+      "last_attempt_time": "2026-12-27T13:13:02Z",
       "last_method": "incremental",
       "last_downloaded": 0,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-27T00:59:25Z",
+      "last_successful_crawl_time": "2026-12-27T13:13:02Z",
       "last_modified_time": "2026-12-24T01:00:09.07340179Z"
     }
   },
   "last_run": {
-    "started_at": "2026-12-27T00:59:25Z",
+    "started_at": "2026-12-27T13:13:01Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
     "method": "incremental",
     "ecosystems": [
@@ -82,7 +82,7 @@
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-27T00:59:25Z",
-    "duration_seconds": 0.59
+    "finished_at": "2026-12-27T13:13:02Z",
+    "duration_seconds": 1.04
   }
 }

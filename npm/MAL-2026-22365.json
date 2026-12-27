@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22365","published":"2026-12-27T06:18:39Z","modified":"2026-12-27T06:45:04.275973411Z","summary":"Malicious code in vega-player-demos (npm)","affected":[{"package":{"name":"vega-player-demos","ecosystem":"npm","purl":"pkg:npm/vega-player-demos"},"versions":["4.7.13"]}]}

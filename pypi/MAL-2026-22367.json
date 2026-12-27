@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22367","published":"2026-12-27T11:30:04Z","modified":"2026-12-27T12:30:03.258766595Z","summary":"Malicious code in heleket-alternative (PyPI)","affected":[{"package":{"name":"heleket-alternative","ecosystem":"PyPI","purl":"pkg:pypi/heleket-alternative"},"versions":["1.0.0"]}]}

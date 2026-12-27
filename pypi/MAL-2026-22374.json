@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22374","published":"2026-12-27T11:38:15Z","modified":"2026-12-27T12:30:03.252097895Z","summary":"Malicious code in legacy-heleket-gateway (PyPI)","affected":[{"package":{"name":"legacy-heleket-gateway","ecosystem":"PyPI","purl":"pkg:pypi/legacy-heleket-gateway"},"versions":["1.0.0","1.0.1","1.1.0","1.1.1","1.1.2"]}]}
