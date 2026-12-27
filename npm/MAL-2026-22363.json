@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22363","published":"2026-12-26T23:14:22Z","modified":"2026-12-26T23:45:04.940947879Z","summary":"Malicious code in relax.7 (npm)","affected":[{"package":{"name":"relax.7","ecosystem":"npm","purl":"pkg:npm/relax.7"},"versions":["0.1.15","0.1.11","0.1.12","0.1.10","0.1.13","0.1.14","0.1.9"]}]}

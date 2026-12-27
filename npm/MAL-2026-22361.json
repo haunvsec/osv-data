@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22361","published":"2026-12-26T23:14:11Z","modified":"2026-12-26T23:45:04.939279169Z","summary":"Malicious code in ati-scrolls-popups (npm)","affected":[{"package":{"name":"ati-scrolls-popups","ecosystem":"npm","purl":"pkg:npm/ati-scrolls-popups"},"versions":["9.10.10"]}]}

@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22360","published":"2026-12-26T22:43:11Z","modified":"2026-12-26T23:45:05.038328609Z","summary":"Malicious code in pkgdiagpygl6ybc (PyPI)","affected":[{"package":{"name":"pkgdiagpygl6ybc","ecosystem":"PyPI","purl":"pkg:pypi/pkgdiagpygl6ybc"},"versions":["0.0.1","0.0.2"]}]}

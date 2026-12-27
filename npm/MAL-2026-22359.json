@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22359","published":"2026-12-26T18:42:23Z","modified":"2026-12-26T19:30:04.924149898Z","aliases":["GHSA-h7vp-6jqg-xxgm"],"summary":"Malicious code in epismo (npm)","affected":[{"package":{"name":"epismo","ecosystem":"npm","purl":"pkg:npm/epismo"},"versions":["1.42.0"]}]}
