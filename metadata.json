@@ -1,6 +1,6 @@
 {
-  "last_crawl_time": "2026-12-28T01:50:23Z",
-  "last_attempt_time": "2026-12-28T01:50:23Z",
+  "last_crawl_time": "2026-12-28T15:50:23Z",
+  "last_attempt_time": "2026-12-28T15:50:23Z",
   "source": "osv-vulnerabilities-gcs",
   "source_url": "https://storage.googleapis.com/osv-vulnerabilities",
   "method": "incremental",
@@ -19,44 +19,45 @@
   "total_vulnerabilities": 297013,
   "ecosystem_state": {
     "maven": {
-      "last_attempt_time": "2026-12-28T01:50:20Z",
+      "last_attempt_time": "2026-12-28T15:32:33Z",
       "last_method": "incremental",
       "last_downloaded": 0,
       "last_skipped": 0,
       "last_indexed": 0,
       "last_successful_crawl_time": "2026-12-28T01:50:20Z",
-      "last_modified_time": "2026-12-23T22:26:15.334837642Z"
+      "last_modified_time": "2026-12-23T22:26:15.334837642Z",
+      "last_error": "GET failed after 5 attempts: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /osv-vulnerabilities/Maven/modified_id.csv (Caused by NameResolutionError(\"HTTPSConnection(host='storage.googleapis.com', port=443): Failed to resolve 'storage.googleapis.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "npm": {
-      "last_attempt_time": "2026-12-28T01:50:21Z",
+      "last_attempt_time": "2026-12-28T15:50:17Z",
       "last_method": "incremental",
-      "last_downloaded": 6,
+      "last_downloaded": 5,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-28T01:50:21Z",
-      "last_modified_time": "2026-12-28T00:45:08.119115226Z"
+      "last_successful_crawl_time": "2026-12-28T15:50:17Z",
+      "last_modified_time": "2026-12-28T14:30:05.661113313Z"
     },
     "pypi": {
-      "last_attempt_time": "2026-12-28T01:50:22Z",
+      "last_attempt_time": "2026-12-28T15:50:20Z",
       "last_method": "incremental",
       "last_downloaded": 1,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-28T01:50:22Z",
-      "last_modified_time": "2026-12-27T21:15:03.248110925Z"
+      "last_successful_crawl_time": "2026-12-28T15:50:20Z",
+      "last_modified_time": "2026-12-28T06:11:13.826271794Z"
     },
     "redhat": {
-      "last_attempt_time": "2026-12-28T01:50:23Z",
+      "last_attempt_time": "2026-12-28T15:50:23Z",
       "last_method": "incremental",
       "last_downloaded": 0,
       "last_skipped": 0,
       "last_indexed": 0,
-      "last_successful_crawl_time": "2026-12-28T01:50:23Z",
+      "last_successful_crawl_time": "2026-12-28T15:50:23Z",
       "last_modified_time": "2026-12-24T01:00:09.07340179Z"
     }
   },
   "last_run": {
-    "started_at": "2026-12-28T01:50:23Z",
+    "started_at": "2026-12-28T15:50:22Z",
     "output_dir": "/Volumes/DATA/security_advisory/osv-data",
     "method": "incremental",
     "ecosystems": [
@@ -82,7 +83,7 @@
     "limit": null,
     "sync_missing": false,
     "missing_only": false,
-    "finished_at": "2026-12-28T01:50:23Z",
-    "duration_seconds": 0.53
+    "finished_at": "2026-12-28T15:50:23Z",
+    "duration_seconds": 1.03
   }
 }
