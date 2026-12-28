@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22380","published":"2026-12-27T20:05:45Z","modified":"2026-12-27T21:15:03.248110925Z","summary":"Malicious code in tg-rizzu-sync (PyPI)","affected":[{"package":{"name":"tg-rizzu-sync","ecosystem":"PyPI","purl":"pkg:pypi/tg-rizzu-sync"},"versions":["0.1.0"]}]}

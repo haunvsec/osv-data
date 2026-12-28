@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22376","published":"2026-12-27T18:16:38Z","modified":"2026-12-27T18:30:05.082896441Z","aliases":["GHSA-cqv2-v487-6x6m"],"summary":"Malicious code in @rudyrustam/cobalt (npm)","affected":[{"package":{"name":"@rudyrustam/cobalt","ecosystem":"npm","purl":"pkg:npm/%40rudyrustam/cobalt"},"versions":["6.0.1"]}]}

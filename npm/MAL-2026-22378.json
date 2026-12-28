@@ -1,0 +1,1 @@
+{"schema_version":"1.9.3","id":"MAL-2026-22378","published":"2026-12-27T20:06:44Z","modified":"2026-12-27T20:15:08.038167921Z","summary":"Malicious code in @shvmkj/shipsy-child-canary (npm)","affected":[{"package":{"name":"@shvmkj/shipsy-child-canary","ecosystem":"npm","purl":"pkg:npm/%40shvmkj/shipsy-child-canary"},"versions":["1.0.2"]}]}
